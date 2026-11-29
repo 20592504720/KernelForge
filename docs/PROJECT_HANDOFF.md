@@ -34,8 +34,8 @@
 | BA06构建时间 | Stage7.5 blank=真实已准入正式构建启动、首次stamp消费前采集并冻结的UTC；custom=用户指定带时区ISO8601并归一化；实际compiler exec、结束、耗时、dispatch独立采证。§16.33、16.37取代旧dispatch默认和严格compiler exec同刻解释。用户报告已发指令，不等于执行端合同及真实action已验证；Stage8/9按实际合同核对。 |
 | 源码/网络/授权 | 锁定官方35项目与OnePlus13；在线重建授权与正式nofetch查询/离线构建分离。早期仅查询、无构建授权是当时范围，不覆盖§16.21后续用户批准；未知输入/规则仍不得放行。总账写入不授予代码、系统、设备、发布或额外付费权限。 |
 | 执行端/路径 | 最近归档云机OpenCode 2.4.2、openai内置Provider+HTTP、主任务Max/摘要Medium、200000/168000/32000；D:/Migration及D:/KernelForge-Rebuild/checkpoint.json、TASK_STATE_ZH.md为报告入口，须核对实际生效状态。旧E盘、单位电脑、Antigravity均属历史/备用，不能混作现行环境。§16.20–25。 |
-| 主副对话协同调度 | §17.15取代§17.14中两个对话相互独立但无统一记忆协调的口径。主对话P0拥有关键任务统筹、最终候选/阶段状态裁定及优先资源分配权，副对话承担次要、独立、已授权工作并动态利用剩余CPU/RAM/I/O及API容量，主线空闲可借用、主线有需求即安全让出；不固定比例、不重复任务、不突破安全门禁及轮次。双方通过复用现有检查点的共享结构化记忆/任务认领/交接机制双向同步关键授权、进度、证据、阻塞、资源及下一步，禁止互相复制完整会话或并发覆盖权威状态；主对话单写权威项目状态，双方独立记录各自任务进展，副成果经证据/确认后纳入。建议D:/KernelForge-Shared仅为候选目录，实际路径和同步能力待核验；保持各自工作区、日志、配置及单独最终ZIP。§17.12最后修复和§17.13专项仍有效，未实测机制不得宣称已互通。§17.17已定位本机AGENTS.md旧顺序规则冲突，由主对话在既有权限范围内仅修正该调度条款并同步版本及确认回执；不新增修复轮、不改变安全准入。 |
-| 上下文连续性专项 | §17.13用户新增独立诊断/优化任务，验证压缩频率、关键记忆漂移、任务重复与拖延的实际关联；对照现行200k/168k/32k、摘要Medium，分步评估High/xHigh/Max或真实可用更合适摘要模型、300k/400k窗口及更晚压缩触发与近期保留。客户端预算不证明服务商容量，100轮历史限制独立验证；配置仅实测获益且安全检查点通过才可按原授权推广，未验不替换现有主任务配置。使用脱敏独立测试、持久化任务状态，非阻塞并行，不增加Stage7.5正式修复轮，不中断主线；单独统一ZIP交付。 §17.17正确ZIP已独立归档核验PASS，专项BLOCKED_MAINLINE_PRIORITY：D:/Migration/AGENTS.md仍含旧的串行顺序门禁；新增模型实验/容量/切换均NOT_RUN。主对话应按§17.15最新明确协同要求统一消解该条局部调度冲突并同步副对话，不绕过安全或实际权限门禁；副对话在准入通过及资源/API余量允许后续接原专项，不重跑已完成只读采集及归档。 |
+| 主副对话协同调度 | §17.15取代§17.14中两个对话相互独立但无统一记忆协调的口径。主对话P0拥有关键任务统筹、最终候选/阶段状态裁定及优先资源分配权，副对话承担次要、独立、已授权工作并动态利用剩余CPU/RAM/I/O及API容量，主线空闲可借用、主线有需求即安全让出；不固定比例、不重复任务、不突破安全门禁及轮次。双方通过复用现有检查点的共享结构化记忆/任务认领/交接机制双向同步关键授权、进度、证据、阻塞、资源及下一步，禁止互相复制完整会话或并发覆盖权威状态；主对话单写权威项目状态，双方独立记录各自任务进展，副成果经证据/确认后纳入。建议D:/KernelForge-Shared仅为候选目录，实际路径和同步能力待核验；保持各自工作区、日志、配置及单独最终ZIP。§17.12最后修复和§17.13专项仍有效，未实测机制不得宣称已互通。§17.17已定位本机AGENTS.md旧顺序规则冲突，由主对话在既有权限范围内仅修正该调度条款并同步版本及确认回执；不新增修复轮、不改变安全准入。 §17.18主线包内MAIN_SCHEDULING_ACK证明主会话确认最新动态优先规则（whole_main_completion_prerequisite=false），不是双方共享记忆实测或本机AGENTS.md实际修改证明。 |
+| 上下文连续性专项 | §17.13用户新增独立诊断/优化任务，验证压缩频率、关键记忆漂移、任务重复与拖延的实际关联；对照现行200k/168k/32k、摘要Medium，分步评估High/xHigh/Max或真实可用更合适摘要模型、300k/400k窗口及更晚压缩触发与近期保留。客户端预算不证明服务商容量，100轮历史限制独立验证；配置仅实测获益且安全检查点通过才可按原授权推广，未验不替换现有主任务配置。使用脱敏独立测试、持久化任务状态，非阻塞并行，不增加Stage7.5正式修复轮，不中断主线；单独统一ZIP交付。 §17.17正确ZIP已独立归档核验PASS，专项BLOCKED_MAINLINE_PRIORITY：D:/Migration/AGENTS.md仍含旧的串行顺序门禁；新增模型实验/容量/切换均NOT_RUN。主对话应按§17.15最新明确协同要求统一消解该条局部调度冲突并同步副对话，不绕过安全或实际权限门禁；副对话在准入通过及资源/API余量允许后续接原专项，不重跑已完成只读采集及归档。 §17.18主会话确认允许资源余量内独立副线，摘要/容量实验仍无新增实物证据。 |
 | 凭据 | 用户报告已轮换两类凭据，统一恢复标签ROTATION_REPORTED_VERIFICATION_PENDING；旧DEFERRED已被轮换报告取代，ROTATED_PENDING_VERIFICATION为同义历史标签；旧凭据撤销、新凭据实际生效、残留、防复发及异常用量尚待证据，不宣称安全闭环。§16.28A/B、16.32、16.37。 |
 | 远端P0 | 远端候选同步、同源差异、适用全量CI属主线，不等待Stage8/9；不抢占真实构建、不另增整改轮、不擅自改main、扩权或发布。历史CI只绑定原候选。§16.30、16.37。 |
 | 辅助工具 | 六仓筛选仍已结项SKIPPED/DEFERRED，无生产准入；§17.12本轮仅并行处理有价值的Bazel Profile/actionlint/zizmor/ast-grep/Gitleaks（复用有效成果、正规来源及平台安全准入），RTK维持DO_NOT_INTEGRATE。不得以辅助工具阻塞核心构建、降低门禁、绕过来源限制或另开整改轮；非必要且无法安全完成者如实排除。 |
@@ -47,10 +47,10 @@
 | 项目 | 最近记录 |
 | --- | --- |
 | Stage1–7.4 | 历史T09候选软件回归PASS，完整阶段关闭未声称；本次最终候选四环境正式全量回归及CI仍NOT_RUN_BLOCKED，见§17.8。 |
-| Stage7.5 | NOT_ACCEPTED；11月29日冻结前权威投影仍报告currentRound=1、repairRoundsUsed=0，但实际候选整改与独立复审已发生，不能仅据计数认定有剩余修复轮；实际轮次结束/消耗情况待核对，禁止重新派发。 |
+| Stage7.5 | NOT_ACCEPTED；§17.18最终例外批次冻结前权威状态AUTHORIZED_IN_PROGRESS，原历史计数仍1/2、repairRoundsUsed=0，formal_dispatch_count=0；不是最终结束或新增轮授权。原dispatch/runtime任务尚无完成通知，不重复派发。43要求formal_acceptance=false，16历史遗留保留；候选新增实际测试但统一候选未准入。 |
 | 五项Bazel查询 | 原机历史尝试单列；云机11月29日冻结前正式查询0/5、实际图NOT_RUN。 |
 | 真实构建 | 原机曾启动基线并因MEM_AVAILABLE_LOW停止；云机本次真实内核构建0次。用户报告的归档构建exit1/解压exit0不是内核编译退出码。 |
-| 最新ZIP/设计 | §17.8 总ZIP独立完整性PASS（2352成员）；当前独立候选复审CHANGES_REQUIRED，ICR-01–03、TCR-01–03六项开放（高2、中4），VCR-01静态解决。四类正式准入阻塞，旧发现不推定闭环。 |
+| 最新ZIP/设计 | §17.18两新包独立归档PASS；ICR/TCR及BA06等候选整改和分项测试已有新增证据，正式验收仍未通过，原六项不得据归档或父审关闭；43要求矩阵和16遗留历史分开，最终统一候选未冻结。 |
 | 远端 | §17.8 113项差异90一致/16不同/6缺失/1历史拒绝，另11项skip-worktree未裁定；最终Commit/Tree和四环境正式回归/CI未绑定，NOT_RUN_BLOCKED。 |
 | 凭据/生产 | 用户报告已轮换，尚未独立闭环，生产准入阻断。 |
 | Stage8/9 | 正式NOT_RUN；8隔离静态前移60不同用例/65次执行，当前全套未重跑；9 Windows隔离合成206不同用例/412次通过执行，非正式验收。 |
@@ -966,3 +966,13 @@ evidence/admission.json（2026-11-29 09:58:24 UTC+08:00）明确将BLOCKED_MAINL
 三项本地只读GET投影：2.4.2（版本沿用本次较早/api/info回执）、openai/gpt-6.1-sol，主任务/plan Max、compaction Medium，目录200000/168000/32000，auto=true、background=false、buffer=30%、keep_tokens=15000、Summary；出站effort及服务端实际容量仍未测。选定历史来源共7条独立压缩记录（4自动完成、2手动完成、1手动因轮次限制失败），不是全局次数；7条HTTP400错误投影可能为重复状态传播。历史Low/Medium/High每档n=1单次压缩及独立Max root交接对固定合成oracle打平，非盲自审；200k预算B历史Low一次自动摘要，压缩前主请求150292、压缩后16132、摘要请求122965，三者不能混算。缓存源码静态公式window=min(input,context)，70/80/85%下200k输入168000对应117600/134400/142800；300k及400k容量、xhigh/max摘要、多样本连续压缩、阈值、后台/Native、实际100轮计数、因果归因、配置切换及主副真实记忆互通均未验。新增工作为3只读GET、历史复用、脚本/报告及归档，不能把14打包测试当模型实验。凭据事件未闭环，旧账本扫描受阻，不据旧计数重派。
 
 后续建议：主对话作为权威调度单写者，按用户§17.15最新动态优先规则，在原权限内最小修订本机AGENTS.md旧的“主线完成后才可继续辅助专项”这一条，保留原规则历史、版本及其他安全/阶段/轮次门禁，明确只有实际资源/API/互斥依赖或安全条件不满足才暂缓相关副线；若无该文件修改权限，则记录准确阻塞并经合法渠道取得许可，不绕过上级规则。主副读取确认同一新规则版本及任务归属，先核实实际资源/API余量与隔离配置，继续§17.13已授权原专项的未执行实验。不得中断主线、擅改活跃配置、重启服务、重派Stage7.5或重建已冻结ZIP；只有实质新增实验/优化结果或真实新阻塞才交付新证据包，不重复生成准备性报告。此次只核验附件与维护远端总账，未直接修改云机AGENTS.md、未启动模型实验、未验证共享记忆、未改变验收状态。
+
+### 17.18 最终例外批次中间主辅交付独立复核及主线确认（2026-11-29 UTC+08:00）
+
+用户提交KernelForge-Stage75-Mainline-Evidence(1).zip及KernelForge-Auxiliary-Evidence.zip，报告TCR/BA06父审、43要求与16遗留矩阵、主辅封包。实际读取主线839300字节、SHA256 21acd5b82b098733a82dd1a4ebf4853e3f40c376dddf240a44e1c37d2ec9ba55，408成员/407载荷；辅助298981字节、SHA256 67194d199957f17c5a42007e0090c0ad7e0c2acb3d3d9646215400cd54bf44fe，98成员/97载荷。两包CRC、无大小写重复/路径穿越/链接条目、独立实际解压及逐成员摘要读回、SHA256SUMS精确成员集和504载荷字节及摘要均通过；94+28个Python脚本AST解析通过，有限常见凭据格式扫描未命中。不执行包内代码、不重跑工程测试，不据归档断言工程/凭据/任意编码安全；未核验包外冻结后最终归档回执或实时云机检查点。
+
+主线review/COMPLETED_INTAKE_REVIEW.json及review/TCR_BA06_PARENT_INTAKE_REVIEW.json等记录新增候选整改：ICR四环境168通过另20定向通过，原生进程创建永久挂起边界仍未证实；安全候选1394通过但两原始退出码缺失；动态资源96通过；来源合同204通过但官方XML原字节不可得；TCR137通过31跳过、另6历史结果未验证；BA06扩展24用例版本回执、最终变更相关14通过，不替代最终源码完整套件。不同候选、测试层级与重复执行不能简单求和。历史Windows3.12完整IAR 42缺口已有四环境候选证据，16旧问题矩阵保留历史，不凭旧条目重复运行。43项requirements formal_acceptance=false，不等于43个独立Bug或43项候选失败。正式official_xml=BLOCKED_NATIVE_FETCH_SECURITY_ORIGINAL_BYTES_UNAVAILABLE；正式扫描容量0、受保护Windows SID/Linux UID及观察器/时钟未验，production_runtime未修改且未准入，dispatch_completion=NO_ACTUAL_NOTICE_RECEIVED_NO_POLLING_OR_REDISPATCH，unified_candidate_frozen=false，四环境正式全量、五查询、真实图、内核、ABI/KMI均NOT_RUN，Image/vmlinux/config NOT_PRODUCED；远端候选CI未验证，凭据仍open，Stage8/9 NOT_RUN。delivery/HANDOFF_CHECKPOINT.json为MAINLINE_FORMAL_BLOCKED_EXISTING_DISPATCH_TASK_AWAITING_NOTICE、exception_status=AUTHORIZED_IN_PROGRESS、旧计数current_round1/max2/repair_used0、formal_dispatch_count0，明确为§17.12同一最终例外批次中间冻结，不是新的授权、正式结束或实际实时状态证明。只续接原任务并接收其完成通知；不重复派发、不无界轮询、不反复归档，按既有安全合同处理真正硬阻塞。
+
+辅助integration/AUXILIARY_FINAL_STATE_20261129.json和报告表明仅复用六份既有选单及归档：T01 DEFERRED、T02/T03 BLOCKED（76例阻塞原生0）、T04 SKIPPED_DO_NOT_INTEGRATE、T05 BLOCKED、T06 PARTIAL_PASS（27/3/1）；新原生测试、下载、工程复审与生产集成均未发生，不是新功能成果。工具获取安全拒绝不得绕过；无须再安排重复归档或辅助整改轮。
+
+control/MAIN_SCHEDULING_ACK_20261129.json实际入包，recorded_utc=2026-11-29T02:20:43.700968+00:00，MAIN_ACK_INDEPENDENT_AUXILIARY_ALLOWED_WITH_MEASURED_RESOURCE_HEADROOM，main_session_identity_match=true、whole_main_completion_prerequisite=false，主线优先、仅实际资源/限流/依赖/安全阻塞暂停，独立范围及各自ZIP、单构建锁及门禁不变，无活跃配置修改/重派/历史重放。用户报告checkpoint和包外MAIN_ACK已更新读回；未直接取得包外文件或AGENTS.md修订实物、双向共享记忆及新模型/容量测试，不能宣称完全互通。§17.17旧顺序门禁应按已确认最新政策及实际安全/授权条件协调。此次仅独立归档及报告复核和总账更新，不直接操作云机、改变工程验收、新增轮次或派发任务。
