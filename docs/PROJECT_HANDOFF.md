@@ -47,10 +47,10 @@
 | 项目 | 最近记录 |
 | --- | --- |
 | Stage1–7.4 | 历史T09候选软件回归PASS，完整阶段关闭未声称；本次最终候选四环境正式全量回归及CI仍NOT_RUN_BLOCKED，见§17.8。 |
-| Stage7.5 | NOT_ACCEPTED；§17.20续包属于§17.12同一最终例外执行，原历史计数1/2、repairRoundsUsed=0，不新增轮次。官方XML原字节已恢复并与35项固定锁字段匹配；dispatch候选完成通知已收到，不再沿用旧等待状态，不重复派发。132来源候选及208扫描候选分别通过报告回执，正式来源、受保护启动/独立observer/writer、原生进程创建时限、正式扫描容量、统一候选等仍阻塞；正式四环境全量/五查询/真实图DFR/构建/ABI KMI/独立验收NOT_RUN。Stage8/9未运行、凭据未闭环。 |
+| Stage7.5 | NOT_ACCEPTED；§17.28本轮主线恢复对账与归档已核验，同一final_exception_20261129，记录计数1/2、repairRoundsUsed=0（权威账本未重新准入），未增加正式轮次。官方XML已恢复、dispatch候选完成通知已收到的§17.20进展保留。266输入254准入12阻塞；35入口34阻塞1动态未验；22份修改未统一Commit/Tree，GitHub Actions读取403路径已停。93局部PASS=31独立测试×3环境，Windows312未知，记录器修复合成验证；全量本地/云端/连续两轮/真实构建均0。正式来源、受保护执行链、全流扫描、BA06、五查询、真实图DFR、ABI/KMI及独立验收未通过或未运行。迁移完整性/性能收益/凭据未闭环，8/9禁止启动；当前归档不等于工程完成。 |
 | 五项Bazel查询 | 原机历史尝试单列；云机11月29日冻结前正式查询0/5、实际图NOT_RUN。 |
 | 真实构建 | 原机曾启动基线并因MEM_AVAILABLE_LOW停止；云机本次真实内核构建0次。用户报告的归档构建exit1/解压exit0不是内核编译退出码。 |
-| 最新ZIP/设计 | §17.20主线续包独立完整性PASS，132载荷/133成员，SHA256 b6c05a2d606da9d37d59d71c1993df234662797b34e6a3dfb5ff0b1bf092c268；35锁字段、19份JSONL无损还原及候选回执身份核验通过。§17.18主辅旧包保留；续包非正式验收。生产runtime此前两处固定错误事件修改，不再沿用旧modified=false；本次无新增生产修改。 |
+| 最新ZIP/设计 | §17.28主线KernelForge-Stage1-7.5-Full-Regression-Final.zip独立归档PASS：2262095字节、723载荷/724成员、SHA256 173d005174800aec345d3f49b0e2ccdb1553bac2a3de0c57a70d7613e0405cc0。254测试输入仅245载荷入包，9项固定成员门禁排除，不能独立重建完整快照。§17.27副线112合同包独立归档通过但合同部分验收；主副分开，§17.20/18旧冻结包及所有历史保留。 |
 | 远端 | §17.8 113项差异90一致/16不同/6缺失/1历史拒绝，另11项skip-worktree未裁定；最终Commit/Tree和四环境正式回归/CI未绑定，NOT_RUN_BLOCKED。 |
 | 凭据/生产 | 用户报告已轮换，尚未独立闭环，生产准入阻断。 |
 | Stage8/9 | 正式NOT_RUN；8隔离静态前移60不同用例/65次执行，当前全套未重跑；9 Windows隔离合成206不同用例/412次通过执行，非正式验收。 |
@@ -1080,3 +1080,17 @@ control/MAIN_SCHEDULING_ACK_20261129.json实际入包，recorded_utc=2026-11-29T
 current-validation.json固定10源文件+2合同+3库SHA256全部与包内实际字节匹配；hardening54、completion23、delivery21共98PASS/0FAIL/0模型调用，三回执status PASS，WINDOWS_OWNED_SYNTHETIC_ONLY，非本次ChatGPT重跑。WSL2/CI/真实构建/设备/对抗重解析竞态/真实provider载荷捕获范围外。finding-dispositions 13 IMPLEMENTED_TARGETED_CHECKS_PASS、1 IMPLEMENTED_FAIL_CLOSED_OBSERVATION_LIMITS_RETAINED、1 HARDENED_CONDITIONAL_RACE_SCOPE_UNVERIFIED；原14代码缺口有处置记录，不等于全链路安全闭环。凭据closed=false、configuration_applied_to_main=false；无新Stage7.5轮次、主线仍BLOCKED/NOT_ACCEPTED，8/9正式未启动。
 
 续行建议：原S01管线已结束，不再次启动、不覆盖终态/冻结ZIP、不重放既有/未知请求或伪造缺失身份。以实际证据交接主线，直接开展§17.24 S02–S08及§17.26 S09原队列尚未完成项；S01剩余缺口仅在已有授权内进行非重放的证据核对/必要独立隔离验证，不能将新验证冒充旧结果，真正外部/证据硬阻塞如实保留。主模型Max及活跃主线配置不变，候选仅待安全检查点后经实际授权适用。新副线工作根D:/KernelForge-Secondary待实际创建/验证，C→D项目迁移及写入防护、网络/敏感数据技术门禁仍待实际完成，不因旧包通过而标记完成。新任务单独最终ZIP，不重建已冻结112合同交付，必要以摘要引用旧包。此次仅实际附件完整性核验、结果/回执统计、总账更新及继续任务建议；未操作云机、重新执行模型或测试、变更配置或派发任务。
+
+### 17.28 主线无人值守恢复对账及最终归档独立复核（2026-11-29 UTC+08:00）
+
+用户上传KernelForge-Stage1-7.5-Full-Regression-Final.zip。实际读取2262095字节，SHA256 173d005174800aec345d3f49b0e2ccdb1553bac2a3de0c57a70d7613e0405cc0，724成员，全部解包逻辑11124287字节；CRC、成员路径/链接及大小写重复、723载荷SHA256SUMS精确集合、临时目录独立实际解压逐项长度和摘要全匹配；269个Python AST解析无错误，有限常见凭据模式无匹配。未执行包内代码、未复跑工程测试、未取得包外最终登记/依赖恢复回执原件，不宣称全流安全或现场验收。包外登记完成及最终检查器依赖加载问题恢复为USER_REPORTED。254实际测试输入中245入包，4后缀和5 fixtures目录成员固定门禁拒绝，完整身份清单入包，9项原正文未重读/改名/删除，独立归档不能重建完整测试快照。
+
+主线current/STATE_AT_CURRENT_SEAL.json为IN_PROGRESS_RECOVERY_AND_ADMISSION，工程INCOMPLETE_BLOCKED_NOT_ACCEPTED；正式历史计数current_round=1/maximum_rounds=2、repair_rounds_used=0/maximum_repair_rounds=1，权威execution-ledger历史拒绝不重读，非新权威账本核验。当前候选commit/tree=null；项目本地全量0、云端全量0、连续双端0、真实构建0，Stage8/9 DO_NOT_START，credential_event_closed=false。三原生有效回执WINDOWS311/WSL311/WSL312各31测试，独立核对同一31测试ID及同manifest SHA256 5f29284d3088492014bdd11e6bd4157239cf0f85f7f5e8f64e7965b7f12e0fb0，三个原生退出0、0失败错误跳过；仅test_config.py/test_build_timestamp.py/test_validation_schema_gate.py，Windows312缺原始回执及异常，UNKNOWN；4份合成记录器回执不得替代真实环境。记录器并发目录独占锁缺陷实际复现，改为单协调线程串行持久化并合成验证，未证明原丢回执唯一原因或当前协调器正式准入。历史36编排恢复、旧Windows23+23、历史196来源合同分别保留，不相加作全量。静态831已知方法（579仓内+252仓外），39阶段/35入口/14工作流，实际完整动态用例数未知；无独立Stage4.1–4.4原合同不补造。
+
+根因及推进路径：266输入254准入12阻塞，其中10为明确范围排除（1 .opencode配置+9 skills），另2为历史固定拒绝（AGENTS.md、tests/test_security_hardening.py）。35入口34阻塞1动态未验，33入口主源码不在准入清单，122公开源码依赖审计仅范围内；14递归枚举、5同级测试导入、动态Git/EOL依赖闭包未证。Windows/WSL报告同HEAD14467ced92092c564a56d6b5936f7049eb56b62c、Tree a754947495d0e39992d3eb0a430bb2fbc601c9a4，260 tracked；16 tracked修改+6 untracked保护副本尚未统一候选，未提交/推送/派发CI。公开Actions查询HTTP403后停止，不能推断全部GitHub授权都失败。正式ICR03创建时限、typed origin、protected verifier/observer、祖先权限、dispatch/openat2、真实并写、跨UID/SID、全流扫描及BA06等未准入。优先区分可在既有授权内解决的实现/依赖/范围配置缺陷和真正外部硬阻塞；仅走现有合法批准流程取得必要输入与受保护证据，不绕过历史拒绝/认证/扫描、不换路径或伪造回执；整合22修改并核对身份后才经许可推送统一候选、双端全量及正式构建。不要再次以报告整理/封包作为主线工作主体；已封存窄范围结果不重放。新合法全量轮是原合同要求，不是重放旧固定执行身份；是否有新正式修复批次不得擅改。当前有硬阻塞时继续其它安全独立任务，明确所需用户授权或可信输入，不以追加时间/并发解决外部缺口。
+
+迁移实测：D盘总397434408960/已用23850049536/可用373584359424字节（约370.14/22.21/347.93GiB），Windows原生74314去重文件、97硬链接别名、28元数据错误、观察分配23616300792字节，其中WSL VHDX分配20050870272字节（约18.67GiB），guest文件系统已用18724823040字节（约17.44GiB）为另一层计量，不重复相加；观测非原子。后发恢复证据优先于旧WSL未采集报告，35项目HEAD匹配，101 tracked+6 untracked公开Python载荷同字节；75原始集合、历史11旗标、原机5/7独有文件未验，113历史问题范围非缺失计数。不得据22.21GiB推断丢失全部差额，也不为凑100GB恢复无用缓存。主线实际迁移完整性未通过，S09安全迁移和删除0，MAIN_ACK已记录，不重写；主副D盘要求和敏感数据/网络门禁保留。
+
+工具：77安全快照540952字节Gitleaks8.30.1退出0无发现，当前二进制身份未独立证，非全历史/凭据事件闭环；14工作流52 action完整SHA、14 LOW checkout凭据持久化建议未应用，1布尔插值误报；actionlint/zizmor/ast-grep原生未运行，Context7仅相应公开库/文档能力，Firecrawl/Scrapling等仍受原准入限制，RTK排除。旧中文工具报告问号编码损坏，后发机器JSON/报告重写不恢复原文。资源11次采样宿主CPU 0–40%、最低可用内存58214416384字节（约54.22GiB），WSL最低可用32539361280字节（约30.30GiB）、CPU约0.18–3.87%，未见BUILD_TOOL类别；非持续峰值、无可比性能对照或真实构建收益证明。主对话记忆基线PRE_READ_MEMORY.json实际记录同错/异错细则、精确停止条件缺失，其他部分不完整；后发统一合同记录恢复内容，不证明压缩具体因果或重复副线执行。副线112结束仅接收成果，不计主线。用户此前要求提效仍以有效吞吐及主线资源优先为目标，不追求虚假满载。
+
+本次只核验新主线附件并更新总账，未操作现场、变更权限、修复代码、运行测试、派发CI或改变验收状态；最终ZIP成功不等于项目完成。
