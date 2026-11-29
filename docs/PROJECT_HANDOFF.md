@@ -884,3 +884,7 @@ Stage8 条件启动：仅在Stage7.5全部强制门禁通过、真实证据完�
 远端113项对账90一致、16不同、6缺失、1历史拒绝，另11项skip-worktree待裁定；最终Commit/Tree和当前四环境Stage1–7.4正式回归/CI未绑定，NOT_RUN_BLOCKED。Stage8隔离前移12载荷99328字节，7候选配置片段文本副本；56基线与9定向执行涉及60不同用例/65次执行，当前完整套件未重跑；附加项目精确版本与接口、ccache身份、真实Kconfig、ABI/KMI、固件模块及设备仍未验，ADIOS暂缓。Stage9隔离前移26载荷171437字节，Windows normal/optimized合计206不同测试、412次通过执行，非Linux/WSL/CI、真实工程、签名或设备验收。辅助T01 Bazel Profile DEFERRED；T02/T03 BLOCKED（76用例阻塞、原生调用0）；T04 RTK SKIPPED/DO_NOT_INTEGRATE；T05 ast-grep BLOCKED；T06 Gitleaks PARTIAL_PASS（27通过、3失败、1暂缓）；不新增辅助任务。凭据撤销、最小权限、账单、第三方日志与历史影响未独立闭环。
 
 轮次投影仍为ROUND_1_PREPARATION_AND_GAP_REMEDIATION/currentRound=1/repairRoundsUsed=0，报告没有重置或新增正式轮；但候选代码、测试、复审及交付实施已发生，不能仅因计数0认为唯一集中修复尚未消耗。包内冻结前状态并非云机实时或唯一修复已结束的充分证明。后续只核对实际执行历史、已授权唯一修复轮的启动/结束和包外最终检查点；若已经结束仍失败则停止，禁止再次修复；若正在执行则按原授权续接，不重派；状态不清不盲目启动。本次仅总账更新和独立归档复核，未控制云机、未重新整改、未改变正式阶段验收或授权。
+
+### 17.9 主线证据包重复交付识别（2026-11-29 UTC+08:00）
+
+用户单独上传 KernelForge-Stage75-Mainline-Evidence.zip，实物6786039字节，SHA256 85ef636b38475d8029c2b5938c86033ae06faa020edf5b02b2a9cc97ba7da718。ChatGPT直接读取本次附件与§17.8总ZIP内mainline/evidence.zip进行逐字节比对，完全一致；外层及两个分卷CRC通过，两个分卷大小及SHA256与MAINLINE_PARTS.json匹配，2243载荷。重新读取冻结前状态及独立复审处置，仍为Stage7.5 NOT_ACCEPTED、正式五查询0/5、真实构建0次、Stage8/9 NOT_RUN、六项开放、凭据未闭环。此为同一证据的单独交付，不是新候选、新整改轮或新的执行证据，不重复全量复审、不改§0.1状态。实际轮次与包外最终检查点仍待核对；未直接操作云机。
