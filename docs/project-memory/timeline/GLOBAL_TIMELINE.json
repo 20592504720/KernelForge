@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T11:53:11Z",
+  "generated_utc": "2026-12-07T11:59:19Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 391,
-    "dated": 354,
+    "total": 392,
+    "dated": 355,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 237,
+    "registration_known": 238,
     "registration_unknown": 154,
     "a1_increment": 173,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 9
+    "a2_post_timeline_increment": 10
   },
   "source_manifest": [
     {
@@ -68,6 +68,13 @@
       "commit": null,
       "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
       "base_commit": "ba0ea18163763967f56f1775762701dbd999669f",
+      "source": "A2"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md",
+      "commit": null,
+      "blob_sha": "b48ac100a48c7f5aa5d365c9a4f429e7d97f7fda",
+      "base_commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
       "source": "A2"
     }
   ],
@@ -12752,6 +12759,50 @@
       "result_summary": "最新可核对正式UCI验收仍0/78（执行端14+14+20+14+16），不含10管理任务及62联合场景。用户认为成果不理想；A2建议审计结束后按真实依赖与存量任务关闭率集中纠偏，优先真实消费、合法准入、关键路径，减少重复证据整理与非必要新增任务，不削减原分母和安全标准。不是已下发任务或新周期。当前P0最终包已收；P4新综合报告包已收；P1此前专项包及人工回执已核、当前新汇报待收；P3此前阶段包已恢复、当前新汇报待收；P2 09仅材料及封包申请。P0/P1/P3/P4仍未READY，P2正式统一复核未准入；等待其余实际审计证据，不预定新轮次。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
       "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:59:19Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:59:19Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-007",
+        "A2-H-025",
+        "A2-H-049",
+        "A2-TL-20261207-003"
+      ],
+      "supersedes": "A2-TL-20261207-007中补充指令尚未接收的观察；旧失败事实保留",
+      "id": "A2-TL-20261207-011",
+      "record_source": "A2",
+      "record_type": "USER_OBSERVATION_AND_HISTORICAL_RECONCILIATION",
+      "role": "P1",
+      "title": "P1综合报告交付期间连续补丁失败及历史对账",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_CURRENT_USER_SCREENSHOT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md",
+        "commit": null,
+        "blob_sha": "b48ac100a48c7f5aa5d365c9a4f429e7d97f7fda",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9"
+      },
+      "status": "OBSERVED_REPEATED_PATCH_FAILURE_ROOT_CAUSE_UNVERIFIED",
+      "task_ids": [
+        "KF-UCI-01",
+        "P1_REPORT_DELIVERY"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户本次现场截图（不上传原件）；远端固定基线三项历史引用",
+      "result_summary": "用户现场截图显示P1已明确确认收到统一成果交付异常预防补充指令，随后读取archive_common.py（limit=110），至少3次补丁工具调用标记失败，另一次补丁调用仍在工作中，终态未知。截图未展开失败详情，不能断言实际补丁目标、失败码、安全扫描命中、上下文不匹配、空补丁、文件编码或底层根因。与A2-TL-20261207-007中较早独立Edge下载尝试期间补丁失败属于相同可见现象，可能是同一持续事故，不确认独立复发；P1 A2-H-025为历史NATIVE_IO_DENIED附件路径访问限制，不能认定同根因；P4 A2-H-049记录19空补丁及浏览器0字节，根因未证，亦不能归并。此次对账范围为远端主总账、A1首次补录、P1/P4历史、A2上次同步、历史索引、缺件文档、全局时间轴JSON；未找到更早P1完全同类工具故障的明确证据，不等于从未发生。建议停止当前重复补丁尝试而不取消审计；保留失败工具回执并只读核对错误类别及目标文件当前摘要/差异、冻结ZIP和临时服务状态；不继续研发下载工具、不重封、不绕过安全门禁；优先按已知合法原生附件或127.0.0.1单文件普通浏览器交付机制传原ZIP，用户下载后核验字节/SHA并确认停服。若无完整ZIP或必须修改交付脚本，先明确具体最小必要改动和授权，禁止自动回滚/覆盖来源不明的文件。建议未实际派发或执行，P1新报告ZIP仍待实物；正式验收、轮次、预算、STOP与UNKNOWN保持。",
+      "remaining_issues": "补丁错误详情、实际修改目标及现时文件摘要、原ZIP及服务状态、实际交付结果均待核。",
+      "change_reason": "用户本次单独授权历史查询与异常同步",
+      "duplicate_policy": "可能同一持续故障，不重复计独立事故或验收信用"
     }
   ],
   "undated_records": [
@@ -14049,6 +14100,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261207-011",
     "A2-TL-20261207-002",
     "A2-TL-20261207-003",
     "A2-TL-20261207-004",
@@ -14289,5 +14341,5 @@
   ],
   "a1_increment_base_commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
   "a1_coverage_base_commit": "3296c525bdd0e2927c160f4ac0c7bad57d9605da",
-  "a2_post_timeline_base_commit": "ba0ea18163763967f56f1775762701dbd999669f"
+  "a2_post_timeline_base_commit": "a2548cc70a134fddc2c910565565058f1ecae15e"
 }

@@ -11,8 +11,12 @@
 
 A2于 2026-12-07T11:53:11Z 经用户本次单独授权登记9条后到事实，原登记记录保留；同步结束恢复只读。
 
+
+A2于 2026-12-07T11:59:19Z 经单次授权新增1条P1异常及历史对账记录；旧记录保留，随后恢复只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T11:59:19Z | 无单独修订证据 | A2 | [A2-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9) P1综合报告交付期间连续补丁失败及历史对账 |
 | 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11) 管理端单次显式授权写入、默认只读 |
 | 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19) P4浏览器零字节下载及通用交付预案 |
 | 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27) P4全面状态综合归档实际接收及结构审查 |
