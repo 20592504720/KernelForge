@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T13:45:09Z",
+  "generated_utc": "2026-12-07T13:56:55Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 413,
-    "dated": 376,
+    "total": 414,
+    "dated": 377,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 259,
+    "registration_known": 260,
     "registration_unknown": 154,
-    "a1_increment": 192,
+    "a1_increment": 193,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -159,6 +159,13 @@
       "commit": null,
       "blob_sha": "580c549661d69351f79b8e0895834847962e99cc",
       "base_commit": "a8705a994b9fb14a1cf1b206568f3102a1be5cd2",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md",
+      "commit": null,
+      "blob_sha": "a1a925e355f1f18826ad492da84e7e72c5b6257d",
+      "base_commit": "dce458100d2f5855208cc075c6246542101e4242",
       "source": "A1"
     }
   ],
@@ -12951,6 +12958,53 @@
       "duplicate_policy": "不增加正式验收信用"
     },
     {
+      "recorded_utc": "2026-12-07T13:56:55Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:56:55Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-189",
+        "A1-TL-20261207-192",
+        "A1-TL-20261207-182"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-193",
+      "record_source": "A1",
+      "record_type": "USER_OBSERVATION_AND_DEPENDENCY_COORDINATION",
+      "role": "ALL",
+      "title": "D12接收后精确元数据缺口与D10实际交付故障",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md",
+        "commit": null,
+        "blob_sha": "a1a925e355f1f18826ad492da84e7e72c5b6257d",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md#L5-L7"
+      },
+      "status": "D12_REQUEST_RECEIPT_AUTHOR_REPORTED_METADATA_OPEN_D10_DELIVERY_BLOCKED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D01",
+        "D02",
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户截图及当前会话报告/路由咨询",
+      "result_summary": "用户最新截图实际为P3（4号窗口），不是P2。P3作者报告已收到P1的D12九项原申请并定位，AUTH-03四项依赖身份、AUTH-07五项Gap合法接口映射及签发证明仍缺，未知文件名/签发身份保持UNKNOWN。A1建议选项1由A1协调精确补件，继续九份原名回传、独立合同草案、SQLite官方修复来源核验及逐项验证、FLOW-01；已具备条件者先回传，不补造，不关闭未知义务。建议P1从合法原始合同或原owner恢复缺失元数据，不能重复发送旧包。此前用户报告D10构建完成，但链接打不开、实际本地位置不明，状态为作者报告构建完成/实际交付受阻，A1已建议P4定位冻结ZIP、核验真实落盘、提供Windows绝对路径、大小、SHA256及弹窗与普通文字双通道通知，不无故重构。D02/D12/D01/D11路由咨询中A1区分P1前置申请和正式回传：D02前置P1→P0、D12前置P1→P3、D01前置P1→管理端、D11前置P1→P2；正式回传相反，D01共同管理责任需细分。D10由P4→P0/P1/P2/P3。除P3作者报告D12接收外，不因路由咨询推定任何新增转交。实际选择及新增指令执行待证，原门禁、分母、预算及轮次不变。",
+      "remaining_issues": "AUTH-03/07精确元数据、D10真实ZIP交付、实际弹窗选择与回传验收待证",
+      "change_reason": "记录实际新增缺件及交付故障，区分路由与实际转交",
+      "duplicate_policy": "不新增正式任务或验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -15118,6 +15172,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-193",
     "A1-TL-20261207-192",
     "A1-TL-20261207-191",
     "A1-TL-20261207-190",

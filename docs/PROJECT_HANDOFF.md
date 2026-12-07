@@ -85,6 +85,10 @@
 
 [最新依赖交付状态](project-memory/a1/20261207/D07_THREE_TRANSFERS_AND_D03_REQUEST_ZH.md)：用户报告D07已转交P1/P3/P4，P0待转交；P0 D03需P3当前候选十一文件精确清单与许可原件，建议选项1协调，正式签发仍BLOCKED。实际接收采用待证。时间轴413条。
 
+### A1 D12元数据补件及D10交付故障（2026-12-07T13:56:55Z）
+
+[最新依赖协调](project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md)：P3作者报告已收到D12九项原申请，AUTH-03四项依赖身份与AUTH-07五项Gap映射/签发证据仍缺，建议选项1协调并继续独立研发。D10作者报告构建完成但用户无法取得文件，实际交付受阻。时间轴414条。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md
