@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T14:20:09Z",
+  "generated_utc": "2026-12-07T14:30:13Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 425,
-    "dated": 388,
+    "total": 430,
+    "dated": 393,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 271,
+    "registration_known": 276,
     "registration_unknown": 154,
-    "a1_increment": 204,
+    "a1_increment": 209,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -187,6 +187,13 @@
       "commit": null,
       "blob_sha": "540666eb9389bfd1123d7a66afe4b6c61bb0b0fa",
       "base_commit": "2d90442c4c019eec908e4cfac3e363e8f36d6164",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md",
+      "commit": null,
+      "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
+      "base_commit": "506111aece8e6bd899060d644c93be23742c1378",
       "source": "A1"
     }
   ],
@@ -13502,6 +13509,212 @@
       "duplicate_policy": "不新增正式任务或工程验收信用"
     },
     {
+      "recorded_utc": "2026-12-07T14:30:13Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:30:13Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-198",
+        "A1-TL-20261207-203"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-205",
+      "record_source": "A1",
+      "record_type": "AUTHOR_REPORT_OBSERVED_AND_RECOMMENDATION",
+      "role": "P1/P3/P0",
+      "title": "P1 S0缺件复核及新增历史元数据包协调P3/P0",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md",
+        "commit": null,
+        "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L5-L9"
+      },
+      "status": "S0_METADATA_ZIP_REPORTED_DOWNLOAD_STARTED_AUTHORITY_GAPS_OPEN",
+      "task_ids": [
+        "D12",
+        "AUTH-03",
+        "AUTH-07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户提供现场弹窗截图、A1协调建议及本次用户授权；未取得实际ZIP或独立运行证据",
+      "result_summary": "P1弹窗报告P3新版D12九项原AUTH ID/原文件名匹配；AUTH-03四项依赖身份、AUTH-07五Gap合法映射及签发证明未关闭。历史路径涉及package_verified_evidence.py、safe_io.py、credential_guard.py、boundary.py，前三有历史摘要；等价关系未证、许可/发行权UNKNOWN、实际复制0。后续弹窗报告独立S0元数据ZIP 23260字节（四条路径、三摘要、五Gap原行动映射），已启动浏览器下载；作者称CRC、解压、逐文件SHA256及新进程读回通过。A1形成P3核原件、P0协助确认原owner/发行许可、P1独立复核指令；保留AUTH03_FOUR_DEPENDENCIES_MANIFEST.json及G07B/G09/G10/G13B/G14B对应原INTERFACE_METADATA文件身份，禁止转发被拒正文或未经授权源码。",
+      "remaining_issues": "P1→P3实际下载、转交、采用、包SHA、原始权威证据、owner和签发范围待证；指令已形成，实际派发未获用户确认；不重发旧D12。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:30:13Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:30:13Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-194",
+        "A1-TL-20261207-203"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-206",
+      "record_source": "A1",
+      "record_type": "AUTHOR_REPORT_OBSERVED_AND_RECOMMENDATION",
+      "role": "P1/P4",
+      "title": "P1 D10实际采用证据与P4剩余门禁协调",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md",
+        "commit": null,
+        "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
+        "line_start": 11,
+        "line_end": 15,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L11-L15"
+      },
+      "status": "D10_LOCAL_ADOPTION_REPORTED_FORMAL_0_OF_14_TRANSFER_PENDING",
+      "task_ids": [
+        "D10"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户提供现场弹窗截图、A1协调建议及本次用户授权；未取得实际ZIP或独立运行证据",
+      "result_summary": "P1作者报告D10实际接入、10项P1本地用例、17向量、6负向校验，正式0/14。另独立实际采用及质量证据ZIP 260776字节，含实际适配器、65文件局部候选清单、真实命令/双流/exit、JUnit、原生事件、独立Oracle及采用回执；作者称CRC、解压、逐文件SHA256及新进程读回通过，浏览器下载已启动。A1形成P4独立核验、完整Schema标准引擎准入及14门禁逐项复审指令；保留真实宿主、权威签发及跨平台门禁，P1后续复核。",
+      "remaining_issues": "P1→P4实际下载、转交、包SHA、独立采用及正式门禁待证；不将作者报告或局部测试计入正式完成。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:30:13Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:30:13Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-199",
+        "A1-TL-20261207-202"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-207",
+      "record_source": "A1",
+      "record_type": "AUTHOR_REPORT_OBSERVED_AND_RECOMMENDATION",
+      "role": "P2/P4",
+      "title": "D07 V2预检发现当前扫描器身份不一致",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md",
+        "commit": null,
+        "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
+        "line_start": 17,
+        "line_end": 21,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L17-L21"
+      },
+      "status": "P2_CURRENT_SCANNER_IDENTITY_MISMATCH_V2_NOT_CREATED",
+      "task_ids": [
+        "D07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户提供现场弹窗截图、A1协调建议及本次用户授权；未取得实际ZIP或独立运行证据",
+      "result_summary": "P4弹窗报告P2 SAFE_DIAGNOSTIC.json记录的当前扫描器SHA256与D07发行SDK固定副本不同，原生exit=1，P2_CURRENT_SCANNER_IDENTITY_MISMATCH；原规则下命中复现，不代表当前版本扫描通过。V2尚未创建，旧包与13项原件未变。A1建议选项1：P2在合法发行范围提供当前扫描器最小闭包、版本/规则及摘要证明，不含配置凭据；不可合法交付则采用选项2，由P2独立扫描P4 V2候选并回传脱敏结果、身份与退出码。P4继续合法成员整改、证据索引和V2准备，D13/D10继续，禁止降低规则或绕过检测。",
+      "remaining_issues": "选项实际提交、P2响应、扫描器合法交付或独立扫描、V2创建与验证待证；旧D07双向运输已确认但不等于安全准入。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:30:13Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:30:13Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-195",
+        "A1-TL-20261207-203"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-208",
+      "record_source": "A1",
+      "record_type": "AUTHOR_REPORT_OBSERVED_AND_RECOMMENDATION",
+      "role": "P2/P1",
+      "title": "P2 D11三项原名回传及补件ZIP已报告封包",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md",
+        "commit": null,
+        "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
+        "line_start": 23,
+        "line_end": 27,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L23-L27"
+      },
+      "status": "D11_SUPPLEMENT_ZIP_REPORTED_READY_P1_TRANSFER_PENDING",
+      "task_ids": [
+        "D11",
+        "D10",
+        "D08"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户提供现场弹窗截图、A1协调建议及本次用户授权；未取得实际ZIP或独立运行证据",
+      "result_summary": "P2弹窗报告两份原始AUTH全文、精确索引及逐项补件申请独立封包，两个AUTH批次分列；KernelForge-P2-D11-Original-Returns-and-Supplement-20261207.zip，18078字节，13个ASCII成员，报告SHA256 76652ce7e2bc4ffd84ee607992b409b26c635671a0832cfc31ea785cf048a1a2；作者称安全扫描、CRC、实际解压、逐文件摘要及新进程读回通过。已沿8个合法检查点/原合同/执行脚本入口核验，仍缺原100轮累计预算、已消费及UNKNOWN预留完整权威数值、全局slots权威证据，保持UNKNOWN/null及精确补件。A1建议实际转交P1后选项1，P1独立核验原AUTH及文件名、分批次采用并回执；未转交选项2，P2继续D10/D08和既有D07协调。",
+      "remaining_issues": "P2→P1实际转交、文件独立核验、采用回执及权威数值待证；不宣称D11正式准入。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:30:13Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:30:13Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-204"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-209",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "用户授权本次新增协调信息向远端总账同步",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md",
+        "commit": null,
+        "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
+        "line_start": 29,
+        "line_end": 33,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L29-L33"
+      },
+      "status": "ONE_TIME_LEDGER_SYNC_AUTHORIZED_DEFAULT_NO_WRITE_AFTER",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "用户提供现场弹窗截图、A1协调建议及本次用户授权；未取得实际ZIP或独立运行证据",
+      "result_summary": "用户明确要求向远端总账同步信息。本次仅增量登记上述当前会话后到事项，基线已包含D07 P2/P4双向交换A1-202，不重复登记。仅限项目记忆文档分支，完成或中止后恢复默认不写入。",
+      "remaining_issues": "原78项、17条依赖、正式0/78、四窗READY false、构建STOP、Stage7.5 NOT_ACCEPTED、8/9 NOT_RUN、安全/预算/轮次门禁不变；不派发执行任务。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -15669,6 +15882,11 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-205",
+    "A1-TL-20261207-206",
+    "A1-TL-20261207-207",
+    "A1-TL-20261207-208",
+    "A1-TL-20261207-209",
     "A1-TL-20261207-202",
     "A1-TL-20261207-203",
     "A1-TL-20261207-204",

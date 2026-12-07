@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 425 条来源索引记录（388 条有事件日期或原章节日期、37 条日期不确定）。原422条保留，本次A1增量3条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 430 条来源索引记录（393 条有事件日期或原章节日期、37 条日期不确定）。原425条保留，本次A1增量5条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -503,6 +503,11 @@ A1本次全量对账 2026-12-07T14:20:09Z：[五窗第二轮协同补录](../a1/
 | 2026-12-07（DATE） | A1 · P2/P4 | [A1-TL-20261207-202](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md#L5-L9) 用户确认P2与P4 D07双向交换完成 | 2026-12-07T14:20:09Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-203](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md#L11-L15) 五窗第二轮协同总账全量对账及已知缺口 | 2026-12-07T14:20:09Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-204](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md#L17-L21) 用户授权本次全量对账同步并保持后续暂停 | 2026-12-07T14:20:09Z |
+| 2026-12-07（DATE） | A1 · P1/P3/P0 | [A1-TL-20261207-205](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L5-L9) P1 S0缺件复核及新增历史元数据包协调P3/P0 | 2026-12-07T14:30:13Z |
+| 2026-12-07（DATE） | A1 · P1/P4 | [A1-TL-20261207-206](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L11-L15) P1 D10实际采用证据与P4剩余门禁协调 | 2026-12-07T14:30:13Z |
+| 2026-12-07（DATE） | A1 · P2/P4 | [A1-TL-20261207-207](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L17-L21) D07 V2预检发现当前扫描器身份不一致 | 2026-12-07T14:30:13Z |
+| 2026-12-07（DATE） | A1 · P2/P1 | [A1-TL-20261207-208](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L23-L27) P2 D11三项原名回传及补件ZIP已报告封包 | 2026-12-07T14:30:13Z |
+| 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-209](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L29-L33) 用户授权本次新增协调信息向远端总账同步 | 2026-12-07T14:30:13Z |
 | 2026-12-07（日期） | A2 · P0 | [A2-H-017](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227) UCI G0基线及母子包差异 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-025](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331) 会话恢复与附件准入 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-026](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344) UCI 14项与本地28项 | 2026-12-07T11:02:52Z |
