@@ -45,6 +45,10 @@
 
 [本次P2/P3交付与授权详情](project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md)：P0/P4由A2已接收，P2阶段09及P3新全面汇报由A1接收，均非正式接受。用户明确P1任务未结束，仍待新综合ZIP；综合材料4/5，正式0/78，四窗READY false。P1连续补丁故障后置必办事项 A2-TL-20261207-012 保留，待本轮五窗实际收尾再安排，不提前打断或新增任务。P2/P3短运输ACK待实际追加确认。原STOP、UNKNOWN、凭据、预算及轮次保持。共同时间轴增至399条。
 
+### P1旧冻结包再次交付及新汇报缺口（2026-12-07T12:23:45Z，A2单次授权）
+
+[P1交付状态补录](project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md)：本次实际上传ZIP与原14,457,043B冻结包SHA及CRC完全一致，非本轮新全面汇报。作者称补丁与封包停止、源码未变，根因UNKNOWN，审计未取消；云电脑实际落盘、停服及新报告待证。依据A1最新记录，本轮新综合材料仍4/5，P1待收；后置必办整改保留未派发。时间轴400条。本次授权结束恢复只读。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md

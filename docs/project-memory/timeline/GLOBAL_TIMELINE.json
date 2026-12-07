@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T12:19:22Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-07T12:23:45Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 399,
-    "dated": 362,
+    "total": 400,
+    "dated": 363,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 245,
+    "registration_known": 246,
     "registration_unknown": 154,
     "a1_increment": 179,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 11
+    "a2_post_timeline_increment": 12
   },
   "source_manifest": [
     {
@@ -90,6 +90,13 @@
       "blob_sha": "db6ce7500c72cc7d4cb332b6f86503430815b5cd",
       "base_commit": "82257c265d63acfc30f07e1cb1193af0eb5271d9",
       "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md",
+      "commit": null,
+      "blob_sha": "30b35011c61d22825a268745eb69a34aca624caa",
+      "base_commit": "40dc002ca2481d804eed6b3664b17845ba3d3142",
+      "source": "A2"
     }
   ],
   "dated_records": [
@@ -13128,6 +13135,53 @@
       "remaining_issues": "五窗本轮实际收尾、P1原始错误回执、根因复现、修复尝试与复验均待后续实际执行。",
       "change_reason": "用户本次明确授权登记后置必办整改",
       "duplicate_policy": "关联原故障，不重复计事故或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T12:23:45Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T12:23:45Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-026",
+        "A2-H-027",
+        "A2-TL-20261207-011",
+        "A2-TL-20261207-012",
+        "A1-TL-20261207-178",
+        "A1-TL-20261207-179"
+      ],
+      "supersedes": "补充A2-TL-20261207-011的重复补丁已停止及旧包再次接收事实，不关闭根因或新全面汇报",
+      "id": "A2-TL-20261207-013",
+      "record_source": "A2",
+      "record_type": "AUTHOR_REPORT_AND_EXTERNAL_BYTE_CHECK",
+      "role": "P1",
+      "title": "P1停止补丁及封包，原冻结ZIP再次完整接收，新全面汇报仍未交付",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION_AND_UPLOAD",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md",
+        "commit": null,
+        "blob_sha": "30b35011c61d22825a268745eb69a34aca624caa",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md#L5-L9"
+      },
+      "status": "ORIGINAL_FROZEN_ZIP_VERIFIED_NEW_REPORT_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "P1_REPORT_DELIVERY",
+        "P1_PATCH_FAILURE_POST_CYCLE"
+      ],
+      "candidate_cid": "920642036c195bf88ab422e4a82514985c3fa5adb15e0bf142a9b87ebccf6443",
+      "evidence_locator": "原冻结ZIP实际上传副本，14457043B，SHA256 91ad6d4e730d4e60656807a5fbb63e7ac903e39175975e641a41396afd33ce33；本次重新核验字节及CRC；用户转达作者报告",
+      "result_summary": "P1作者回报已停止补丁和封包，审计任务未取消；只读核验称archive_common.py、52份源码及原冻结ZIP未变；补丁失败原始报错缺失，根因为UNKNOWN。作者提供仅本机127.0.0.1单文件临时下载服务、最长30分钟，要求用户普通浏览器保存后提供云电脑完整落盘路径，核对大小及摘要后关闭服务并确认进程/端口终止。A2本次实际读取用户上传的ZIP副本，重新计算大小14457043B、SHA256 91ad6d4e730d4e60656807a5fbb63e7ac903e39175975e641a41396afd33ce33、5305成员、64305038B展开大小、CRC全部通过；身份与A2-H-026原冻结包完全一致，不是本轮新增全面任务完成情况审计包。未连接云电脑或访问其本机下载服务，不能确认实际落盘路径、下载来源或停服，52份源码及archive_common.py未变为作者报告而非本次独立主机核验。原冻结包再次接收不得增加独立工程信用，不重复审查已知同一字节归档。依据A1最新174至179记录，P2/P3新综合材料由A1接收，P0/P4由A2接收，新全面汇报仍为4/5，P1尚未收尾；正式0/78、四窗READY false、62联合场景未验。P1后置强制根因定位与实际修复尝试仍待本轮五窗统一研发实际收尾，不提前下发。建议用户向P1提供实际保存文件路径并核对摘要、确认关服，另要求P1说明新全面汇报现状和合法交付路径，不将旧包重交冒充新报告。保持历史任务、预算、STOP、UNKNOWN、安全门禁不变。",
+      "remaining_issues": "云电脑落盘及停服回执、新全面汇报ZIP、补丁根因定位和修复均待证。",
+      "change_reason": "用户本次单次授权补录实际接收与状态差异",
+      "duplicate_policy": "同一旧包不重复授予工程或新交付信用"
     }
   ],
   "undated_records": [
@@ -14425,6 +14479,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261207-013",
     "A1-TL-20261207-174",
     "A1-TL-20261207-175",
     "A1-TL-20261207-176",
@@ -14673,5 +14728,5 @@
   ],
   "a1_increment_base_commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
   "a1_coverage_base_commit": "3296c525bdd0e2927c160f4ac0c7bad57d9605da",
-  "a2_post_timeline_base_commit": "769fb4998f4d288bb9ae82b6c215f46503a35b39"
+  "a2_post_timeline_base_commit": "40dc002ca2481d804eed6b3664b17845ba3d3142"
 }
