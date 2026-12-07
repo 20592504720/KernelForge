@@ -60,8 +60,13 @@ A2于 2026-12-07T15:34:32Z 经用户单次授权登记1条D11后到核验回执�
 
 A1于 2026-12-07T15:43:46Z 按用户本次授权登记4条预检、交付问题及长期规范记录；原446条保留，完成后恢复默认不写入。
 
+A2于 2026-12-07T16:01:35Z 经用户单次授权增量登记3条后到转交及共同基线接续记录；原450条保留，结束恢复只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T16:01:35Z | 无单独修订证据 | A2 | [A2-TL-20261208-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L5-L10) D10 P4独立增量包四窗转交用户确认 |
+| 2026-12-07T16:01:35Z | 无单独修订证据 | A2 | [A2-TL-20261208-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L12-L17) P3指定专项文件向P1转交用户确认 |
+| 2026-12-07T16:01:35Z | 无单独修订证据 | A2 | [A2-TL-20261208-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L19-L24) A2读取A1/A2共同450条基线及接续最新管理规范 |
 | 2026-12-07T15:43:46Z | 无单独修订证据 | A1 | [A1-TL-20261207-220](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L5-L9) P1原环境Worker导入预检通过及P0附件仍缺 |
 | 2026-12-07T15:43:46Z | 无单独修订证据 | A1 | [A1-TL-20261207-221](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L11-L15) P2交付弹窗不可复制且正文未列路径 |
 | 2026-12-07T15:43:46Z | 无单独修订证据 | A1 | [A1-TL-20261207-222](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L17-L21) 五窗统一交付规范：浏览器优先、原生链接第二、可复制路径强制保底 |

@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T15:43:46Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-07T16:01:35Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 450,
-    "dated": 413,
+    "total": 453,
+    "dated": 416,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 296,
+    "registration_known": 299,
     "registration_unknown": 154,
     "a1_increment": 223,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 18
+    "a2_post_timeline_increment": 21
   },
   "source_manifest": [
     {
@@ -225,6 +225,14 @@
       "blob_sha": "03ae4220b80c71cbfdf9afe379a49b4675427364",
       "base_commit": "e4a1857674a22ebb01f5eee6dd370a88c367a3d5",
       "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md",
+      "commit": null,
+      "blob_sha": "ee40d3de71ab9bb0e75130c2805de98e04c0af3c",
+      "base_commit": "f0a55d72a9dc3be9ea1c3cfa6d9b25a1e0f7b33a",
+      "source": "A2",
+      "scope": "user-confirmed D10 and P3 transfers; shared baseline reconciliation"
     }
   ],
   "dated_records": [
@@ -16827,6 +16835,137 @@
       "remaining_issues": "P2→P1回执实际转交、P1登记和勘误采用待确认；独立原生运行、产品回归、专业复审、SDK采用、真实业务消费及正式准入未通过或未验；原100轮累计事实、预算、UNKNOWN预留及可信slots未知，global_headroom=null；P2正式0/20 PARTIAL_BLOCKED。",
       "change_reason": "用户本次单次授权同步D11后到事实，完成或中止恢复A2只读",
       "duplicate_policy": "后续核验回执，关联原材料和采用反馈，不重复计工程信用"
+    },
+    {
+      "id": "A2-TL-20261208-001",
+      "record_source": "A2",
+      "role": "P4/P0/P1/P2/P3",
+      "record_type": "USER_CONFIRMED_TRANSFER",
+      "title": "D10 P4独立增量包四窗转交用户确认",
+      "event_date_text": "2026-12-07至2026-12-08（本会话，具体事件日未证）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_CONVERSATION_DATE_RANGE_EXACT_EVENT_DATE_UNVERIFIED",
+      "recorded_utc": "2026-12-07T16:01:35Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:01:35Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "ee40d3de71ab9bb0e75130c2805de98e04c0af3c",
+        "line_start": 5,
+        "line_end": 10,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L5-L10"
+      },
+      "status": "TRANSFER_USER_CONFIRMED_RECEIVER_ADMISSION_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "D10"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户本会话明确转交确认及文件列表截图；KernelForge-P4-D10-Independent-Increment-20261207.zip（扩展名按会话命名）",
+      "result_summary": "用户询问P4新D10材料转交对象，A2按既有D10通用方向建议P0/P1/P2/P3；随后用户确认已转交。截图可见KernelForge-P4-D10-Independent-Increment-20261207归档名称；按会话登记为ZIP，扩展名未在截图显示。该增量包并非已独立核验的旧D10材料，具体成员、字节、SHA256、绝对路径未提供。",
+      "remaining_issues": "四接收窗准入、实际字节/摘要、采用与运行验证待证；具体增量适用范围待原件核实。D10四外件、合法完整复跑及P4独立复验门禁不变。",
+      "related_ids": [
+        "A1-TL-20261207-210",
+        "A1-TL-20261207-212",
+        "A1-TL-20261207-218",
+        "A1-TL-20261207-220"
+      ],
+      "supersedes": null,
+      "change_reason": "用户明确授权本次同步所有新增事实",
+      "duplicate_policy": "后到转交/管理接续记录，不重复计已有来源或正式工程信用"
+    },
+    {
+      "id": "A2-TL-20261208-002",
+      "record_source": "A2",
+      "role": "P3/P1",
+      "record_type": "USER_CONFIRMED_TRANSFER",
+      "title": "P3指定专项文件向P1转交用户确认",
+      "event_date_text": "2026-12-07至2026-12-08（本会话，具体事件日未证）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_CONVERSATION_DATE_RANGE_EXACT_EVENT_DATE_UNVERIFIED",
+      "recorded_utc": "2026-12-07T16:01:35Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:01:35Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "ee40d3de71ab9bb0e75130c2805de98e04c0af3c",
+        "line_start": 12,
+        "line_end": 17,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L12-L17"
+      },
+      "status": "TRANSFER_USER_CONFIRMED_ARTIFACT_IDENTITY_PENDING",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户本会话转交确认；文件身份UNKNOWN",
+      "result_summary": "用户明确同时完成P3要求转交P1的一个文件；仅登记P3→P1运输确认。具体文件名、所属依赖、大小、成员及摘要未知；不能推定为D12、AUTH补包或截图中P3 Round02续接任务包。",
+      "remaining_issues": "P1接收登记、文件身份、附件准入、采用及对应依赖闭环待证。",
+      "related_ids": [
+        "A1-TL-20261207-216",
+        "A1-TL-20261207-217"
+      ],
+      "supersedes": null,
+      "change_reason": "用户明确授权本次同步所有新增事实",
+      "duplicate_policy": "后到转交/管理接续记录，不重复计已有来源或正式工程信用"
+    },
+    {
+      "id": "A2-TL-20261208-003",
+      "record_source": "A2",
+      "role": "ALL",
+      "record_type": "MANAGEMENT_RECONCILIATION",
+      "title": "A2读取A1/A2共同450条基线及接续最新管理规范",
+      "event_date_text": "2026-12-07至2026-12-08（本会话，具体事件日未证）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_CONVERSATION_DATE_RANGE_EXACT_EVENT_DATE_UNVERIFIED",
+      "recorded_utc": "2026-12-07T16:01:35Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:01:35Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "ee40d3de71ab9bb0e75130c2805de98e04c0af3c",
+        "line_start": 19,
+        "line_end": 24,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L19-L24"
+      },
+      "status": "READ_ONLY_RECONCILIATION_COMPLETED_NO_NEW_ACCEPTANCE",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "固定基线 f0a55d72a9dc3be9ea1c3cfa6d9b25a1e0f7b33a；共同JSON、两视图、A1后到来源及A2-019",
+      "result_summary": "A2实际只读核对450唯一ID、450事件视图、296登记视图，A1 223/A2 73/历史共享154。A2接续A1最新三层交付规则与100轮新会话恢复裁决；P1既有综合材料已收5/5非本轮最终交付，P1 Worker导入预检作者报告通过但完整复跑NOT_RUN；A2-019 D11后到核验优先于旧待转交状态，P2→P1回执仍待确认；P2另一次定位异常具体包未知。旧A2投影仍为历史，后到事实优先。",
+      "remaining_issues": "未同步的对方会话及五窗实时情况不可观察；原件/权威/真实运行缺口不因管理对账关闭。用户本次单次授权仅同步当前新增事实，结束恢复只读。",
+      "related_ids": [
+        "A2-TL-20261207-019",
+        "A1-TL-20261207-214",
+        "A1-TL-20261207-217",
+        "A1-TL-20261207-220",
+        "A1-TL-20261207-221",
+        "A1-TL-20261207-222",
+        "A1-TL-20261207-223"
+      ],
+      "supersedes": null,
+      "change_reason": "用户明确授权本次同步所有新增事实",
+      "duplicate_policy": "后到转交/管理接续记录，不重复计已有来源或正式工程信用"
     }
   ],
   "undated_records": [
@@ -18124,6 +18263,9 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261208-001",
+    "A2-TL-20261208-002",
+    "A2-TL-20261208-003",
     "A1-TL-20261207-220",
     "A1-TL-20261207-221",
     "A1-TL-20261207-222",
