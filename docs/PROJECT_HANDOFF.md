@@ -93,6 +93,10 @@
 
 [本次补录及同步暂停裁决](project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md)：D10本地位置已找到（用户报告），四窗转交/采用待证；P1 D07静态回执应回P2；P2 D11三原申请已定位、两项权威事实缺失；P4 D07作者报告13/13消费者验证通过，限定TEST_ONLY，REAL_VERIFIED=false，待转交P2及真实验证。用户仅授权本次同步，完成后继续暂停逐次远端写入。全局时间轴418条，A1 197条。原安全门禁、任务分母和A2记录不变。
 
+### A1本次一次性同步：D12回传及D07安全整改（2026-12-07T14:10:25Z）
+
+[本次增量记录](project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md)：用户报告P3最新版D12已转交P1，待逐ID复审；P4 D07采用回执在P2触发SENSITIVE_PAYLOAD，13项未获P2采用，需合规脱敏重发，不绕过守卫；P4历史19次空补丁和旧浏览器0B下载根因仍UNKNOWN，需合法诊断原件及定向复现整改；D10作者报告已解决文件取用交付，四窗实际转交采用未确认。本次同步后继续暂停逐次写入。时间轴422条，A1 201条。原安全门禁、任务量及A2记录不变。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md

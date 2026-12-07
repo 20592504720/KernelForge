@@ -45,8 +45,14 @@ A1于 2026-12-07T13:56:55Z 登记D12元数据补件及D10交付故障1条。
 
 A1于 2026-12-07T14:05:33Z 按用户仅本次授权补录4条，后续继续暂停逐次同步。
 
+A1于 2026-12-07T14:10:25Z 按用户本次授权补录4条，后续继续暂停逐次同步。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-198](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L5-L9) 用户报告P3最新版D12回传已转交P1 |
+| 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-199](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L11-L15) P4 D07采用回执触发P2 SENSITIVE_PAYLOAD安全门禁 |
+| 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-200](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L17-L21) P4历史空补丁及零字节下载根因证据缺失 |
+| 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-201](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L23-L27) 用户再次授权仅本次同步A1新增事项 |
 | 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-194](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L5-L9) D10本地文件已定位及P1 D07静态回执路由 |
 | 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-195](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L11-L15) P2 D11三项原申请接收核验及预算与容量权威缺口 |
 | 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-196](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L17-L21) P4 D07本地TEST_ONLY采用回执与13项消费者验证 |
