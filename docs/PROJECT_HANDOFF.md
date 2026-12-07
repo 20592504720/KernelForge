@@ -8,6 +8,10 @@
 
 机器入口：[当前状态](project-memory/a2/20261207/CURRENT_STATE.json) · [历史事件](project-memory/a2/20261207/RECORD_INDEX.json) · [归档身份](project-memory/a2/20261207/EVIDENCE_INDEX.json) · [UCI任务](project-memory/a2/20261207/UCI_TASK_INDEX.json) · [缺件协调](project-memory/a2/20261207/MISSING_AND_COORDINATION_ZH.md)。来源A2；2026-12-07T11:02:52Z；旧正文不改。若另有更新的用户裁决或实证，先核验来源，再增量记录，冲突由用户裁定。
 
+### 全局时间轴与最近更新（2026-12-07，A2建立）
+
+**[全局时间轴（事件日期）](project-memory/timeline/GLOBAL_TIMELINE.md) · [最近登记与修订](project-memory/timeline/LATEST_CHANGES.md) · [机器索引](project-memory/timeline/GLOBAL_TIMELINE.json) · [A1/A2共同维护规范](project-memory/timeline/TIMELINE_POLICY.md)。** 覆盖原总账编号章节和已有A2历史记录，事件、登记、修订时间分开，未知不补造；历史补录按实际日期归位。原正文保持不变，两端共同增量维护同一索引，不授新工程权限。索引建立记录时间 2026-12-07T11:19:06Z。
+
 
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
