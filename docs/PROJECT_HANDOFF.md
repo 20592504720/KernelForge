@@ -1,5 +1,14 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## A1/A2共同恢复入口（2026-12-07，A2增量）
+
+**现行共同管理规范及最新状态先读 [A2历史补录与协同导航](project-memory/a2/20261207/README.md)，再读下方历史§0.1及对应原合同。** A1、A2平级，禁止覆盖对方历史或重复派发。用户本次授权仅文档分支增量同步，不授执行端研发。已保留原有正文及历史轮次记录。
+
+当前 KF-UCI-01：P0/P1/P3/P4仍未READY，P2优先自身解阻后等待四窗READY才正式联合复核；合法最小材料可提前交换。正式构建STOP、Stage7.5 NOT_ACCEPTED、Stage8/9 NOT_RUN、凭据事件未闭、全局实际余量UNKNOWN；不因本次同步重新开启正式轮次。P0 0/14、P1 0/14、P2 0/20、P3 0/14、P4 0/16正式接受。P2最新09仅作者阶段报告且执行连接阻塞，综合ZIP未生成。P0/P3专项原件本次从资料库恢复，仅字节/CRC和报告核查，不等同专业验收；P1/P4既有独立字节核验及P1人工回执另列。P0前端30万与目录105万冲突、P1 35万实验失败后回退30万、P2/P3/P4错误buffer磁盘修复，运行时待证。不得从旧§0.1或本段派发新任务。
+
+机器入口：[当前状态](project-memory/a2/20261207/CURRENT_STATE.json) · [历史事件](project-memory/a2/20261207/RECORD_INDEX.json) · [归档身份](project-memory/a2/20261207/EVIDENCE_INDEX.json) · [UCI任务](project-memory/a2/20261207/UCI_TASK_INDEX.json) · [缺件协调](project-memory/a2/20261207/MISSING_AND_COORDINATION_ZH.md)。来源A2；2026-12-07T11:02:52Z；旧正文不改。若另有更新的用户裁决或实证，先核验来源，再增量记录，冲突由用户裁定。
+
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md

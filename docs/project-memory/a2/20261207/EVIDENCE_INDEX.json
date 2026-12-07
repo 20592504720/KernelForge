@@ -1,0 +1,440 @@
+{
+  "schema": "kf.memory.a2.archive-index.v1",
+  "recorded_utc": "2026-12-07T11:02:52Z",
+  "record_source": "A2",
+  "verification_scope": "仅本次实际可访问ZIP原字节SHA256及外层CRC；非全成员重新解压/专业验收，不公开原包",
+  "archives": [
+    {
+      "role": "P0",
+      "name": "C04-P0-evidence-and-source-20261205.zip",
+      "bytes": 370406,
+      "members": 138,
+      "sha256": "aa26dd213806dcb671cc2058f2f0bf4471ecb83f16ac0976a4dad99475c0eb95",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge-P0-Mainline-Final-20261201.zip",
+      "bytes": 1259859,
+      "members": 438,
+      "sha256": "9544ce0fd937cebf494d40aa48400b902f0b8c7ce0a7452a014205b1621864c3",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge-P0-ElevenRounds-Final-Consolidated.zip",
+      "bytes": 602793,
+      "members": 240,
+      "sha256": "2da52e95c4ed19471d876507ea46c98651d45433e56889dd32bb8342fb8b6739",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge-P0-R10-V2-Final-20261203.zip",
+      "bytes": 189626,
+      "members": 76,
+      "sha256": "d65da613af576fe16faa9469e9977b6f6fdec147b9cff08ea6f56b5770559396",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge-P0-Cycle02-Context-Recovery-Consolidated-20261204.zip",
+      "bytes": 1509810,
+      "members": 903,
+      "sha256": "cc000e539f2b7d485884d9696b48c0ec325217847752d1973aafe88a7047b8e6",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge_P0_C05_严重阻塞攻坚与跨窗口集成任务包.zip",
+      "bytes": 193617,
+      "members": 9,
+      "sha256": "c12b85eec946d77ead838adb502ac17181c18c58845519a2245f46056b6a2c25",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge-P0-Next-Execution-C04-C05-Continuation-V1.0-20261206.zip",
+      "bytes": 3367744,
+      "members": 137,
+      "sha256": "42ec36e9d34192bdcdbc71832e875441963d714c304920e26245c07b0af41d9f",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "P0-C05-UNBLOCK-INTEGRATION-FINAL-P0-C04-STOCK-RECOVERY-20261205-01-PARTIAL-BLOCKED.zip",
+      "bytes": 4831135,
+      "members": 701,
+      "sha256": "226dec28b681c5f580fe2f3bf6c96635d45d90920aa14a474e90f85d176f8b5c",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KF-UCI-01_P0_WINDOW1_G0_BASELINE_20261207_01.zip",
+      "bytes": 40649,
+      "members": 15,
+      "sha256": "df962409464dc6364e2d97578c3539484f17a1a0cbd4e7def236aa7f34edd30b",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-S10-Final-Consolidated.zip",
+      "bytes": 133437,
+      "members": 75,
+      "sha256": "cd47260930e0b652f364a68049a72a8af276791e5931870a570f24829223807a",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated-Corrected.zip",
+      "bytes": 441815,
+      "members": 240,
+      "sha256": "277564d5506f90c516df52d26087979963e8f8c9c19e0272d178e87dbdeeefff",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-R01-R10-Final-Consolidated-REVISED.zip",
+      "bytes": 64794,
+      "members": 18,
+      "sha256": "a12f928f5244f9a7cf383c903b8e4da79c28f613fecd0800f7cdb1eb29596e59",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-ROOT-00-Provider-Context-and-Step-Limit-Root-Cause-Final-Consolidated.zip",
+      "bytes": 2656269,
+      "members": 1141,
+      "sha256": "7eecc96876b71068e231553f1b7a7f4aa1f5c155ae8310785d1de5331a0e1fd4",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-Cycle02-Continuity-Core-and-Carryover-Final-Consolidated.zip",
+      "bytes": 1764552,
+      "members": 776,
+      "sha256": "87642c28294db2c0747c8058ffc4b7afeb99f83641395ef7aadbef8d574c8900",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-Cycle03-Native-Continuity-Gap-Closure-and-Recovery-Final-Consolidated.zip",
+      "bytes": 2018562,
+      "members": 1208,
+      "sha256": "75226fa0fd503c22a74ae19faa2c940e925581931160fe9784c0df6bfc4a8b85",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence(2).zip",
+      "bytes": 13775389,
+      "members": 4980,
+      "sha256": "27d368fc681bc901b47fa0d84e005e2a8847723609eebbfa11f67320c2ab3d2b",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-C04-Compaction-Recovery-Unified-Evidence.zip",
+      "bytes": 14360595,
+      "members": 5102,
+      "sha256": "a371f5259c8c030a5c9c039a758c2f94cc0ae836bc7a72f8bf6e8bedbd61ac2c",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-KF-UCI-01-V1.0-Scoped-Comprehensive-Evidence.zip",
+      "bytes": 14457043,
+      "members": 5305,
+      "sha256": "91ad6d4e730d4e60656807a5fbb63e7ac903e39175975e641a41396afd33ce33",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge-P2-AgentBridge-Final-Consolidated.zip",
+      "bytes": 3192710,
+      "members": 853,
+      "sha256": "2d165c6ece5faf62993be352eb6ed3c5a956703fc5a933ab4e6e36afb0fddcad",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge-P2-AgentBridge-Complete-Final-Consolidated.zip",
+      "bytes": 40165233,
+      "members": 18332,
+      "sha256": "6df3bac7ff8a713aafc8a6a139bbfd7a58a2f28c55eab8ddbc4b35287e29025f",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge-P2-R01-R10-Final-Consolidated.zip",
+      "bytes": 11143850,
+      "members": 2312,
+      "sha256": "f7855e2f56de0658eba060843a9392b0d1a0d586d7a5ff92487f730ba97c92fe",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge-P2-Cycle01-RootCause-ControlArchitecture-Final-Consolidated.zip",
+      "bytes": 3578949,
+      "members": 577,
+      "sha256": "49b39e9d9b9bfc8a88be660d879096bd1fb78c65fbbe5e99f95483615a7acc16",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge-P2-Cycle03-Control-L2-and-Bidirectional-Bridge-Final-Consolidated(1).zip",
+      "bytes": 8368848,
+      "members": 1516,
+      "sha256": "e303701f44aeba30b859385fa1b01339c182212d6797332dec099e86d8a62c90",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge_P2_V2.3_全量解阻与真实双向互联攻坚任务包.zip",
+      "bytes": 652413,
+      "members": 342,
+      "sha256": "e0c69bbcd156aeeb1fdddc35b9510331a4214fb8d906a08758daf042c552f66f",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge-P3-Collaboration-Final-Consolidated.zip",
+      "bytes": 2474599,
+      "members": 913,
+      "sha256": "813fd032ffd5ba44d991562b7a13546504544678573566e4160718e428023f1e",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge-P3-Technical-Remediation-Final-Consolidated.zip",
+      "bytes": 2763529,
+      "members": 976,
+      "sha256": "4d19aea387f38f98bec6941c5c71bbabeb3243231b59465baae4fddad1784423",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge-P3-ElevenRounds-Final-Consolidated.zip",
+      "bytes": 6950704,
+      "members": 1216,
+      "sha256": "6149ded761715bd8d143e9f47bdb10601794f4d84b6f3b325711eb037e49a850",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge-P3-Ordinary-R01-R10-Continuation-Final-Consolidated.zip",
+      "bytes": 677369,
+      "members": 294,
+      "sha256": "efc8604fa72be7b4fc40a2d15d84d69ad648a0dd3fddea225a10f44aa6cb2ae9",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "P3-ORDINARY-R01-R10-V1.2-FINAL-PARTIAL-BLOCKED-20261205.zip",
+      "bytes": 1616537,
+      "members": 637,
+      "sha256": "3896b6497ba3fbda858a1952b78db06d5c51dc4a66dd1faf136571b86fd8b7b6",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "P3-ORDINARY-V1.3-REMEDIATION-FINAL-PARTIAL_BLOCKED.zip",
+      "bytes": 1845569,
+      "members": 103,
+      "sha256": "8291731d6269e664344fe732b9d0e4a05d31e23c614f826b1e57a075433b78fa",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "P3-V13-A1-FOLLOWUP-01-PARTIAL_BLOCKED.zip",
+      "bytes": 4365944,
+      "members": 534,
+      "sha256": "d17873beb4bb5d41fedb5d079a08f313f3bd9fdfffa0121c35a54cf0c882d978",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "P3-V13-A1-FOLLOWUP-02-PARTIAL_BLOCKED.zip",
+      "bytes": 8678174,
+      "members": 593,
+      "sha256": "6ef30d8b7bae596f80b4732d7bbf99c04ec57e2f719034c5a62c48e11a891d87",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge_P3_V1.3_A2_存量全量整改与本地闭环任务包.zip",
+      "bytes": 696562,
+      "members": 298,
+      "sha256": "cd7bddf8d3b67f94d0c0d45d4a41088dbaa325bd587336758dc78e40079dc77d",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge-P3-KF-UCI-01-Window4-V1.0-PARTIAL_BLOCKED.zip",
+      "bytes": 5044176,
+      "members": 2624,
+      "sha256": "9b6f0b00bd9e5c9bb3cd021a837cb7c9c230fc304eea3883f17bfb058eca033f",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-P4-Cycle01-Quality-Architecture-Final-Consolidated.zip",
+      "bytes": 2790672,
+      "members": 886,
+      "sha256": "b154bb934f728aad6d3938dd2ca2d93bc14ab9d8318e269069962cc6b0bc8384",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-P4-Cycle04-Waiting-0001.zip",
+      "bytes": 2260741,
+      "members": 1287,
+      "sha256": "3e797f882a0f2bbef2d204cc85dafd355801ff24ef10e1b38a1df85d9f7b1f5a",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge_P4_Cycle04_V1.3_全量自主攻坚与五窗口质量协议任务包.zip",
+      "bytes": 661747,
+      "members": 426,
+      "sha256": "38bc584cfb856ee62ed936e24bdfd66bfb802af4a1e19f85ed6ec267f2454e37",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-P4-Cycle04-V13-Static-0001.zip",
+      "bytes": 4078071,
+      "members": 1790,
+      "sha256": "aa56e1f111269013e8c118d5e994272ae215169e7b3dff96b57c7b5be45e5bf6",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-P4-Cycle04-Consolidated-0001.zip",
+      "bytes": 4666774,
+      "members": 1843,
+      "sha256": "9563d2e8d358aa0756742b946b94af51f7215ba154f3955695f70c6fe530dd90",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-P4-KF-UCI-01-Scoped-0001.zip",
+      "bytes": 182846,
+      "members": 84,
+      "sha256": "86c233fad4c4f4cf6d07a8232ef6b57fe9e6583b6ab85d8b4317263e825bc44e",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "ALL",
+      "name": "KernelForge-KF-UCI-01-V1.0-20261206.zip",
+      "bytes": 66854,
+      "members": 14,
+      "sha256": "b59c2cb5ea9bcc7ef7f8191dc70297c05712a72419628fe734904a4fd1539cf1",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P0",
+      "name": "KernelForge-KF-UCI-01-P0-Window1-V1.0-Role-Isolated.zip",
+      "bytes": 25928,
+      "members": 10,
+      "sha256": "29b8d1a225b766cc0f55d3e42110b5ffe4882238acfa34bd63fb1e1cdbcdfa45",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P1",
+      "name": "KernelForge-KF-UCI-01-P1-Window2-V1.0-Role-Isolated.zip",
+      "bytes": 25021,
+      "members": 10,
+      "sha256": "0739ec3af4cb6a597b593b27508898c5d953d1bad82b1214c9a67e6dd469d535",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P2",
+      "name": "KernelForge-KF-UCI-01-P2-Window3-V1.0-Role-Isolated.zip",
+      "bytes": 30168,
+      "members": 10,
+      "sha256": "3dde360b32811a94d0debbbd790c77cd17331750fd1ee594d3d8fcdbdd1fae64",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P3",
+      "name": "KernelForge-KF-UCI-01-P3-Window4-V1.0-Role-Isolated.zip",
+      "bytes": 24623,
+      "members": 10,
+      "sha256": "88966c3ed0a679307342efaa57f12de2e3ac50b422c32dc14b2db24024b930cd",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-KF-UCI-01-P4-Window5-V1.0-Role-Isolated.zip",
+      "bytes": 26654,
+      "members": 10,
+      "sha256": "3014cfb72351614f48d4f2dc6913f0057bc47b85504448db3dbbd3a2e590fb79",
+      "check": "A2_THIS_SYNC_RECOMPUTED_SHA256_AND_OUTER_ZIP_CRC_PASS",
+      "professional_acceptance": false
+    }
+  ],
+  "declared_but_unverified": [
+    {
+      "name": "P2-V2.2-PROGRESS10-PARTIAL-BLOCKED-REVIEW.zip",
+      "declared_bytes": 18761114,
+      "declared_sha256": "798353e472a6e97ee69fff9e8d7114570a6b176cf9c1152382f7eff31cbfae60",
+      "observed_truncated_bytes": 1850000,
+      "observed_truncated_sha256": "88c1b9c6c7a952723808916d7c6882404c15a4ce739d7e65310bbadd31bb2132",
+      "outer_zip": "INVALID",
+      "status": "FULL_ARCHIVE_NOT_RECOVERED"
+    },
+    {
+      "name": "五窗口提前压缩专项ZIP",
+      "declared_bytes": 285347,
+      "declared_members": 103,
+      "declared_sha256": "6d580308354b961daf0c48b77dfb1b6da0c6df60ec2a9423087d9517187771f5",
+      "status": "UNIFIED_PACKAGE_RECOVERED_SEPARATE_ORIGINAL_NOT_REOPENED"
+    }
+  ]
+}

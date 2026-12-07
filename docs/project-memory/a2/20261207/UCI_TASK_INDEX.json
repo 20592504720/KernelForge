@@ -1,0 +1,1211 @@
+{
+  "schema": "kf.memory.a2.uci-index.v1",
+  "source_master_sha256": "b59c2cb5ea9bcc7ef7f8191dc70297c05712a72419628fe734904a4fd1539cf1",
+  "record_source": "A2",
+  "recorded_utc": "2026-12-07T11:02:52Z",
+  "counts": {
+    "A": 10,
+    "P0": 14,
+    "P1": 14,
+    "P2": 20,
+    "P3": 14,
+    "P4": 16,
+    "total": 88,
+    "execution_total": 78,
+    "joint_reference": 62
+  },
+  "tasks": [
+    {
+      "id": "UCI-A-01",
+      "role": "A",
+      "phase": "G0",
+      "title": "冻结基线与恢复入口",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-02",
+      "role": "A",
+      "phase": "G0",
+      "title": "建立唯一协同总账",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-03",
+      "role": "A",
+      "phase": "G0",
+      "title": "权威身份与实际签发边界",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-04",
+      "role": "A",
+      "phase": "G0",
+      "title": "通信方案与作用域裁决",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-05",
+      "role": "A",
+      "phase": "G1",
+      "title": "共同字段与冲突裁决",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-06",
+      "role": "A",
+      "phase": "G1",
+      "title": "公共安全与历史缺件协调",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-07",
+      "role": "A",
+      "phase": "G2",
+      "title": "预注册测量及故障验收",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-08",
+      "role": "A",
+      "phase": "G3",
+      "title": "四窗就绪审查及差异处置",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-09",
+      "role": "A",
+      "phase": "G4",
+      "title": "联合验收与受控试运行决策",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-A-10",
+      "role": "A",
+      "phase": "G5",
+      "title": "最终交接及变更记录",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "MANAGEMENT_TRACKING_NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-01",
+      "role": "P0",
+      "phase": "G0",
+      "title": "原任务与候选保护",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "READ_ONLY_BASELINE",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-02",
+      "role": "P0",
+      "phase": "G0",
+      "title": "实际来源权威与产品基线",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_CANDIDATE",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-03",
+      "role": "P0",
+      "phase": "G0",
+      "title": "操作级安全准入协同",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-04",
+      "role": "P0",
+      "phase": "G1",
+      "title": "真实宿主与历史终态协同",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-05",
+      "role": "P0",
+      "phase": "G1",
+      "title": "P2主工程消费者合同",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-06",
+      "role": "P0",
+      "phase": "G2",
+      "title": "可信终态传播与LOCAL整改",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-07",
+      "role": "P0",
+      "phase": "G2",
+      "title": "局部互斥及失锁停写",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-08",
+      "role": "P0",
+      "phase": "G1",
+      "title": "P1恢复与守卫消费端",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-09",
+      "role": "P0",
+      "phase": "G2",
+      "title": "P3普通组件实际接纳",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-10",
+      "role": "P0",
+      "phase": "G2",
+      "title": "P4质量工具消费",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-11",
+      "role": "P0",
+      "phase": "G1",
+      "title": "公共工具链与合法环境",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-12",
+      "role": "P0",
+      "phase": "G2",
+      "title": "主工程通信适配与恢复",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-13",
+      "role": "P0",
+      "phase": "G3",
+      "title": "P0依赖自测与交付",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P0-14",
+      "role": "P0",
+      "phase": "G4",
+      "title": "P2复核后的主线集成",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_STARTED_IN_G0",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-01",
+      "role": "P1",
+      "phase": "G0",
+      "title": "公共配置实际整改",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-02",
+      "role": "P1",
+      "phase": "G0",
+      "title": "原合同及历史义务恢复",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "PARTIAL_HISTORY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-03",
+      "role": "P1",
+      "phase": "G1",
+      "title": "五窗会话绑定和版本能力",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-04",
+      "role": "P1",
+      "phase": "G1",
+      "title": "原生收件及安全唤醒适配",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-05",
+      "role": "P1",
+      "phase": "G2",
+      "title": "压缩后任务连续性",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-06",
+      "role": "P1",
+      "phase": "G2",
+      "title": "G07b事件覆盖与分页",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-07",
+      "role": "P1",
+      "phase": "G2",
+      "title": "G09独立持久化锚",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-08",
+      "role": "P1",
+      "phase": "G2",
+      "title": "G10最终写入端STOP/fence",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-09",
+      "role": "P1",
+      "phase": "G2",
+      "title": "G13b原生压缩与事件对账",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-10",
+      "role": "P1",
+      "phase": "G2",
+      "title": "G14b本地/外部执行终态",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-11",
+      "role": "P1",
+      "phase": "G2",
+      "title": "G16真实授权与撤销",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-12",
+      "role": "P1",
+      "phase": "G2",
+      "title": "P3/P4实际组件接纳",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-13",
+      "role": "P1",
+      "phase": "G2",
+      "title": "跨窗口恢复与安全提问",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P1-14",
+      "role": "P1",
+      "phase": "G3",
+      "title": "依赖自测、冻结与就绪",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "SCOPED_BUNDLE_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-01",
+      "role": "P2",
+      "phase": "G0",
+      "title": "旧状态与自身优先级",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PREPARATION",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-02",
+      "role": "P2",
+      "phase": "G1",
+      "title": "最小接口发布",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PREPARATION",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-03",
+      "role": "P2",
+      "phase": "G1",
+      "title": "通信路由能力探测",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-04",
+      "role": "P2",
+      "phase": "G2",
+      "title": "事务性outbox/inbox与持久化",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-05",
+      "role": "P2",
+      "phase": "G2",
+      "title": "消息身份、版本、排序",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-06",
+      "role": "P2",
+      "phase": "G2",
+      "title": "真实身份与权威验证",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-07",
+      "role": "P2",
+      "phase": "G2",
+      "title": "材料传输与内容寻址",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-08",
+      "role": "P2",
+      "phase": "G2",
+      "title": "重试、死信、UNKNOWN对账",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-09",
+      "role": "P2",
+      "phase": "G2",
+      "title": "容量权威及原子预留",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-10",
+      "role": "P2",
+      "phase": "G2",
+      "title": "writer/lease/fence与终态释放",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-11",
+      "role": "P2",
+      "phase": "G2",
+      "title": "S10真实调用链整改",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-12",
+      "role": "P2",
+      "phase": "G2",
+      "title": "S10 deadline、取消和结果合同",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-13",
+      "role": "P2",
+      "phase": "G2",
+      "title": "Provider/SSE及输出界限",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-14",
+      "role": "P2",
+      "phase": "G2",
+      "title": "旧失败、队列及权威对账",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-15",
+      "role": "P2",
+      "phase": "G2",
+      "title": "SQLite持久化与崩溃恢复",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-16",
+      "role": "P2",
+      "phase": "G2",
+      "title": "调度公平、背压与死锁治理",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_PARTIAL_REPORTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-17",
+      "role": "P2",
+      "phase": "G2",
+      "title": "真实五窗通信试验",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-18",
+      "role": "P2",
+      "phase": "G3",
+      "title": "外部A/C桥接边界",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-19",
+      "role": "P2",
+      "phase": "G4",
+      "title": "四窗正式统一复核",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P2-20",
+      "role": "P2",
+      "phase": "G5",
+      "title": "L2真实验收与受控试运行准备",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "NOT_FORMALLY_ACCEPTED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-01",
+      "role": "P3",
+      "phase": "G0",
+      "title": "既有普通成果与原分母保护",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "REUSE_VERIFIED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-02",
+      "role": "P3",
+      "phase": "G1",
+      "title": "普通组件合法发行",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-03",
+      "role": "P3",
+      "phase": "G1",
+      "title": "P2最小接口对应表",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-04",
+      "role": "P3",
+      "phase": "G2",
+      "title": "FLOW-01严格可取消I/O巩固",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "REUSE_VERIFIED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-05",
+      "role": "P3",
+      "phase": "G2",
+      "title": "流式输入输出及资源界限",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "PARTIAL_BLOCKED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-06",
+      "role": "P3",
+      "phase": "G2",
+      "title": "局部监督与租约失效",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "REUSE_VERIFIED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-07",
+      "role": "P3",
+      "phase": "G2",
+      "title": "实际消费者适配P0",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-08",
+      "role": "P3",
+      "phase": "G2",
+      "title": "实际消费者适配P1",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-09",
+      "role": "P3",
+      "phase": "G2",
+      "title": "P2普通执行组件消费适配",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-10",
+      "role": "P3",
+      "phase": "G2",
+      "title": "P4质量工具及Oracle合作",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-11",
+      "role": "P3",
+      "phase": "G2",
+      "title": "40项增量设计和36工作包关闭",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "PARTIAL_BLOCKED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-12",
+      "role": "P3",
+      "phase": "G2",
+      "title": "跨平台、性能及长稳",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_ADMISSION",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-13",
+      "role": "P3",
+      "phase": "G2",
+      "title": "通信与材料接收适配",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_EXTERNAL",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P3-14",
+      "role": "P3",
+      "phase": "G3",
+      "title": "P3依赖冻结与就绪",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_ADMISSION",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-01",
+      "role": "P4",
+      "phase": "G0",
+      "title": "候选与原分母保护",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BASELINE_VERIFIED",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-02",
+      "role": "P4",
+      "phase": "G1",
+      "title": "质量协议定位与P2适配",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-03",
+      "role": "P4",
+      "phase": "G1",
+      "title": "Schema与精确数字兼容",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-04",
+      "role": "P4",
+      "phase": "G2",
+      "title": "证据和归档验证器",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-05",
+      "role": "P4",
+      "phase": "G2",
+      "title": "JUnit及测试信封",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-06",
+      "role": "P4",
+      "phase": "G2",
+      "title": "五项精确义务实际测试",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-07",
+      "role": "P4",
+      "phase": "G2",
+      "title": "QP01-18及31声明实际测试",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-08",
+      "role": "P4",
+      "phase": "G2",
+      "title": "真实业务Oracle和四方消费",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-09",
+      "role": "P4",
+      "phase": "G2",
+      "title": "通信矩阵与重复投递验证",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-10",
+      "role": "P4",
+      "phase": "G2",
+      "title": "故障注入与不可重放检查",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-11",
+      "role": "P4",
+      "phase": "G2",
+      "title": "M03及原生采集整改",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-12",
+      "role": "P4",
+      "phase": "G2",
+      "title": "覆盖率、变异与有效新增",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-13",
+      "role": "P4",
+      "phase": "G2",
+      "title": "性能、Worker和长稳验证",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-14",
+      "role": "P4",
+      "phase": "G2",
+      "title": "通信质量适配与独立证据",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "LOCAL_SELFTEST",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-15",
+      "role": "P4",
+      "phase": "G3",
+      "title": "P4依赖就绪交付",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    },
+    {
+      "id": "UCI-P4-16",
+      "role": "P4",
+      "phase": "G4",
+      "title": "联合验收支持及独立复审",
+      "original_status": "NOT_STARTED_IN_PLANNING",
+      "latest_local_status": "BLOCKED_OR_NOT_READY",
+      "formal_complete": false,
+      "source": "母包TASK_LEDGER.json；最新角色报告/用户回执仅补充状态，不替代原合同"
+    }
+  ],
+  "joint_references": [
+    {
+      "id": "UCI-RT-01",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-02",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-03",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-04",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-05",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-06",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-07",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-08",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-09",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-10",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-11",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-12",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-13",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-14",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-15",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-16",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-17",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-18",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-19",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-RT-20",
+      "category": "route",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-01",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-02",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-03",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-04",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-05",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-06",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-07",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-08",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-09",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-10",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-11",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-12",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-13",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-14",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-15",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-16",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-17",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-18",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-19",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-20",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-21",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-22",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-23",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-24",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-25",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-26",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-27",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-28",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-29",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-30",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-31",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-FT-32",
+      "category": "fault",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-01",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-02",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-03",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-04",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-05",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-06",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-07",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-08",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-09",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    },
+    {
+      "id": "UCI-E2E-10",
+      "category": "business",
+      "real_acceptance": "NOT_VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,2147 @@
+{
+  "schema": "kf.memory.a2.library-recovery-catalog.v1",
+  "source": "A2",
+  "recorded_utc": "2026-12-07T11:02:52Z",
+  "scanned_library_metadata": 1269,
+  "pages": 7,
+  "fully_paged": true,
+  "selected": 305,
+  "selection": "按明确KernelForge/KF-UCI/角色及Stage任务名筛选，排除图片、源码、日志、配置/敏感命名；相同名+大小元数据折叠不证明字节一致。泛名报告/检查点仅在历史证据绑定时登记。不是逐件内容复审。",
+  "entries": [
+    {
+      "name": "KernelForge-starter.zip",
+      "bytes": 5715,
+      "library_date": "2026-11-20",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-scaffold.zip",
+      "bytes": 7264,
+      "library_date": "2026-11-21",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_Stage1-7_4_Audit_Evidence_2026-11-24.json",
+      "bytes": 2221,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_Stage1-7_4_Audit_Evidence_2026-11-24(1).json",
+      "bytes": 2221,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_Stage1-7_4_Regression_Security_Audit_2026-11-24.md",
+      "bytes": 11965,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_Stage6_Preliminary.zip",
+      "bytes": 7650,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "STAGE7_4_LOCAL_CODEX_AUDIT.md",
+      "bytes": 3006,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "STAGE7_4_LOCAL_CODEX_AUDIT(1).md",
+      "bytes": 5231,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_local_source_admission.json",
+      "bytes": 2816,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_local_source_admission(1).json",
+      "bytes": 5945,
+      "library_date": "2026-11-23",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_45375493788_verified_evidence.zip",
+      "bytes": 75824258,
+      "library_date": "2026-11-24",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_o_first_batch.json",
+      "bytes": 2242,
+      "library_date": "2026-11-25",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "STAGE7_4_O_LOCAL_BENCHMARK.md",
+      "bytes": 3570,
+      "library_date": "2026-11-25",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_o_resume_checkpoint_2026-11-25.json",
+      "bytes": 4299,
+      "library_date": "2026-11-25",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "STAGE7_4_O_RESUME_HANDOFF_2026-11-25.md",
+      "bytes": 6510,
+      "library_date": "2026-11-25",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-R5-targeted-review.patch",
+      "bytes": 7822,
+      "library_date": "2026-11-26",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage7.4-O-Final.zip",
+      "bytes": 4963670,
+      "library_date": "2026-11-26",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage7.4-O-R5-20261127.zip",
+      "bytes": 112182844,
+      "library_date": "2026-11-26",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_o_final_20261126_r4.zip",
+      "bytes": 140998,
+      "library_date": "2026-11-26",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_KF-SEC-001_candidate.patch",
+      "bytes": 3556,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_KF-SEC-001_candidate(1).patch",
+      "bytes": 3556,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "kernelforge_local_candidate_100f327.zip",
+      "bytes": 620698,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "kernelforge_stage7_4_t07_candidate_export.zip",
+      "bytes": 1056961,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "kernelforge_stage7_4_t07_candidate_export.zip.delivery.json",
+      "bytes": 1537,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_Stage7_5_preparation.patch",
+      "bytes": 14814,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_Stage7_5_preparation(1).patch",
+      "bytes": 14814,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_cloud_acceptance.json",
+      "bytes": 4335,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_cloud_verified_code.zip",
+      "bytes": 642022,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_cloud_verified_complete.patch",
+      "bytes": 394602,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_cloud_verified_complete(1).patch",
+      "bytes": 394602,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_final_code.zip",
+      "bytes": 634066,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_final_v3_code.zip",
+      "bytes": 634068,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_final_v3_code.zip.sha256",
+      "bytes": 101,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_final_v3_complete.patch",
+      "bytes": 366572,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_independent_review.json",
+      "bytes": 3440,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_independent_review(1).json",
+      "bytes": 3440,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_integration_candidate.patch",
+      "bytes": 358210,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_T09_integration_candidate(1).patch",
+      "bytes": 358210,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_final_local_acceptance.zip",
+      "bytes": 10622565,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "stage7_4_t09_integration_acceptance.zip",
+      "bytes": 15837447,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "STAGE7_5_AUTHORIZED_RUNS_REPORT.md",
+      "bytes": 12909,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "STAGE7_5_CONCENTRATED_PREPARATION.md",
+      "bytes": 17755,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "T08_GIT_OWNERSHIP_VALIDATION.md",
+      "bytes": 6588,
+      "library_date": "2026-11-27",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip",
+      "bytes": 1193109,
+      "library_date": "2026-11-28",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(1).zip",
+      "bytes": 2982288,
+      "library_date": "2026-11-28",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(2).zip",
+      "bytes": 5666179,
+      "library_date": "2026-11-28",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Auxiliary-Evidence.zip",
+      "bytes": 298981,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-CLOUD-PC-Full-Inventory.zip",
+      "bytes": 43702084,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-CLOUD-PC-Full-Inventory(1).zip",
+      "bytes": 3407872,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-CLOUD-PC-Full-Inventory(2).zip",
+      "bytes": 43702084,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Complete-Evidence.zip",
+      "bytes": 7214044,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Context-Compaction-Optimization.zip",
+      "bytes": 142424,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Migration-Continuation-20261129.zip",
+      "bytes": 12962,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Migration-Continuation-20261129(1).zip",
+      "bytes": 12962,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-OLD-PC-Full-Inventory.zip",
+      "bytes": 4628097,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-OLD-PC-Full-Inventory(1).zip",
+      "bytes": 4628097,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-OLD-PC-Supplementary-Inventory.zip",
+      "bytes": 49858,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-OLD-PC-Supplementary-Inventory(1).zip",
+      "bytes": 49858,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-OLD-T09-12-File-Evidence-Index.json",
+      "bytes": 12570,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-OLD-T09-12-File-Evidence-Index(1).json",
+      "bytes": 12570,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip.sha256",
+      "bytes": 99,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(1).sha256",
+      "bytes": 99,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(2).sha256",
+      "bytes": 99,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(3).sha256",
+      "bytes": 99,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(3).zip",
+      "bytes": 2982288,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(4).zip",
+      "bytes": 18162621,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(5).zip",
+      "bytes": 18642636,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(6).zip",
+      "bytes": 18642636,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(7).zip",
+      "bytes": 465121,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(8).zip",
+      "bytes": 12792,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage1-7.5-Current-Admission-20261129.zip",
+      "bytes": 3340465,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage1-7.5-Full-Regression-Final.zip",
+      "bytes": 2262095,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage75-Mainline-Continuation-Evidence.zip",
+      "bytes": 273644,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage75-Mainline-Evidence.zip",
+      "bytes": 6786039,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage75-Mainline-Evidence(1).zip",
+      "bytes": 839300,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Stage89-Preflight-Evidence.zip",
+      "bytes": 3950783,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-T09-Targeted-Audit-20261129.zip",
+      "bytes": 34174,
+      "library_date": "2026-11-29",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-External-Review.zip",
+      "bytes": 117250,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Architecture-Feasibility-20261130.zip",
+      "bytes": 193005,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Mainline-Collaboration-Evidence-v3-final-20261130.zip",
+      "bytes": 30434,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Mainline-Collaboration-Evidence-v3-final-20261130(1).zip",
+      "bytes": 30434,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Mainline-Collaboration-Evidence.zip",
+      "bytes": 19744,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Mainline-Consolidated-20261201-final.zip",
+      "bytes": 195370,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Runtime-Admission-Correction-20261130.zip",
+      "bytes": 50455,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Runtime-Admission-Correction-20261130(1).zip",
+      "bytes": 50455,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "S10_INTERRUPTION_CAUSE_CORRELATION_20261130.json",
+      "bytes": 3465,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "S10_INTERRUPTION_CAUSE_CORRELATION_20261130.md",
+      "bytes": 2649,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "S10_REMEDIATION_QUEUE.json",
+      "bytes": 9844,
+      "library_date": "2026-11-30",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KERNELFORGE_COLLABORATION_FINAL_CONSOLIDATED_REPORT.md",
+      "bytes": 12286,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence.zip",
+      "bytes": 2155653,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence(1).zip",
+      "bytes": 2155653,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence(2).zip",
+      "bytes": 2532541,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence(3).zip",
+      "bytes": 2359296,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence(4).zip",
+      "bytes": 2532541,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Mainline-Collaboration-Evidence-final-consolidated-20261201.zip",
+      "bytes": 525739,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Mainline-Final-20261201.zip",
+      "bytes": 1259859,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-Round01-03-Consolidated.zip",
+      "bytes": 114030,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Round01-03-Consolidated.zip.sha256",
+      "bytes": 109,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-S10-Final-Consolidated.zip",
+      "bytes": 133437,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-S10-Final-Consolidated.zip.sha256",
+      "bytes": 108,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-AgentBridge-Final-Consolidated.zip",
+      "bytes": 3192710,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P3-Collaboration-Final-Consolidated.zip",
+      "bytes": 2474599,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P3-Collaboration-Final-Consolidated.zip.sha256",
+      "bytes": 119,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P3-Round01-03-Consolidated.zip",
+      "bytes": 825145,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P3-Technical-Remediation-Final-Consolidated.zip",
+      "bytes": 2763529,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(4).sha256",
+      "bytes": 99,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(10).zip",
+      "bytes": 1564001,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(9).zip",
+      "bytes": 1193109,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Task07-Final-20261201.zip",
+      "bytes": 790352,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-Task07-Ownership01-20261201.zip",
+      "bytes": 24568,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_FORWARDABLE_HANDOFF_ZH.md",
+      "bytes": 1709,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_FORWARDABLE_HANDOFF_ZH(1).md",
+      "bytes": 1709,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_MAINLINE_FINAL_COMPONENT_HANDOFF.json",
+      "bytes": 8685,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_MAINLINE_FINAL_COMPONENT_HANDOFF(1).json",
+      "bytes": 8685,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_RECOVERY_FINAL_READBACK.json",
+      "bytes": 3773,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_RECOVERY_REPORT_ZH.md",
+      "bytes": 9344,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_RECOVERY_VALIDATION.json",
+      "bytes": 3174,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_TO_P1_FAILURE_ZH.md",
+      "bytes": 3328,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_TO_P1_FAILURE_ZH(1).md",
+      "bytes": 3328,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_TO_P1_FAILURE_ZH(2).md",
+      "bytes": 3328,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_ARCHIVE_EXPLICIT_SELECTION.json",
+      "bytes": 302773,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_ARCHIVE_MEMBER_MANIFEST.json",
+      "bytes": 404874,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_FINAL_ARCHIVE_VALIDATION_RECEIPT.json",
+      "bytes": 216949,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_FINAL_CONSOLIDATED_DELIVERY_INDEX.json",
+      "bytes": 1044,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_FINAL_CONSOLIDATED_DELIVERY_INDEX(1).json",
+      "bytes": 1044,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_LATEST_RECOVERY.json",
+      "bytes": 3420,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_TECHNICAL_CONTINUATION_REPORT_ZH.md",
+      "bytes": 9117,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_TECHNICAL_REMEDIATION_FINAL_ARCHIVE_VALIDATION_RECEIPT.json",
+      "bytes": 279713,
+      "library_date": "2026-12-01",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-ElevenRounds-Final-Consolidated.zip",
+      "bytes": 602793,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated-Corrected.zip",
+      "bytes": 441815,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated.selection.json",
+      "bytes": 63174,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated.selection.json.sha256",
+      "bytes": 128,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated.verification.json",
+      "bytes": 35613,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated.verification.json.sha256",
+      "bytes": 131,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated.zip",
+      "bytes": 349500,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-ElevenRounds-Final-Consolidated.zip.sha256",
+      "bytes": 117,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-R01-R10-Final-Consolidated-REVISED.zip",
+      "bytes": 64794,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-R01-R10-Final-Consolidated.zip",
+      "bytes": 33210,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-R01-R10-Final-Consolidated(1).zip",
+      "bytes": 33210,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-AgentBridge-Complete-Final-Consolidated.zip",
+      "bytes": 40165233,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P3-ElevenRounds-Final-Consolidated.zip",
+      "bytes": 6950704,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "p4-final-initialization-audit.json",
+      "bytes": 102035,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p4-initialization-results.json",
+      "bytes": 691,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p4-initialization-results(1).json",
+      "bytes": 1632,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p4-initialization-results(2).json",
+      "bytes": 1809,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p4-supplemental-audit.json",
+      "bytes": 3898,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p4-supplemental-audit(1).json",
+      "bytes": 102035,
+      "library_date": "2026-12-02",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-R10-V2-Final-20261203.zip",
+      "bytes": 189626,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P2-L2-Remediation-R01-R08-Final-Consolidated.zip",
+      "bytes": 24212598,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-R01-R10-Final-Consolidated.zip",
+      "bytes": 11143850,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P2-R01-R10-Final-Consolidated(1).zip",
+      "bytes": 11143850,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-R01-R10-Final-Consolidated.receipt.json",
+      "bytes": 12530,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-R01-R10-Final-Consolidated.zip",
+      "bytes": 3200000,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_INDEPENDENT_REVIEW_HANDOFF_ZH.md",
+      "bytes": 7548,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_INDEPENDENT_REVIEW_HANDOFF_ZH(1).md",
+      "bytes": 7548,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_INDEPENDENT_REVIEW_MATERIAL_INDEX.json",
+      "bytes": 67977,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_INDEPENDENT_REVIEW_MATERIAL_INDEX.json.sha256",
+      "bytes": 108,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_INDEPENDENT_REVIEW_MATERIAL_INDEX.json(1).sha256",
+      "bytes": 108,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_INDEPENDENT_REVIEW_MATERIAL_INDEX(1).json",
+      "bytes": 67977,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R09_CHECKPOINT_20261203.json",
+      "bytes": 961,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R09_REPORT_ZH_20261203.md",
+      "bytes": 761,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R10_CHECKPOINT_20261203.json",
+      "bytes": 154303,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R10_FINAL_REPORT_ZH.md",
+      "bytes": 8360,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R10_HANDOFF_P0.json",
+      "bytes": 458,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R10_HANDOFF_P1.json",
+      "bytes": 458,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R10_HANDOFF_P2.json",
+      "bytes": 458,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_R10_SOURCE_IDENTITY.json",
+      "bytes": 24407,
+      "library_date": "2026-12-03",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Cycle02-Context-Recovery-Consolidated-20261204.receipt.json",
+      "bytes": 1827,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Cycle02-Context-Recovery-Consolidated-20261204.zip",
+      "bytes": 1509810,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P0-Cycle02-Task-Planning-and-Research.zip",
+      "bytes": 112577,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Stage75-Blocker-Closure-R01-R05-Final-Consolidated.receipt.json",
+      "bytes": 8557893,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Stage75-Blocker-Closure-R01-R05-Final-Consolidated.zip",
+      "bytes": 28974568,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Cycle01-Task-Planning-and-Research.zip",
+      "bytes": 51306,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Cycle02-Continuity-Core-and-Carryover-Final-Consolidated.zip",
+      "bytes": 1764552,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-Cycle02-Continuity-Core-and-Carryover-Final-Consolidated.zip.sha256",
+      "bytes": 142,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Cycle02-Task-Planning-and-Research.zip",
+      "bytes": 126845,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-ROOT-00-Provider-Context-and-Step-Limit-Root-Cause-Final-Consolidated.zip",
+      "bytes": 2656269,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-ROOT-00-Provider-Context-and-Step-Limit-Root-Cause-Final-Consolidated.zip.sha256",
+      "bytes": 155,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence.zip",
+      "bytes": 1764577,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence.zip.sha256",
+      "bytes": 127,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle01-RootCause-ControlArchitecture-Final-Consolidated.receipt.json",
+      "bytes": 3007,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle01-RootCause-ControlArchitecture-Final-Consolidated.zip",
+      "bytes": 3578949,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P2-Cycle01-Task-Planning-and-Research.zip",
+      "bytes": 45726,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle02-Control-Infrastructure-and-Carryover-Final-Consolidated.receipt.json",
+      "bytes": 88964,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle02-Control-Infrastructure-and-Carryover-Final-Consolidated.zip",
+      "bytes": 2850000,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle02-Task-Planning-and-Research.zip",
+      "bytes": 393393,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-L2-Closure-R01-R10-Final-Consolidated.zip",
+      "bytes": 78464218,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-CYCLE-03-V1.0-Task-Contract.md",
+      "bytes": 66698,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Cycle01-Quality-Architecture-Final-Consolidated.zip",
+      "bytes": 2790672,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P4-Cycle01-Task-Planning-and-Research.zip",
+      "bytes": 34894,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Cycle02-Task-Planning-and-Research.zip",
+      "bytes": 277027,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Quality-Closure-R01-R08-Final-Consolidated.receipt.json",
+      "bytes": 118377,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Quality-Closure-R01-R08-Final-Consolidated.zip",
+      "bytes": 55679019,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p0-cycle01-foundation-20261204.rar",
+      "bytes": 2878762,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p3-round12-research-20261202.rar",
+      "bytes": 12150093,
+      "library_date": "2026-12-04",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence(5).zip",
+      "bytes": 2166405,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-AgentBridge-Evidence(6).zip",
+      "bytes": 2166405,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-C03-Special-Remediation-Integration-Full-Regression-V1.0-Task-Contract.md",
+      "bytes": 878226,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Cycle04-Stock-Recovery-V1.0-20261205.zip",
+      "bytes": 2515445,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Cycle04-Stock-Recovery-V1.0-20261205.zip.sha256",
+      "bytes": 122,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P0-Cycle04-Stock-Recovery-V1.0-20261205.zip(1).sha256",
+      "bytes": 122,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-C03-Special-Remediation-Native-Integration-Full-Regression-V1.0-Task-Contract.zip",
+      "bytes": 116581,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Cycle03-Native-Continuity-Gap-Closure-and-Recovery-Final-Consolidated.zip",
+      "bytes": 2018562,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-Cycle03-Native-Continuity-Gap-Closure-and-Recovery-Final-Consolidated.zip.sha256",
+      "bytes": 155,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Cycle04-Stock-Recovery-V1.0-20261205.zip",
+      "bytes": 456762,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-Cycle04-Stock-Recovery-V1.0-20261205.zip.sha256",
+      "bytes": 122,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence(1).zip",
+      "bytes": 1119830,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-C03-Special-Remediation-Reverification-V2.0-Task-Contract.md",
+      "bytes": 664837,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-C03-Special-Remediation-Reverification-V2.0-Task-Contract.zip",
+      "bytes": 131768,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle03-Control-L2-and-Bidirectional-Bridge-Final-Consolidated.receipt.json",
+      "bytes": 2815,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle03-Control-L2-and-Bidirectional-Bridge-Final-Consolidated.zip",
+      "bytes": 3600000,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P2-Cycle03-Control-L2-and-Bidirectional-Bridge-Final-Consolidated(1).zip",
+      "bytes": 8368848,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P3-Ordinary-R01-R10-Continuation-Final-Consolidated.zip",
+      "bytes": 677369,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P3-Ordinary-R01-R10-Continuation-Final-Consolidated(1).zip",
+      "bytes": 677369,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P3-Ordinary-R01-R10-Continuation-Final-Consolidated(2).zip",
+      "bytes": 677369,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P3-Ordinary-R02-R10-V1.0-Continuation-Contract.md",
+      "bytes": 54190,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-CYCLE-03-V1.1-Stage-0001-Consolidated.zip",
+      "bytes": 103343890,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Cycle04-Stock-Recovery-V1.0-20261206.zip",
+      "bytes": 1474633,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Cycle04-Stock-Recovery-V1.0-20261206.zip.sha256",
+      "bytes": 122,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Cycle04-Waiting-0001.zip",
+      "bytes": 2260741,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(5).sha256",
+      "bytes": 99,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(6).sha256",
+      "bytes": 99,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence.zip(7).sha256",
+      "bytes": 99,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(20261205-093719).zip",
+      "bytes": 121990,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(20261205-115416).zip",
+      "bytes": 754676,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-reports-evidence(20261205-115532).zip",
+      "bytes": 754676,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_C03_AC_CYCLE_20261205_01_FINAL_HANDOFF.json",
+      "bytes": 3125,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_C03_AC_CYCLE_20261205_01_RECONCILIATION_001.json",
+      "bytes": 2173,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_C03_AC_CYCLE_20261205_01_RECONCILIATION_002.json",
+      "bytes": 2189,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_C04_PACKAGE_VERIFICATION.json",
+      "bytes": 2256,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_CONTEXT_LIMIT_001_CONTINUATION.json",
+      "bytes": 5163,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_CONTEXT_LIMIT_001_RECEIPT.json",
+      "bytes": 5230,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_CONTEXT_LIMIT_001_RUNTIME_READBACK_001.json",
+      "bytes": 1800,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_ONLY_C03_SR_V1_1_300_TASKS_20261205.zip",
+      "bytes": 372522,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_ONLY_C03_V1_2_MAINLINE_EXECUTION_300_TASKS_20261205.zip",
+      "bytes": 1430060,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_ONLY_V10_ORIGINAL_REFERENCE_20261205.zip",
+      "bytes": 117178,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_OPERATION_ADMISSION_0001_ZH.md",
+      "bytes": 2833,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_V12_FINAL_DELIVERY_RECEIPT.json",
+      "bytes": 16131,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_V12_FINAL_DELIVERY_RECEIPT(1).json",
+      "bytes": 16131,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p0-cycle03-integration-final-20261205.rar",
+      "bytes": 2359599,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "p0-cycle03-integration-final-20261205(1).rar",
+      "bytes": 2359599,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_C03_V1_2_364_TASKS_HOST_CONTINUITY_PRIORITY_20261205.zip",
+      "bytes": 193499,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_C04_PACKAGE_VERIFICATION.json",
+      "bytes": 841,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_ONLY_C03_SR_V1_1_364_TASKS_20261205.zip",
+      "bytes": 178226,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_ONLY_C03_SR_V1_1_364_TASKS_20261205(1).zip",
+      "bytes": 178226,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_V1_1_ISSUER_REVIEW_MATERIALS_20261205.md",
+      "bytes": 13143,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_C03_V2_2_352_TASKS_BRIDGE_PRIORITY_FINAL_20261205.zip",
+      "bytes": 1416399,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_ONLY_322_TASKS_V2_20261205.zip",
+      "bytes": 131768,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_ONLY_C03_SR_V2_1_352_TASKS_20261205.zip",
+      "bytes": 560735,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_ONLY_C03_V2_2_BIDIRECTIONAL_BRIDGE_352_TASKS_20261205.zip",
+      "bytes": 1400877,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2_QUEUE_RESOURCE_BUDGET_0001_ZH.md",
+      "bytes": 2902,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_ONLY_ORD_R01_R10_V1_2_84_TASKS_INTEGRATION_ACCEPTANCE_20261205.zip",
+      "bytes": 254933,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_ONLY_ORD_R02_R10_V1_1_84_TASKS_20261205.zip",
+      "bytes": 52852,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_ONLY_ORD_R02_R10_V1_1_84_TASKS_20261205(1).zip",
+      "bytes": 52852,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_V1.3_全量遗留整改与复审研发任务书.md",
+      "bytes": 148474,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_V1.3_全量遗留整改与复审研发任务书(1).md",
+      "bytes": 148474,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3-ORDINARY-R01-R10-V1.2-FINAL-PARTIAL-BLOCKED-20261205.zip",
+      "bytes": 1616537,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P3-ORDINARY-V1.3-REMEDIATION-FINAL-PARTIAL_BLOCKED.zip",
+      "bytes": 1845569,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P4_C04_PACKAGE_VERIFICATION.json",
+      "bytes": 1137,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_ONLY_C03_V1_1_88_TASKS_20261205.zip",
+      "bytes": 62930,
+      "library_date": "2026-12-05",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge_P0_C05_严重阻塞攻坚与跨窗口集成任务包.zip",
+      "bytes": 193617,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge_P2_V2.3_全量解阻与真实双向互联攻坚任务包.zip",
+      "bytes": 652413,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge_P3_V1.3_A2_存量全量整改与本地闭环任务包.zip",
+      "bytes": 696562,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge_P4_Cycle04_V1.3_全量自主攻坚与五窗口质量协议任务包.zip",
+      "bytes": 661747,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-KF-UCI-01-P0-Window1-V1.0-Role-Isolated.zip",
+      "bytes": 25928,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-KF-UCI-01-P1-Window2-V1.0-Role-Isolated.zip",
+      "bytes": 25021,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-KF-UCI-01-P2-Window3-V1.0-Role-Isolated.zip",
+      "bytes": 30168,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-KF-UCI-01-P3-Window4-V1.0-Role-Isolated.zip",
+      "bytes": 24623,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-KF-UCI-01-P4-Window5-V1.0-Role-Isolated.zip",
+      "bytes": 26654,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-KF-UCI-01-V1.0-20261206.zip",
+      "bytes": 66854,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P0-Next-Execution-C04-C05-Continuation-V1.0-20261206.zip",
+      "bytes": 3367744,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P0-Next-Execution-C04-C05-Continuation-V1.0-20261206.zip.sha256",
+      "bytes": 135,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-C04-Compaction-Recovery-Unified-Evidence.zip",
+      "bytes": 14360595,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-C04-Compaction-Recovery-Unified-Evidence.zip.sha256",
+      "bytes": 126,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence.zip(1).sha256",
+      "bytes": 127,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence(2).zip",
+      "bytes": 13775389,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P4-Cycle04-Consolidated-0001.zip",
+      "bytes": 4666774,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P4-Cycle04-Consolidated-0001(1).zip",
+      "bytes": 4666774,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P4-Cycle04-V13-Static-0001.zip",
+      "bytes": 4078071,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P0_C05_V7_EXTERNAL_BYTE_REVIEW.json",
+      "bytes": 1239,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_C05_V7_EXTERNAL_BYTE_REVIEW(1).json",
+      "bytes": 1239,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0_NEXT_EXECUTION_PACKAGE_VERIFICATION.json",
+      "bytes": 841,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0-C05-unblock-C04-continuation-20261206-01.zip",
+      "bytes": 56110,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P0-C05-UNBLOCK-INTEGRATION-FINAL-P0-C04-STOCK-RECOVERY-20261205-01-PARTIAL-BLOCKED.zip",
+      "bytes": 4831135,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P2-V2.2-PROGRESS10-PARTIAL-BLOCKED-REVIEW.zip",
+      "bytes": 1850000,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P2-V2.2-PROGRESS10-PARTIAL-BLOCKED-REVIEW(1).zip",
+      "bytes": 5600000,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_CAUSAL_ANALYSIS_ZH.md",
+      "bytes": 1700,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3_RUNTIME_SNAPSHOT.json",
+      "bytes": 1169,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3-FOLLOWUP02-P2_MINIMUM_INTERFACE_REQUEST_ZH.md",
+      "bytes": 6199,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3-FOLLOWUP02-P2_MINIMUM_INTERFACE_REQUEST.json",
+      "bytes": 9891,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3-FOLLOWUP02-P2_MINIMUM_INTERFACE_REQUEST(1).json",
+      "bytes": 9891,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P3-V13-A1-FOLLOWUP-01-PARTIAL_BLOCKED.zip",
+      "bytes": 4365944,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P3-V13-A1-FOLLOWUP-02-PARTIAL_BLOCKED.zip",
+      "bytes": 8678174,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P4_V13_STATIC_0001_EXTERNAL_BYTE_REVIEW.json",
+      "bytes": 2314,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_V13_STATIC_0001_EXTERNAL_BYTE_REVIEW(1).json",
+      "bytes": 2314,
+      "library_date": "2026-12-06",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P1-KF-UCI-01-V1.0-Scoped-Comprehensive-Evidence.zip",
+      "bytes": 14457043,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P1-KF-UCI-01-V1.0-Scoped-Comprehensive-Evidence.zip.sha256",
+      "bytes": 130,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KernelForge-P3-KF-UCI-01-Window4-V1.0-PARTIAL_BLOCKED.zip",
+      "bytes": 5044176,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KernelForge-P4-KF-UCI-01-Scoped-0001.zip",
+      "bytes": 182846,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "KF-UCI-01_P0_WINDOW1_G0_BASELINE_20261207_01_ZH.md",
+      "bytes": 1950,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KF-UCI-01_P0_WINDOW1_G0_BASELINE_20261207_01.json",
+      "bytes": 13924,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "KF-UCI-01_P0_WINDOW1_G0_BASELINE_20261207_01.zip",
+      "bytes": 40649,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": true
+    },
+    {
+      "name": "P1_KF_UCI_01_EXTERNAL_BYTE_REVIEW.json",
+      "bytes": 1861,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P1_KF_UCI_01_EXTERNAL_BYTE_REVIEW(1).json",
+      "bytes": 1861,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    },
+    {
+      "name": "P4_KF_UCI_01_EXTERNAL_BYTE_REVIEW.json",
+      "bytes": 1011,
+      "library_date": "2026-12-07",
+      "identity_basis": "LIBRARY_METADATA_ONLY_NOT_CONTENT_OR_HASH_VERIFICATION",
+      "actual_archive_index_match": false
+    }
+  ]
+}
