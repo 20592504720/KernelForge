@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T12:23:45Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-07T12:44:22Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 400,
-    "dated": 363,
+    "total": 401,
+    "dated": 364,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 246,
+    "registration_known": 247,
     "registration_unknown": 154,
-    "a1_increment": 179,
+    "a1_increment": 180,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -97,6 +97,13 @@
       "blob_sha": "30b35011c61d22825a268745eb69a34aca624caa",
       "base_commit": "40dc002ca2481d804eed6b3664b17845ba3d3142",
       "source": "A2"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/DEPENDENCY_RECOVERY_DISPATCH_PLAN_ZH.md",
+      "commit": null,
+      "blob_sha": "12bdc322ebbc27476be1c82d6dd8941fc0f3c5a0",
+      "base_commit": "e97d259962b23a361b210eaab697d4a06309bc8a",
+      "source": "A1"
     }
   ],
   "dated_records": [
@@ -12312,6 +12319,51 @@
       "duplicate_policy": "关联原事件，不增加正式研发信用"
     },
     {
+      "recorded_utc": "2026-12-07T12:44:22Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T12:44:22Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-010",
+        "A2-TL-20261207-012",
+        "A2-TL-20261207-013",
+        "A1-TL-20261207-178",
+        "A1-TL-20261207-179"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-180",
+      "record_source": "A1",
+      "record_type": "USER_DECISION_AND_TASK_PACKAGE_GENERATION",
+      "role": "ALL",
+      "title": "五窗依赖驱动存量整改任务包生成及用户强制执行要求",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/DEPENDENCY_RECOVERY_DISPATCH_PLAN_ZH.md",
+        "commit": null,
+        "blob_sha": "12bdc322ebbc27476be1c82d6dd8941fc0f3c5a0",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DEPENDENCY_RECOVERY_DISPATCH_PLAN_ZH.md#L5-L7"
+      },
+      "status": "PACKAGES_CREATED_NOT_DISPATCHED",
+      "task_ids": [
+        "KF-UCI-01",
+        "DEP-RECOVERY-V1.0"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "五份聊天ZIP已生成并校验；本次复算SHA见来源档案",
+      "result_summary": "用户批准依赖驱动调整，要求五窗各一个任务包、所有详细报告和材料ZIP、不能自行解决的问题立即中文实际弹窗、延长搜索思考并扩大范围，禁止跳过或以报告代替修复。A1实际生成五独立ZIP，78原UCI任务逐项编排、17条依赖调度记录、每包13文件，总65文件；此前归档校验通过，本次重新核对五份ZIP字节和SHA一致。原任务分母、历史失败、预算、轮次与门禁不减；管理端15回传仍需实际恢复。P1先完成旧综合报告交付，重复补丁后置整改在旧五窗实际收尾后执行；其他窗合法无冲突解阻先行。四窗READY才正式P2联合复核。仅任务包生成，未发送至执行端、未运行研发、未获得实际采用或正式信用；远端基线4/5综合材料、0/78、62未验，STOP等保持。",
+      "remaining_issues": "P1新综合交付、执行端实际接收和采用、15管理回传、正式验收仍待证",
+      "change_reason": "用户批准依赖驱动执行及强制弹窗、ZIP交付；原子同步Tree SHA查询恢复",
+      "duplicate_policy": "不新增正式分母、轮次或工程信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -14479,6 +14531,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-180",
     "A2-TL-20261207-013",
     "A1-TL-20261207-174",
     "A1-TL-20261207-175",
