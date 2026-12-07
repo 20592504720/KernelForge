@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T13:07:12Z",
+  "generated_utc": "2026-12-07T13:12:18Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 402,
-    "dated": 365,
+    "total": 403,
+    "dated": 366,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 248,
+    "registration_known": 249,
     "registration_unknown": 154,
-    "a1_increment": 181,
+    "a1_increment": 182,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -110,6 +110,13 @@
       "commit": null,
       "blob_sha": "752274bc2c97fd404dccc63fcfcc41d0c0eafa8d",
       "base_commit": "309f6f0c5f84c0d1435a0b5b74dadd3c85caf720",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md",
+      "commit": null,
+      "blob_sha": "5a81a23ecc9f3c4946661894d52965892fa3490e",
+      "base_commit": "0421ca4cb7521a46d8df8e42483e6b0c5e85d180",
       "source": "A1"
     }
   ],
@@ -12416,6 +12423,51 @@
       "duplicate_policy": "不把截图或任务包接收当正式工程信用"
     },
     {
+      "recorded_utc": "2026-12-07T13:12:18Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:12:18Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-181",
+        "A1-TL-20261207-180",
+        "A2-TL-20261207-012"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-182",
+      "record_source": "A1",
+      "record_type": "USER_DECISION_AND_PRIORITY_DISPATCH_INSTRUCTION",
+      "role": "ALL",
+      "title": "S0首批三项跨窗口依赖交付优先调度",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md",
+        "commit": null,
+        "blob_sha": "5a81a23ecc9f3c4946661894d52965892fa3490e",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md#L5-L7"
+      },
+      "status": "S0_PRIORITY_INSTRUCTIONS_PREPARED_DISPATCH_AND_DELIVERY_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D13",
+        "D10"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户本轮明确指令及A1三份执行端指令文本",
+      "result_summary": "用户要求P2、P1、P4将D07、D13、D10三份跨窗口交付材料提升为最高优先级，尽快准备并由用户转交。A1分别编制三条S0执行指令：P2优先实际实现及验证最小资源/调度/消息接口，明确当前候选、版本、边界及接收方采用方式，交付P0/P1/P3/P4；P1优先恢复D13四项P4回传原始AUTH申请、精确ID、来源、要求与验收条件，交付P4，缺原件立即中文弹窗，不补造；P4不等待D07/D13全部到齐，优先独立落实D10质量协议、Schema、Oracle、JUnit、结果判定和可采用验证器，交付P0/P1/P2/P3。三项各自唯一独立ZIP，ASCII成员路径、UTF-8中文正文、SHA256、CRC及实际解压核验；完成即中文弹窗通知用户下载转交，随后继续原存量任务，最终综合ZIP义务不变。此为用户批准的优先级调整与A1指令生成，不证明已发送、执行、交付、实际采用或验收。现有安全/来源/资源/正式门禁、轮次、预算、任务分母不减；P1只在最近安全点优先恢复合法原件，不打断旧交付或提前启动后置补丁整改。",
+      "remaining_issues": "三个窗口实际接收与执行、三个ZIP实际下载转交、接收方采用与运行证据待核；P1旧综合交付与后置整改不变",
+      "change_reason": "用户明确要求三项依赖交付最高优先级，尽快转交解阻",
+      "duplicate_policy": "不增加原任务分母、正式验收信用或执行轮次"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -14583,6 +14635,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-182",
     "A1-TL-20261207-181",
     "A1-TL-20261207-180",
     "A2-TL-20261207-013",

@@ -57,6 +57,10 @@
 
 [五窗弹窗与P1合规重新发行记录](project-memory/a1/20261207/FIVE_WINDOW_INTAKE_POPUPS_ZH.md)：五窗均弹窗，P0管理文档HEAD不等于工程候选，P1原包触发非ASCII成员规则，A1已重新发行全ASCII路径V1.0.1并核验；P2/P3/P4建议恢复原范围及依赖协调。各窗实际选择与执行尚未确认；D07/D13优先协调、原安全门禁与旧P1收尾时序不变。共同时间轴402条。
 
+### A1首批S0跨窗口依赖交付（2026-12-07T13:12:18Z）
+
+[三项最高优先级交付调度](project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md)：用户要求P2-D07、P1-D13、P4-D10最高优先级并行准备，分别唯一ASCII路径ZIP，完成即弹窗通知用户转交，不等待本轮最终归档。三条指令已生成，派发/执行/交付/采用待实际证明；P1旧报告及后置补丁整改时序、原任务量及安全门禁均不变。共同时间轴403条。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md
