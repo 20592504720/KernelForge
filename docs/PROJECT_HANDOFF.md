@@ -77,6 +77,10 @@
 
 [本次交付状态](project-memory/a1/20261207/D13_TRANSFER_AND_D07_NOTIFICATION_ZH.md)：用户报告D13前置材料已完成并转交P4；P4核验及正式P4→P1回传待证。D07作者称已弹窗而用户未见，根因待核，建议双通道交付通知。原门禁及A2记录不变。时间轴411条。
 
+### A1 D07转交状态纠正（2026-12-07T13:40:36Z）
+
+[用户纠正附件身份](project-memory/a1/20261207/D07_TRANSFER_CORRECTION_ZH.md)：P4此前收到D13而非D07；D07需转交1/2/4/5号窗口，均待实际转交确认。此条优先于先前D07转交推测，历史记录保留。时间轴412条。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md

@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T13:35:29Z",
+  "generated_utc": "2026-12-07T13:40:36Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 411,
-    "dated": 374,
+    "total": 412,
+    "dated": 375,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 257,
+    "registration_known": 258,
     "registration_unknown": 154,
-    "a1_increment": 190,
+    "a1_increment": 191,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -145,6 +145,13 @@
       "commit": null,
       "blob_sha": "c0858500d26a621123072e71afb8257df4a37e0d",
       "base_commit": "024a77eb483f4d1d0e8062feac429110ce99eff2",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/D07_TRANSFER_CORRECTION_ZH.md",
+      "commit": null,
+      "blob_sha": "b7be854fe10c770183b7094764e749a121546d5a",
+      "base_commit": "57dfaef2ae4b9bf336be61a98187c9ae8dff7f58",
       "source": "A1"
     }
   ],
@@ -12851,6 +12858,49 @@
       "duplicate_policy": "不把转交或作者通知当正式验收"
     },
     {
+      "recorded_utc": "2026-12-07T13:40:36Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:40:36Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-189",
+        "A1-TL-20261207-190"
+      ],
+      "supersedes": "仅纠正189/190及A1后续回复中P4已收到D07的推测；保留原报告与D13交付事实",
+      "id": "A1-TL-20261207-191",
+      "record_source": "A1",
+      "record_type": "USER_CORRECTION",
+      "role": "ALL",
+      "title": "用户纠正P4此前收到D13而非D07",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/D07_TRANSFER_CORRECTION_ZH.md",
+        "commit": null,
+        "blob_sha": "b7be854fe10c770183b7094764e749a121546d5a",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D07_TRANSFER_CORRECTION_ZH.md#L5-L7"
+      },
+      "status": "D13_TRANSFER_CONFIRMED_BY_USER_D07_TRANSFER_PENDING_ALL_FOUR",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D13"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户明确纠正此前附件为D13非D07",
+      "result_summary": "用户明确澄清5号窗口此前收到的是D13，不是D07。纠正A1此前将P2向P4转交报告暂关联D07的推测及后续指令中P4已收到D07的表述。D07由P2提供给P0/P1/P3/P4，即1/2/4/5号窗口，均需转交，尚无实际D07转交确认；P4已收到D13前置材料为用户报告，正式D13回传与附件核验仍待证。D07作者核验报告及弹窗异常历史保留；不推定实际采用、验收或P2全部任务完成。",
+      "remaining_issues": "D07四窗转交及接收采用；D13正式回传与核验待证",
+      "change_reason": "用户纠正附件身份",
+      "duplicate_policy": "不增加正式验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -15018,6 +15068,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-191",
     "A1-TL-20261207-190",
     "A1-TL-20261207-189",
     "A1-TL-20261207-184",
