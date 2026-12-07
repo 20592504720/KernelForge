@@ -73,6 +73,10 @@
 
 [两窗弹窗及P2向P4转交记录](project-memory/a1/20261207/P0_P3_AUTH_REQUESTS_AND_P2_TRANSFER_ZH.md)：建议两窗选项1；P1需恢复P0十项、P3九项及P4四项精确原申请，P0协调P3十一文件合法来源/许可/发行批准。用户报告P2任务完成并转交P4，附件身份、D07归属及接收采用待核；不记P2正式20项完成。原门禁、轮次及A2记录不变。时间轴410条。
 
+### A1 D13前置转交及D07通知异常（2026-12-07T13:35:29Z）
+
+[本次交付状态](project-memory/a1/20261207/D13_TRANSFER_AND_D07_NOTIFICATION_ZH.md)：用户报告D13前置材料已完成并转交P4；P4核验及正式P4→P1回传待证。D07作者称已弹窗而用户未见，根因待核，建议双通道交付通知。原门禁及A2记录不变。时间轴411条。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md

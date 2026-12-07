@@ -35,8 +35,11 @@ A1于 2026-12-07T13:23:38Z 登记A1专属自审及5条补录/纠偏；原404条�
 
 A1于 2026-12-07T13:32:02Z 登记P0/P3精确AUTH缺件及用户报告P2向P4转交1条；附件身份与采用待证。
 
+A1于 2026-12-07T13:35:29Z 登记D13前置转交及D07通知异常1条；实际验收待证。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T13:35:29Z | 无单独修订证据 | A1 | [A1-TL-20261207-190](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D13_TRANSFER_AND_D07_NOTIFICATION_ZH.md#L5-L7) D13前置材料用户报告完成并转交P4；D07通知不一致 |
 | 2026-12-07T13:32:02Z | 无单独修订证据 | A1 | [A1-TL-20261207-189](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P0_P3_AUTH_REQUESTS_AND_P2_TRANSFER_ZH.md#L5-L7) P0/P3精确AUTH缺件弹窗及用户报告P2材料已转交P4 |
 | 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-184](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L13) A1五窗综合审查与研发低效根因分析补录 |
 | 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-185](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L15-L23) 依赖驱动分层并行方案及用户批准前后关系补录 |

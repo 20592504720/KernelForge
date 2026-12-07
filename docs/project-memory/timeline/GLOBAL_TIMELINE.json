@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T13:32:02Z",
+  "generated_utc": "2026-12-07T13:35:29Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 410,
-    "dated": 373,
+    "total": 411,
+    "dated": 374,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 256,
+    "registration_known": 257,
     "registration_unknown": 154,
-    "a1_increment": 189,
+    "a1_increment": 190,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -138,6 +138,13 @@
       "commit": null,
       "blob_sha": "428d46b826c26b81e27a5f71a5fa208f9180c114",
       "base_commit": "dfb89d50748cd394348254445318b265f33fc43c",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/D13_TRANSFER_AND_D07_NOTIFICATION_ZH.md",
+      "commit": null,
+      "blob_sha": "c0858500d26a621123072e71afb8257df4a37e0d",
+      "base_commit": "024a77eb483f4d1d0e8062feac429110ce99eff2",
       "source": "A1"
     }
   ],
@@ -12799,6 +12806,51 @@
       "duplicate_policy": "不把转交报告当实际正式验收或全部20项完成"
     },
     {
+      "recorded_utc": "2026-12-07T13:35:29Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:35:29Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-182",
+        "A1-TL-20261207-187",
+        "A1-TL-20261207-189"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-190",
+      "record_source": "A1",
+      "record_type": "USER_TRANSFER_REPORT_AND_NOTIFICATION_DISCREPANCY",
+      "role": "ALL",
+      "title": "D13前置材料用户报告完成并转交P4；D07通知不一致",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/D13_TRANSFER_AND_D07_NOTIFICATION_ZH.md",
+        "commit": null,
+        "blob_sha": "c0858500d26a621123072e71afb8257df4a37e0d",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D13_TRANSFER_AND_D07_NOTIFICATION_ZH.md#L5-L7"
+      },
+      "status": "D13_REQUEST_TRANSFER_USER_REPORTED_D07_NOTIFICATION_UNVERIFIED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D10",
+        "D13"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户报告D13转交P4及D07弹窗缺失；A1建议文本",
+      "result_summary": "用户明确报告D13已完成并转交5号窗口。结合既有S0调度，此处暂按P1→P4的D13_REQUEST前置四项原申请材料的用户报告登记；未获得ZIP原件、SHA、逐ID内容或P4接收核验结果，不能认定P4→P1正式D13四项回传完成。此前用户报告P2称D07核验并通过中文弹窗通知提交，但客户端未出现弹窗；根因未证。A1建议P2核验真实原生交互事件及调用结果、提供已有冻结ZIP实际路径/大小/SHA及普通文字备用通知，不重复构建；建议后续通知采用原生弹窗与普通文字双通道。A1建议P4核验两份收到材料，在合法范围内推进D13实际回传及D10并行，D07采用须有实证，完成后独立ASCII成员ZIP并通知转交P1。实际派发与采用待证；P1旧综合、原任务分母、正式准入、轮次及安全门禁不变。",
+      "remaining_issues": "两份ZIP身份、P4核验和正式D13回传；D07通知根因及实际采用待证",
+      "change_reason": "新增用户报告与交付协调",
+      "duplicate_policy": "不把转交或作者通知当正式验收"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -14966,6 +15018,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-190",
     "A1-TL-20261207-189",
     "A1-TL-20261207-184",
     "A1-TL-20261207-185",
