@@ -1,5 +1,9 @@
 # A1/A2 共同项目记忆：A2存量历史补录（2026-12-07）
 
+## 最新状态与自审入口（2026-12-07T14:41:34Z）
+
+本页以下原正文、CURRENT_STATE.json、UCI_TASK_INDEX.json及原20类缺件索引均为11:02:52Z历史快照。最新恢复先读 [LATEST_STATE.json](LATEST_STATE.json)、[A2自审纠偏](A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md)、[共同时间轴](../../timeline/GLOBAL_TIMELINE.md) 及最新共享总账；证据身份增补见 [EVIDENCE_INDEX.json](EVIDENCE_INDEX.json) 后到字段。现行A1/A2均逐次授权写入，不按旧长期约定自动同步；所有原验收门禁不变。
+
 来源：A2；实际整理时间 2026-12-07T11:02:52Z；对照旧主入口 blob 0477bdc4d16c743848f9aff20b5e72a8fe46ed5f，原分支HEAD b5389854931144bab82adaee3b07d5d0755797ad。本目录仅新增项目记忆、索引和管理要求，不是工程任务包、正式准入或新研发轮次。A1既有正文原样保留。公开仓库不含原始ZIP、私聊、账号、认证、会话ID、非公开敏感原件。早期旧章已存在，不复制；历史来源不足明确列缺。
 
 ## 恢复顺序

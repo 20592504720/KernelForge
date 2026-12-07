@@ -1,0 +1,293 @@
+{
+  "schema": "kf.memory.a2.latest-evidence-projection.v1",
+  "as_of_registration_utc": "2026-12-07T14:41:34Z",
+  "source_baseline_commit": "6ff6df1fb835983b890a2d7da43caa0d41bf6341",
+  "scope": "RECORDED_EVIDENCE_NOT_REALTIME_HOST_NOT_EXECUTION_AUTHORITY",
+  "previous_snapshot": {
+    "path": "docs/project-memory/a2/20261207/CURRENT_STATE.json",
+    "as_of_utc": "2026-12-07T11:02:52Z",
+    "blob_sha": "5918bd5b6c0719db7eb353acb7c4dc43b9382680"
+  },
+  "historical_indexes": [
+    {
+      "path": "docs/project-memory/a2/20261207/UCI_TASK_INDEX.json",
+      "blob_sha": "917dfaae85c6ce3febc83b7244431fe20cf88580",
+      "scope": "88 original tasks and 62 refs; historical local statuses"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/MISSING_AND_COORDINATION.json",
+      "blob_sha": "482d5085c1849c54a610ab3d01ff805865895dcc",
+      "scope": "20 historical gap groups; latest closure per original IDs not established"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/RECOVERY_CATALOG.json",
+      "blob_sha": "e47720164f631582d5545cebe4527c0d4d6a6668",
+      "scope": "305 historical library metadata entries, not all originals"
+    }
+  ],
+  "formal": {
+    "execution_tasks": 78,
+    "formal_accepted": 0,
+    "management_tasks": 10,
+    "ready_for_p2": {
+      "P0": false,
+      "P1": false,
+      "P3": false,
+      "P4": false
+    },
+    "joint_references": {
+      "route": 20,
+      "fault": 32,
+      "business": 10,
+      "real_verified": 0
+    },
+    "gates": {
+      "formal_build": "STOP",
+      "stage75": "NOT_ACCEPTED",
+      "stage8": "NOT_RUN",
+      "stage9": "NOT_RUN",
+      "credential_incident_closed": false,
+      "unknown_replay_allowed": false,
+      "global_api_limit": 10,
+      "global_headroom": null,
+      "formal_joint_review": false,
+      "production": false,
+      "round_reset": false,
+      "budget_reset": false
+    }
+  },
+  "latest_comprehensive_materials": {
+    "received_count": 4,
+    "total": 5,
+    "roles": {
+      "P0": "RECEIVED_A2_FINAL_BYTES_VERIFIED",
+      "P1": "NEW_REPORT_NOT_PROVEN_OLD_ZIP_REDELIVERED",
+      "P2": "RECEIVED_A1_STAGE09",
+      "P3": "RECEIVED_A1_NEW_REPORT",
+      "P4": "RECEIVED_A2_COMPREHENSIVE_PRIOR_REVIEW"
+    }
+  },
+  "roles": {
+    "P0": {
+      "window": 1,
+      "formal": 0,
+      "total": 14,
+      "ready": false,
+      "product_candidate": "UNASSIGNED_IN_LAST_FINAL_ARCHIVE",
+      "formal_cid": "UNKNOWN",
+      "frozen_report_task_status": {
+        "UCI-P0-01": "BASELINE_REFERENCE_BOUND_NONFORMALLY",
+        "UCI-P0-02": "BLOCKED",
+        "UCI-P0-03": "NOT_STARTED",
+        "UCI-P0-04": "NOT_STARTED",
+        "UCI-P0-05": "NOT_STARTED",
+        "UCI-P0-06": "NOT_STARTED",
+        "UCI-P0-07": "NOT_STARTED",
+        "UCI-P0-08": "NOT_STARTED",
+        "UCI-P0-09": "NOT_STARTED",
+        "UCI-P0-10": "NOT_STARTED",
+        "UCI-P0-11": "NOT_STARTED",
+        "UCI-P0-12": "NOT_STARTED",
+        "UCI-P0-13": "BLOCKED",
+        "UCI-P0-14": "BLOCKED"
+      },
+      "author_targeted_pass": 35,
+      "scope": "final frozen report, not current runtime",
+      "open": [
+        "source/permission/CID",
+        "G0 ROLE_SCOPE hash correction",
+        "4 log hash differences",
+        "3 same relative paths provenance",
+        "D03 authority"
+      ],
+      "source_ids": [
+        "A2-TL-20261207-008",
+        "A2-TL-20261207-009",
+        "A1-TL-20261207-192",
+        "A1-TL-20261207-205"
+      ]
+    },
+    "P1": {
+      "window": 2,
+      "formal": 0,
+      "total": 14,
+      "ready": false,
+      "old_cid": "920642036c195bf88ab422e4a82514985c3fa5adb15e0bf142a9b87ebccf6443",
+      "old_local_implementation": 11,
+      "old_author_tests": 28,
+      "user_reported_idle_at_prior_interaction": true,
+      "new_report_received": false,
+      "patch_root_cause": "UNKNOWN",
+      "patch_remediation": "MANDATORY_DEFERRED_NOT_VERIFIED_DISPATCHED",
+      "old_auth_request_count": 41,
+      "current_authority_gap_count": null,
+      "d12_nine_ids_author_matched": true,
+      "d10_adoption": "AUTHOR_REPORTED_LOCAL",
+      "d10_tests": 10,
+      "d10_vectors": 17,
+      "d10_negative_checks": 6,
+      "current_candidate_cid": null,
+      "source_ids": [
+        "A2-H-027",
+        "A2-TL-20261207-012",
+        "A2-TL-20261207-013",
+        "A2-TL-20261207-014",
+        "A1-TL-20261207-205",
+        "A1-TL-20261207-206"
+      ]
+    },
+    "P2": {
+      "window": 3,
+      "formal": 0,
+      "total": 20,
+      "stage09_archive_received": true,
+      "cid": "sha256:777d34d450e8b965982d0612c1ec03b536dd34eda2c88f190819d3f67af96769",
+      "cid_verified_by": "A1 prior archive review, not A2 current rerun",
+      "same_cid_author_pass": 59,
+      "cross_cid_pass_executions": 130,
+      "last_connection_observation": "REPORTED_RESTORED_AT_STAGE09_NOT_LIVE",
+      "global_headroom": null,
+      "formal_joint_review_ready": false,
+      "d07_p4_bidirectional_transfer": "USER_CONFIRMED",
+      "d07_real_verified": false,
+      "d11": "SUPPLEMENT_ZIP_AUTHOR_REPORTED_TRANSFER_PENDING",
+      "source_ids": [
+        "A2-TL-20261207-005",
+        "A1-TL-20261207-176",
+        "A1-TL-20261207-177",
+        "A1-TL-20261207-202",
+        "A1-TL-20261207-208"
+      ]
+    },
+    "P3": {
+      "window": 4,
+      "formal": 0,
+      "total": 14,
+      "ready": false,
+      "last_frozen_work_packages_pass": 24,
+      "historical_work_packages_pass": 25,
+      "target_min": 31,
+      "new_report_received": true,
+      "d03": "APPROVAL_CLOSURE_PENDING",
+      "d12": "RETURN_TRANSFER_USER_REPORTED_NINE_IDS_MATCHED_AUTHORITY_GAPS_OPEN",
+      "flow01_owned_tree": "EXISTING_DIRECT_CHILD_ONLY_NEW_ISOLATED_CAPABILITY_PENDING_PROOF",
+      "source_ids": [
+        "A2-H-043",
+        "A2-TL-20261207-015",
+        "A1-TL-20261207-174",
+        "A1-TL-20261207-175",
+        "A1-TL-20261207-198",
+        "A1-TL-20261207-205"
+      ]
+    },
+    "P4": {
+      "window": 5,
+      "formal": 0,
+      "total": 16,
+      "ready": false,
+      "last_local_selftests": 86,
+      "comprehensive_review": "PRIOR_REVIEW_RECEIPT_RECOVERED_NO_NEW_ZIP_RECHECK",
+      "d07_test_only_reported_pass": 13,
+      "d07_real_verified": false,
+      "d07_scanner_v2": "CURRENT_SCANNER_IDENTITY_MISMATCH_REPORTED_V2_NOT_CREATED",
+      "d10": "P1_LOCAL_ADOPTION_AUTHOR_REPORTED_OTHERS_UNVERIFIED",
+      "patch19_root_cause": "UNKNOWN",
+      "browser_zero_root_cause": "UNKNOWN",
+      "source_ids": [
+        "A2-TL-20261207-004",
+        "A1-TL-20261207-199",
+        "A1-TL-20261207-200",
+        "A1-TL-20261207-202",
+        "A1-TL-20261207-206",
+        "A1-TL-20261207-207"
+      ]
+    }
+  },
+  "dependencies": {
+    "D03": {
+      "direction": "P0→P3",
+      "state": "APPROVAL_CLOSURE_OPEN",
+      "source_ids": [
+        "A2-TL-20261207-015",
+        "A1-TL-20261207-192",
+        "A1-TL-20261207-205"
+      ]
+    },
+    "D07": {
+      "direction": "P2→P0/P1/P3/P4; adoption receipts→P2",
+      "state": "P2/P4_TRANSPORT_USER_CONFIRMED_NOT_REAL_ADOPTION",
+      "p0_transfer": "UNCONFIRMED",
+      "scanner_v2": "MISMATCH_REPORTED",
+      "source_ids": [
+        "A1-TL-20261207-202",
+        "A1-TL-20261207-207"
+      ]
+    },
+    "D10": {
+      "direction": "P4→P0/P1/P2/P3",
+      "state": "P1_LOCAL_ADOPTION_AUTHOR_REPORTED_OTHERS_UNCONFIRMED",
+      "source_ids": [
+        "A1-TL-20261207-194",
+        "A1-TL-20261207-206"
+      ]
+    },
+    "D11": {
+      "direction": "P2→P1",
+      "state": "SUPPLEMENT_REPORTED_READY_TRANSFER_PENDING",
+      "source_ids": [
+        "A1-TL-20261207-195",
+        "A1-TL-20261207-208"
+      ]
+    },
+    "D12": {
+      "prerequisite_direction": "P1→P3",
+      "formal_return_direction": "P3→P1",
+      "state": "RETURN_TRANSFER_CONFIRMED_NINE_IDS_MATCHED_AUTHORITY_GAPS_OPEN",
+      "source_ids": [
+        "A1-TL-20261207-198",
+        "A1-TL-20261207-205"
+      ]
+    },
+    "D13": {
+      "prerequisite_direction": "P1→P4",
+      "formal_return_direction": "P4→P1",
+      "state": "REQUEST_TRANSFER_REPORTED_FORMAL_RETURN_NOT_PROVEN",
+      "source_ids": [
+        "A1-TL-20261207-187",
+        "A1-TL-20261207-190",
+        "A1-TL-20261207-203"
+      ]
+    }
+  },
+  "historical_p1_auth": {
+    "total": 41,
+    "by_owner": {
+      "A1_A2": 15,
+      "P0": 10,
+      "P2": 3,
+      "P3": 9,
+      "P4": 4
+    },
+    "management_joint_responsibility": 15,
+    "current_missing_count": null,
+    "formal_closed_count": null,
+    "note": "原申请分母不变；运输、身份匹配、许可/签发和真实采用分层，不能减算当前闭环数"
+  },
+  "management": {
+    "A1": "DEFAULT_NO_WRITE_UNLESS_EXPLICIT_CURRENT_AUTHORIZATION",
+    "A2": "READ_ONLY_WRITE_AUTHORIZATION_REQUIRED",
+    "source_ids": [
+      "A2-TL-20261207-002",
+      "A1-TL-20261207-179",
+      "A1-TL-20261207-204",
+      "A1-TL-20261207-209"
+    ],
+    "current_a2_scope": "ONE_TIME_SELF_AUDIT_ONLY_EXPIRES_AFTER_COMMIT_OR_ABORT"
+  },
+  "limitations": [
+    "未访问实际云机",
+    "最新各窗全部原ZIP/流水及逐ID权威未齐",
+    "A1后到事实按来源引用，不重新宣称A2独立复验",
+    "历史日期不能推断真实当前会话状态"
+  ]
+}

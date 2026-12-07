@@ -51,8 +51,16 @@ A1于 2026-12-07T14:20:09Z 按用户本次授权全量对账，新增3条；原�
 
 A1于 2026-12-07T14:30:13Z 按用户本次授权增量登记5条S0/D10/D07 V2/D11及管理记录；原425条保留，完成后恢复默认不写入。
 
+
+A2于 2026-12-07T14:41:34Z 经单次授权登记5条自审及补录；原67条的字段增补统一由016记录，原登记及修订时间不改，随后恢复只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L11) P1静置状态及五窗启动顺序的A2补录 |
+| 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L13-L19) P3 D03与D12补件弹窗及独立研发继续建议 |
+| 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L21-L27) A2原67条来源、时间轴及结构字段复核 |
+| 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L29-L35) A2原46份归档实物重核及后到证据索引补齐 |
+| 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L37-L43) A2旧当前状态导航及后到依赖投影纠偏 |
 | 2026-12-07T14:30:13Z | 无单独修订证据 | A1 | [A1-TL-20261207-205](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L5-L9) P1 S0缺件复核及新增历史元数据包协调P3/P0 |
 | 2026-12-07T14:30:13Z | 无单独修订证据 | A1 | [A1-TL-20261207-206](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L11-L15) P1 D10实际采用证据与P4剩余门禁协调 |
 | 2026-12-07T14:30:13Z | 无单独修订证据 | A1 | [A1-TL-20261207-207](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_D10_D07_V2_D11_COORDINATION_ZH.md#L17-L21) D07 V2预检发现当前扫描器身份不一致 |
@@ -83,24 +91,24 @@ A1于 2026-12-07T14:30:13Z 按用户本次授权增量登记5条S0/D10/D07 V2/D1
 | 2026-12-07T13:12:18Z | 无单独修订证据 | A1 | [A1-TL-20261207-182](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md#L5-L7) S0首批三项跨窗口依赖交付优先调度 |
 | 2026-12-07T13:07:12Z | 无单独修订证据 | A1 | [A1-TL-20261207-181](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/FIVE_WINDOW_INTAKE_POPUPS_ZH.md#L5-L7) 五窗任务包接收弹窗及P1 ASCII路径合规重新发行 |
 | 2026-12-07T12:44:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-180](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DEPENDENCY_RECOVERY_DISPATCH_PLAN_ZH.md#L5-L7) 五窗依赖驱动存量整改任务包生成及用户强制执行要求 |
-| 2026-12-07T12:23:45Z | 无单独修订证据 | A2 | [A2-TL-20261207-013](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md#L5-L9) P1停止补丁及封包，原冻结ZIP再次完整接收，新全面汇报仍未交付 |
+| 2026-12-07T12:23:45Z | 无单独修订证据 | A2 | [A2-TL-20261207-013](https://github.com/20592504720/KernelForge/blob/e97d259962b23a361b210eaab697d4a06309bc8a/docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md#L5-L9) P1停止补丁及封包，原冻结ZIP再次完整接收，新全面汇报仍未交付 |
 | 2026-12-07T12:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-174](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L5-L12) P3全面汇报唯一ZIP真实接收与既有缺件补回 |
 | 2026-12-07T12:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-175](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L14-L21) P3当前信用、覆盖口径及七项工作包解阻方向 |
 | 2026-12-07T12:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-176](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L23-L30) P2第09阶段冻结交付及安全待命 |
 | 2026-12-07T12:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-177](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L32-L39) P2第09阶段综合ZIP接收及候选复审 |
 | 2026-12-07T12:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-178](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L41-L48) P1任务尚未结束，五窗综合材料接收4/5 |
 | 2026-12-07T12:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261207-179](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L50-L57) A1长期自主读写特许授权、A2逐次授权及并发恢复 |
-| 2026-12-07T12:07:42Z | 无单独修订证据 | A2 | [A2-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9) 用户裁决：五窗统一研发结束后P1必须定位并尝试修复重复补丁失败 |
-| 2026-12-07T11:59:19Z | 无单独修订证据 | A2 | [A2-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9) P1综合报告交付期间连续补丁失败及历史对账 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11) 管理端单次显式授权写入、默认只读 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19) P4浏览器零字节下载及通用交付预案 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27) P4全面状态综合归档实际接收及结构审查 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L29-L35) P2第09阶段连接恢复与同CID局部综合结果 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L37-L43) P2阶段封包裁定建议与自身接口缺口 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L45-L51) P1下载异常与待发送指令的安全中断建议 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L53-L59) P0 UCI最终综合交付及编码整改实证 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67) P0最终包三类证据问题及待澄清来源 |
-| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75) 五窗口完成率不足与后续管理纠偏建议 |
+| 2026-12-07T12:07:42Z | 无单独修订证据 | A2 | [A2-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/82257c265d63acfc30f07e1cb1193af0eb5271d9/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9) 用户裁决：五窗统一研发结束后P1必须定位并尝试修复重复补丁失败 |
+| 2026-12-07T11:59:19Z | 无单独修订证据 | A2 | [A2-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/769fb4998f4d288bb9ae82b6c215f46503a35b39/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9) P1综合报告交付期间连续补丁失败及历史对账 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11) 管理端单次显式授权写入、默认只读 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19) P4浏览器零字节下载及通用交付预案 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27) P4全面状态综合归档实际接收及结构审查 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L29-L35) P2第09阶段连接恢复与同CID局部综合结果 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L37-L43) P2阶段封包裁定建议与自身接口缺口 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L45-L51) P1下载异常与待发送指令的安全中断建议 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L53-L59) P0 UCI最终综合交付及编码整改实证 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67) P0最终包三类证据问题及待澄清来源 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75) 五窗口完成率不足与后续管理纠偏建议 |
 | 2026-12-07T11:46:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-047](https://github.com/20592504720/KernelForge/commit/0e0d773076d972b6a03b527bc883d9cc9047dcb4) 总账维护提交：docs: archive KernelForge project memory and stage 1-9 handoff |
 | 2026-12-07T11:46:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-048](https://github.com/20592504720/KernelForge/commit/b1ea8662191b63187ca05d30621589bf556567e3) 总账维护提交：docs: recover O1-O8 evidence and correct Stage 7.5 checkpoint |
 | 2026-12-07T11:46:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-049](https://github.com/20592504720/KernelForge/commit/fc118043f652ee25df55429d31ed124309f42ba2) 总账维护提交：docs: restore T07 T08, R5 evidence and historical execution constraints |
@@ -274,7 +282,7 @@ A1于 2026-12-07T14:30:13Z 按用户本次授权增量登记5条S0/D10/D07 V2/D1
 | 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-044](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L394-L401) A1/A2存量记忆全面恢复、暂时维护冻结 |
 | 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-045](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L403-L410) A1两轮历史恢复记录及证据等级 |
 | 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-046](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L412-L419) 用户确认A2完成并授权A1接入共同时间轴 |
-| 2026-12-07T11:19:06Z | 无单独修订证据 | A2 | [A2-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md) 建立全局时间轴并向A1提供共同维护指令 |
+| 2026-12-07T11:19:06Z | 无单独修订证据 | A2 | [A2-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b/docs/project-memory/timeline/TIMELINE_POLICY.md#L1-L13) 建立全局时间轴并向A1提供共同维护指令 |
 | 2026-12-07T11:02:52Z | 无单独修订证据 | A2 | [A2-H-001](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L7-L19) 项目建立与历史恢复入口 |
 | 2026-12-07T11:02:52Z | 无单独修订证据 | A2 | [A2-H-002](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L20-L32) 功能与发布范围 |
 | 2026-12-07T11:02:52Z | 无单独修订证据 | A2 | [A2-H-003](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L33-L45) 正式轮次与安全状态优先级 |

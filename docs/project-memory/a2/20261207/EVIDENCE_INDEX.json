@@ -436,5 +436,151 @@
       "declared_sha256": "6d580308354b961daf0c48b77dfb1b6da0c6df60ec2a9423087d9517187771f5",
       "status": "UNIFIED_PACKAGE_RECOVERED_SEPARATE_ORIGINAL_NOT_REOPENED"
     }
+  ],
+  "audit_reverification": {
+    "at_utc": "2026-12-07T14:41:34Z",
+    "baseline": "6ff6df1fb835983b890a2d7da43caa0d41bf6341",
+    "original_entries_reopened": 46,
+    "sha_size_members_crc_matches": 46,
+    "actual_accessible_zip_copies": 49,
+    "crc_pass_copies": 48,
+    "unique_valid_sha256": 47,
+    "invalid_truncated_copies": 1,
+    "scope": "outer ZIP bytes and CRC only; no product execution",
+    "historical_catalog_matched_by_name_and_size": 45,
+    "actual_archive_missing_in_original_catalog": "C04-P0-evidence-and-source-20261205.zip"
+  },
+  "supplemental_archive_identities": [
+    {
+      "role": "P0",
+      "name": "KF-UCI-01_P0_WINDOW1_FINAL_COMPREHENSIVE_20261207_01.zip",
+      "bytes": 743765,
+      "members": 301,
+      "expanded_bytes": 2060421,
+      "sha256": "508446533fce93839f062759a4cb197ff182b25ccbbea300788eaa49383a1be3",
+      "check": "THIS_AUDIT_RECOMPUTED_SHA_SIZE_MEMBERS_CRC_PASS",
+      "prior_review": "A2-TL-20261207-008",
+      "review_receipt": {
+        "name": "P0_KF_UCI_01_FINAL_EXTERNAL_BYTE_REVIEW.json",
+        "bytes": 3804,
+        "sha256": "d4689286e91aa891d1274f0490658529fc5517c76636094c9b0927d5abcd7c40",
+        "this_audit": "READ_AND_RECOMPUTED"
+      },
+      "professional_acceptance": false
+    },
+    {
+      "role": "P4",
+      "name": "KernelForge-P4-KF-UCI-01-Comprehensive-Status-Evidence.zip",
+      "bytes": 6082813,
+      "members": 60,
+      "sha256": "d43c84a4c78774e96ef584f3d979557a2fd80c49c38cc2e721874a8fdfb61706",
+      "check": "PRIOR_A2_REVIEW_RECEIPT_RECOVERED_ORIGINAL_ZIP_NOT_REOPENED_THIS_AUDIT",
+      "prior_review": "A2-TL-20261207-004",
+      "review_receipt": {
+        "name": "P4_KF_UCI_01_COMPREHENSIVE_EXTERNAL_BYTE_REVIEW.json",
+        "bytes": 2792,
+        "sha256": "9e8ba41f86010c6cedaa2d27775bc3ad96d594d9389f6583982f96caf15edd21",
+        "this_audit": "READ_AND_RECOMPUTED"
+      },
+      "professional_acceptance": false
+    }
+  ],
+  "redelivery_aliases": [
+    {
+      "role": "P1",
+      "name": "KernelForge-P1-KF-UCI-01-V1.0-Scoped-Comprehensive-Evidence(1).zip",
+      "canonical_sha256": "91ad6d4e730d4e60656807a5fbb63e7ac903e39175975e641a41396afd33ce33",
+      "bytes": 14457043,
+      "members": 5305,
+      "check": "THIS_AUDIT_RECOMPUTED_SAME_BYTES_AND_CRC",
+      "new_unique_archive": false,
+      "source": "A2-TL-20261207-013"
+    }
+  ],
+  "attachment_evidence_supplement": [
+    {
+      "role": "P2",
+      "name": "REPORT_ZH_09.md",
+      "bytes": 7338,
+      "sha256": "ab056640c1a0c33ee4976421716a90fe2dc0443b0157d866120f13b4f935ee23",
+      "check": "THIS_AUDIT_RECOMPUTED_ATTACHMENT_BYTES_ONLY",
+      "source_ids": [
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-006"
+      ]
+    },
+    {
+      "role": "P2",
+      "name": "CHECKPOINT_UCI_09.json",
+      "bytes": 13456,
+      "sha256": "a4ba982c8aea8f5fa045fb869f3785c9dede0f2c2bc8ea01bde5627aaa9cabcc",
+      "check": "THIS_AUDIT_RECOMPUTED_ATTACHMENT_BYTES_ONLY",
+      "source_ids": [
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-006"
+      ]
+    },
+    {
+      "role": "P2",
+      "name": "APPEND_READBACK_09.json",
+      "bytes": 30742,
+      "sha256": "6a23932f238835702cc79f019919618c20d9a43c07e6bf75fa78feee9572b378",
+      "check": "THIS_AUDIT_RECOMPUTED_ATTACHMENT_BYTES_ONLY",
+      "source_ids": [
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-006"
+      ]
+    },
+    {
+      "role": "P2",
+      "name": "STAGE_PACKAGE_RULING_REQUEST_09_ZH.md",
+      "bytes": 901,
+      "sha256": "3b707e32b8ab3e0d33fad82519f27c2eeeb99745d93c8b8a43571743385a3ff2",
+      "check": "THIS_AUDIT_RECOMPUTED_ATTACHMENT_BYTES_ONLY",
+      "source_ids": [
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-006"
+      ]
+    },
+    {
+      "role": "P2",
+      "name": "PEER_HANDOFF_09_ZH.md",
+      "bytes": 5501,
+      "sha256": "a46ef61bc6286371da690cbac1f28e21c419a13d4f4fcc6f86e0b7480852151f",
+      "check": "THIS_AUDIT_RECOMPUTED_ATTACHMENT_BYTES_ONLY",
+      "source_ids": [
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-006"
+      ]
+    }
+  ],
+  "recovery_catalog_addendum": [
+    {
+      "name": "C04-P0-evidence-and-source-20261205.zip",
+      "bytes": 370406,
+      "members": 138,
+      "sha256": "aa26dd213806dcb671cc2058f2f0bf4471ecb83f16ac0976a4dad99475c0eb95",
+      "identity_basis": "ACTUAL_ARCHIVE_REOPENED_NOT_LIBRARY_METADATA",
+      "library_date": null,
+      "original_catalog_count_preserved": 305
+    }
+  ],
+  "peer_review_refs": [
+    {
+      "role": "P2",
+      "source_ids": [
+        "A1-TL-20261207-176",
+        "A1-TL-20261207-177"
+      ],
+      "scope": "A1 prior review, not current A2 archive reopen"
+    },
+    {
+      "role": "P3",
+      "source_ids": [
+        "A1-TL-20261207-174",
+        "A1-TL-20261207-175"
+      ],
+      "scope": "A1 prior review, not current A2 archive reopen"
+    }
   ]
 }

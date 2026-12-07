@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T14:30:13Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-07T14:41:34Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 430,
-    "dated": 393,
+    "total": 435,
+    "dated": 398,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 276,
+    "registration_known": 281,
     "registration_unknown": 154,
     "a1_increment": 209,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 12
+    "a2_post_timeline_increment": 17
   },
   "source_manifest": [
     {
@@ -195,6 +195,14 @@
       "blob_sha": "2709e582f544fee63130245402bde1d08c98453c",
       "base_commit": "506111aece8e6bd899060d644c93be23742c1378",
       "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md",
+      "commit": null,
+      "blob_sha": "4fe2a868880b79f27d81ceea245c741e40ea22bf",
+      "base_commit": "6ff6df1fb835983b890a2d7da43caa0d41bf6341",
+      "source": "A2",
+      "scope": "A2 self-audit and corrections; original values preserved"
     }
   ],
   "dated_records": [
@@ -327,7 +335,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L7-L19"
       },
       "status": "PRESERVED_HISTORY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "旧总账§1—§17.46已覆盖初始仓库、Stage1–6、7.1–7.5、T01–09、安全、迁移、上下文与Stage8/9规划。本次保留404010字节旧正文，不重复复制；旧总账是历史快照，不是当前候选证明。项目初始API写入曾403，用户网页初始化README后继续；Stage4.6真实源码8组CI、Stage5补丁管理与Stage6.3生成依赖限制均见原章。早期全部逐字聊天不可恢复。",
+      "evidence_locator": "旧PROJECT_HANDOFF.md blob 0477bdc4d16c743848f9aff20b5e72a8fe46ed5f；仓库原Stage报告",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "早期逐字聊天和原合同未完整恢复",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 7,
+        "line_end": 19,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L7-L19"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": null,
@@ -1163,7 +1191,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L20-L32"
       },
       "status": "PLANNED_NOT_AUTHORIZED_TO_START",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "Stage8保留一加13官方OKI基线、BakaSU+SUSFS、原生HMBIRD、ccache、BBR+Westwood、ZRAM及适配压缩、Droidspaces、Mountify、ADIOS、Re:Kernel/Freezer/NoActive、构建时间自定义默认当前；未选择项目保留暂缓。Stage9统一参数、Actions、缓存隔离、产物校验及设备发布准入。README及仓库简介中文化在安全加固与Stage1–7.4全回归后执行；不是另建中文主页。",
+      "evidence_locator": "旧总账§5—7、16.33、16.37–38；可恢复用户指令摘要",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "Stage8/9未启动；设备准入、回归和中文化前置保留",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 20,
+        "line_end": 32,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L20-L32"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": null,
@@ -7788,7 +7836,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L33-L45"
       },
       "status": "STOP_DO_NOT_AUTORESTART",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "11月29日最后一次Stage7.5例外是历史授权，不因新报告、角色或恢复而重启或重置轮次。后续P0 C05明确构建STOP、7.5 NOT_ACCEPTED、8/9 NOT_RUN；旧总账§0.1中的例外不再解释为可自动开工。正式回归、构建、凭据事件和新阶段均需现行适用准入。",
+      "evidence_locator": "旧总账§17.12；P0 C05 V7 CONTINUATION_STATE.json；P0 UCI G0报告",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "真实构建及Stage7.5正式准入未闭",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "旧§0.1例外的自动启动解释（不撤销历史事实）",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 33,
+        "line_end": 45,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L33-L45"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": null,
@@ -9481,7 +9549,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L46-L58"
       },
       "status": "CURRENT_ROLE_MAP",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "原三窗主线、S10及迁移/8–9前置职责见旧§17；后续P2承担AgentBridge全局调度、资源权威及Work/OpenCode桥接，P3承接普通可移植组件，P4质量工具、验证与独立Oracle。现行映射：P0=1主工程，P1=2连续性与宿主，P2=3调度与互联，P3=4普通组件，P4=5质量。A1与A2是平级管理端，不是执行角色。",
+      "evidence_locator": "12月任务原件、用户管理对话、KF-UCI-01 ROLE_SCOPE.json",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "角色已定；实际执行状态另核",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 46,
+        "line_end": 58,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L46-L58"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9511,7 +9599,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L59-L71"
       },
       "status": "TEST_ONLY_NO_PRODUCTION",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "用户授权非生产白名单收发、精确主题、附件核验及ACK；11/30一次缺TXT/附件不一致为PARTIAL，另一次正文与附件字节通过但文件名额外空格；12/01存在两次152B测试通信PASS的历史检索摘要。只证明有限通信，不证明真实研发指令、自动生产任务或五窗路由。邮箱、邮件内容及认证材料不上传。",
+      "evidence_locator": "历史检索摘要（Gmail测试）；旧总账§17.46；AgentBridge交付",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "生产通信、真实路由未证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 59,
+        "line_end": 71,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L59-L71"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": null,
@@ -9716,7 +9824,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L111-L123"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "主线候选Tree 9c7b965e24c34742f6c9ae505d5a10c467b3f521，HEAD 14467ced92092c564a56d6b5936f7049eb56b62c；输入265/268，3拒绝，35入口运行闭包0、可信选择器0。Task02定向22/22、Task04合成8/8；Task01/03专属报告缺失为UNVERIFIED。Task05 749成员覆盖不足，Task06新整合未修改候选或轮次。历史Linux两环境610各595通过/15跳过，Windows两环境610各563通过/47跳过，源码差异不算同候选四环境；首Windows失败34事件9错误保留。",
+      "evidence_locator": "KernelForge-P0-Mainline-Final-20261201.zip / task06报告；本次CRC和摘要核验",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "3拒绝、35入口闭包及可信选择器缺",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 111,
+        "line_end": 123,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L111-L123"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9746,7 +9874,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L228-L240"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "Queue01–05与Supervisor隔离候选；SQLite FULL/WAL、lease、STOP/UNKNOWN，20万磁盘参数200000/168000/32000；历史6/8、8/8、14/14、16/16、17/17及65.078秒短soak分组，不累加为正式验收。历史100轮/105万未证，实际Provider容量不明。部分原中文报告实物为问号损坏，保留原字节，不猜测恢复。",
+      "evidence_locator": "KernelForge-P1-S10-Final-Consolidated.zip；Task08报告",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "100轮、容量、受损中文报告",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 228,
+        "line_end": 240,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L228-L240"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9776,7 +9924,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L358-L370"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "初始853成员归档，后完整18332成员追加R01–10。79冻结控制仅78匹配，STATE漂移BLOCKED；213活动源码脚本，204 Python确定性字节码及TS检查；一次适用341通过；CNG/DPAPI/ACL/SQLite只合成身份及独立目录；R09 RESERVED崩溃读回拒绝重放，6次竞争1提交；20次SQLite局部中位0.032162s、p95 0.053996s。B01–06及U04/05/06：身份根、KMS/常在线、授权/IAM、独审、HTTP次数及硬期限、STATE漂移、历史失败与凭据，全部未闭，L3禁用。",
+      "evidence_locator": "KernelForge-P2-AgentBridge-Final-Consolidated.zip；KernelForge-P2-AgentBridge-Complete-Final-Consolidated.zip / P2_COMPLETE_FINAL_REPORT_ZH.md",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "B01–06/U04–06、STATE、凭据与身份",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 358,
+        "line_end": 370,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L358-L370"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9806,7 +9974,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L488-L500"
       },
       "status": "HISTORICAL_ARTIFACTS_RECOVERED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "可恢复Collaboration 913成员、Technical Remediation 976成员、ElevenRounds 1216成员三套冻结包；历史Windows native gate/PSS/真实重启及跨窗口消费分别保留。不能将同名报告或用户误发给P0当P0完成。",
+      "evidence_locator": "KernelForge-P3-Collaboration-Final-Consolidated.zip；KernelForge-P3-Technical-Remediation-Final-Consolidated.zip；KernelForge-P3-ElevenRounds-Final-Consolidated.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "真实重启、native gate、实际消费",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 488,
+        "line_end": 500,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L488-L500"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:38:42Z",
@@ -9878,7 +10066,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L72-L84"
       },
       "status": "CURRENT_POLICY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "曾把P3 R10报告误发给P0，用户确认误发，后续严格按角色/项目/CID/任务白名单审查，不跨窗领任务。所有自行可解决且已获准的工作继续执行；真实外部阻塞记录owner、所需材料、尝试、替代路线、关闭条件；需裁决中文弹窗，不静默跳过。用户要求不计成本、不计时间、最大化合理使用运存多核，快准稳，单一完整ZIP；这不代表无限付费或绕过全局预算。历史上限4为旧合同，当前P2合同上限10，实际可信余量null，不以10作为各窗独立额度。",
+      "evidence_locator": "用户指令、P2 C03 V2.0原件、KF-UCI-01共同合同",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "实时可信容量及跨窗权威未证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 72,
+        "line_end": 84,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L72-L84"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9908,7 +10116,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L124-L136"
       },
       "status": "HISTORICAL_ARTIFACTS_RECOVERED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "可恢复ElevenRounds、R10 V2、Cycle02 Context Recovery三份实际归档；另有Cycle01 foundation RAR、Stage75 R01–R05归档及回执在资料库目录。均按历史范围复用，不能用归档存在宣布正式构建通过。当前原轮次冲突保留，未知轮次不能补签。",
+      "evidence_locator": "KernelForge-P0-ElevenRounds-Final-Consolidated.zip；KernelForge-P0-R10-V2-Final-20261203.zip；KernelForge-P0-Cycle02-Context-Recovery-Consolidated-20261204.zip；历史目录索引",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "旧原件与轮次争议",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 124,
+        "line_end": 136,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L124-L136"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9938,7 +10166,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L241-L253"
       },
       "status": "HISTORICAL_ARTIFACTS_RECOVERED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "已恢复ElevenRounds Corrected 441815B/240成员、R01–R10 REVISED 64794B/18成员。原349500B、33210B等版本在资料库，原件不覆盖。用户对第2窗反复缺件及小包/自行打包不满，要求唯一综合包，保留完整来源与失败。",
+      "evidence_locator": "KernelForge-P1-ElevenRounds-Final-Consolidated-Corrected.zip；KernelForge-P1-R01-R10-Final-Consolidated-REVISED.zip；历史用户指令",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "原件和交付完整性逐次核对",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 241,
+        "line_end": 253,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L241-L253"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -9968,7 +10216,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L566-L578"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "早期独立Python/Git smoke与配置白名单研究，曾因API异常不回复；Cycle01 147文件CID bd78bedf3ddaa0c6d89e03d35b04fc1d2af0963b9d02fa0a98924fb3065ca01a；归档默认10000成员、显式transport25000及有界ZIP64；双Win456父测试各通过（非末CID），末候选各46通过。3422/3810语句、1318/1576分支约83.63%低于85%，父解释器无CLI捕获；可选原型各23，不等于正式集成。wheel/sdist及两venv离线wheel探针；原R04同期源、R06阈值、R08终态仍缺。历史CP936可逆视图不改原日志；未获公开再分发许可。",
+      "evidence_locator": "KernelForge-P4-Cycle01-Quality-Architecture-Final-Consolidated.zip / reports/FINAL_ENGINEERING_REPORT_ZH.md；早期资料库R01–10回执",
+      "candidate_cid": "bd78bedf3ddaa0c6d89e03d35b04fc1d2af0963b9d02fa0a98924fb3065ca01a",
+      "task_ids": null,
+      "remaining_issues": "完整覆盖目标、R04/R06/R08及许可",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 566,
+        "line_end": 578,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L566-L578"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:38:42Z",
@@ -10038,7 +10306,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L371-L383"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "R01–R10 2312成员；Cycle01 577成员，340文件CID 14f26091cd73a87ae2711635b82111d0e4a4dc4487bd51c614a1da28d96ede4c，父335文件。HTTP信息性100–199错误释放：RED13中5失败，green79；最终160中157通过3历史FAIL。多Store崩溃反例Runtime SUCCEEDED/Ledger UNKNOWN；单库事务Outbox/Inbox、独立时间/generation floor及最终Sink fence仍需真实权威。不能把本地容量模型拒绝派发删除求绿；动态FIFO等权，物理保留不等于模型优先。",
+      "evidence_locator": "KernelForge-P2-R01-R10-Final-Consolidated.zip；KernelForge-P2-Cycle01-RootCause-ControlArchitecture-Final-Consolidated.zip",
+      "candidate_cid": "14f26091cd73a87ae2711635b82111d0e4a4dc4487bd51c614a1da28d96ede4c",
+      "task_ids": null,
+      "remaining_issues": "HTTP3原FAIL、多库反例与权威",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 371,
+        "line_end": 383,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L371-L383"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:38:42Z",
@@ -10149,7 +10437,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L254-L266"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "ROOT-00 2656269B/1141成员；历史105万与100轮分别UNRESOLVED，无证据共同根因。固定研究OpenCode v2.4.4 commit 5b84793faccfc258d866080ae3d9bdc3586c6ae9；Bun1.4.4可作独立运行器，原生seams.ts因后缀策略拒绝，原生测试0。定向11/11、三个自有直接子进程取消仅局部；源码/合成/原生/真实宿主/真实Provider/独审分别记。真实运行版本、容量、配置缓存层与计数单位需合法投影。",
+      "evidence_locator": "ROOT00_COMPREHENSIVE_REPORT_ZH.md；KernelForge-P1-Cycle02-Continuity-Core-and-Carryover-Final-Consolidated.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "原生测试、真实宿主/Provider及独审",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 254,
+        "line_end": 266,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L254-L266"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10179,7 +10487,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L98-L110"
       },
       "status": "CURRENT_DELIVERY_POLICY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "阶段部分证据可经批准封包供审查，不能当正式最终验收。冻结原包不重建、不覆盖；包外回执追加。用户曾要求阶段证据等当前任务结束统一上传，若技术阻塞必须审查可例外。当前长期要求执行端自行生成唯一完整ZIP、真实可下载，不能让用户手工压缩。",
+      "evidence_locator": "用户收尾要求、P0/P2/P4交付裁决、本次统一规范",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "实际下载及交付结果逐包核对",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 98,
+        "line_end": 110,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L98-L110"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10209,7 +10537,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L137-L149"
       },
       "status": "RETAIN_ORIGINAL_DENOMINATORS",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "A2恢复原V1.0 878226B，SHA256 005efc251c8d73fe26533ff2ac20cef87742912021648f0fdc8649fbdee05b5b，原274主任务与2885索引义务；后续角色化主线V1.1/V1.2为300项，不覆盖原分母。C04执行范围300/2978/88，36包及15类核心阻塞。",
+      "evidence_locator": "KernelForge-P0-C03-Special-Remediation-Integration-Full-Regression-V1.0-Task-Contract.md；P0_ONLY_C03_V1_2_MAINLINE_EXECUTION_300_TASKS_20261205.zip；CONTINUATION_STATE.json",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "保留原274/2885与300/2978/88各合同",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 137,
+        "line_end": 149,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L137-L149"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10239,7 +10587,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L150-L162"
       },
       "status": "VERIFIED_BYTES_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "370406B/138成员；56产品文件、71测试/夹具，125 AST；历史Windows 3.11/3.12各102项92通过10跳过。缺原始日志、WSL、正式构建、独立复审；候选非Git仓库。bounded_process.py参考摘要8b248b90b2f718ead6e3b0e8eb9922f9eb7c184cedbfe2ff8af28d1539395df7，不作批准基线；本地第二writer竞争被拒不是全局排他证明。",
+      "evidence_locator": "C04-P0-evidence-and-source-20261205.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "原日志、WSL、独审及全局writer未证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 150,
+        "line_end": 162,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L150-L162"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10269,7 +10637,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L163-L175"
       },
       "status": "CURRENT_CYCLE_SUPPLEMENT_NOT_NEW_FORMAL_ROUND",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "A2制作193617B/9成员原任务包，10专项70新增任务；15阻塞23风险案例及21参考。恢复35源码项目、3生成仓库、DFR、五Bazel查询、Stage1–7.5正式回归，P0↔P2 BC-L4真实消费。另有86执行卡，不能替代70原分母。用户要求非外部问题优先实际解决。",
+      "evidence_locator": "KernelForge_P0_C05_严重阻塞攻坚与跨窗口集成任务包.zip；KernelForge-P0-Next-Execution-C04-C05-Continuation-V1.0-20261206.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "70/86各自验收、真实源码及消费",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 163,
+        "line_end": 175,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L163-L175"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10299,7 +10687,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L267-L279"
       },
       "status": "RETAIN_DENOMINATORS",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "V1.0→角色化V1.1/V1.2保持364专项；C04存量860义务、112增量、41验收、26路线、9阻塞、6Gap、35 R06、11 AUTH。C03 1208成员归档恢复，C04独立工作根，不覆盖冻结历史。860原逐字ID合同尚缺；不能自造。",
+      "evidence_locator": "KernelForge-P1-Cycle03-Native-Continuity-Gap-Closure-and-Recovery-Final-Consolidated.zip；P1_ONLY_C03_SR_V1_1_364_TASKS_20261205.zip；P1_C03_V1_2_364_TASKS_HOST_CONTINUITY_PRIORITY_20261205.zip；C04综合包",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "860逐ID原合同缺",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 267,
+        "line_end": 279,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L267-L279"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10329,7 +10737,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L384-L396"
       },
       "status": "PARTIAL_BLOCKED_STOP",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "8368848B/1516成员；冻结366文件CID sha256:0c7c6b342ba9ef32a6e8f5f64ed8a8795c855ae587caf6ede8ef349a325761aa，80新增函数，Windows双版本各两轮147/147，共588执行；1978历史ID 67 PASS/1 FAIL/1910 NOT_RUN。旧94关联93/1；历史26失败唯一并集。Schema9事务关联与反馈nonce、双向碰撞、防重放；默认legacy multistore，真实迁移未验。L2未接受，Stable未启动，L3禁用；正式0/62、专业0/8。33请求准备未发送；全局上限10，headroom null；131 UNKNOWN和9760 Outbox冻结。",
+      "evidence_locator": "KernelForge-P2-Cycle03-Control-L2-and-Bidirectional-Bridge-Final-Consolidated(1).zip / final/REPORT_ZH.md",
+      "candidate_cid": "sha256:0c7c6b342ba9ef32a6e8f5f64ed8a8795c855ae587caf6ede8ef349a325761aa",
+      "task_ids": null,
+      "remaining_issues": "1978历史ID中1 FAIL/1910 NOT_RUN；L2、真实容量未证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 384,
+        "line_end": 396,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L384-L396"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10359,7 +10787,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L397-L409"
       },
       "status": "CURRENT_SCOPE_RETAINED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "原V2.0 322项，V2.2新增30=352；任务要求46核心及跨窗包、10研发进展、33必要阻塞、四原FAIL、26历史失败、62正式验收、18专业审查、24补充风险、36历史问题及72复核继续落实。P2调度权威本轮用户优先支持，但不得代签实际资源或绕过安全。V2.3 652413B/342成员，原合同与新卡逐项保留。",
+      "evidence_locator": "KernelForge-P2-C03-Special-Remediation-Reverification-V2.0-Task-Contract.md；KernelForge_P2_V2.3_全量解阻与真实双向互联攻坚任务包.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "352任务及原阻塞未关闭",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 397,
+        "line_end": 409,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L397-L409"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10389,7 +10837,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L501-L513"
       },
       "status": "PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "新V1.1 52852B SHA256 6d5fed53fa4a1c12a17d613d3d2486409e7373cd24f3077660e9c56b7bd9300d，36包、72新增下界、24 B09；历史R02–10逐字合同未恢复。V2 CID 48bbe0ab53a16366334f8ed79e8fb090eff60b0571b2e3cce4da72105a36d5d8，11文件，Tree 81d2887d916e1efc3684395befffb76079fbd2e3；96身份22继承74新增，Win3.11/3.12、WSL3.12挂载盘各双轮576 PASS；WSL3.11及原生ext4未运行，覆盖率UNKNOWN。36包25PASS/7部分/3外部/1准入；短测60，长稳0；六实际接纳回执缺。",
+      "evidence_locator": "KernelForge-P3-Ordinary-R01-R10-Continuation-Final-Consolidated.zip / reports/FINAL_COMPREHENSIVE_REPORT_ZH.md",
+      "candidate_cid": "48bbe0ab53a16366334f8ed79e8fb090eff60b0571b2e3cce4da72105a36d5d8",
+      "task_ids": null,
+      "remaining_issues": "六采用回执、WSL3.11/原生ext4、覆盖及长稳",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 501,
+        "line_end": 513,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L501-L513"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10419,7 +10887,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L514-L526"
       },
       "status": "VERIFIED_BYTES_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "1616537B/637成员，635载荷；84任务53条件复用29阻塞2延期；115义务109复用6未闭；40设计PLANNED_NOT_RUN与18实际新增区分。114身份、8次实际运行912 PASS含WSL3.12 ext4额外2，正式6/8；WSL3.11缺_sqlite3/_ctypes/_bz2/_lzma与APT404；两个模块分支98.44%/97.06%为局部。4份UTF8损坏、运输ACK非采用；14阻塞、42 Cycle03待准入、四档长稳未运行。",
+      "evidence_locator": "P3-ORDINARY-R01-R10-V1.2-FINAL-PARTIAL-BLOCKED-20261205.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "14阻塞、WSL3.11、长稳及42包未准入",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 514,
+        "line_end": 526,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L514-L526"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10449,7 +10937,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L527-L539"
       },
       "status": "SUPPLEMENT_NOT_NEW_CYCLE",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "A2制作V1.3 148474B任务书与A2 696562B/298成员：84任务、115义务、40设计逐项独立文件；36包目标≥85%=至少31/36，原25有效则净+6；14历史、10剩余、16缺陷、7申请、42工作包保留。FLOW-01严格I/O取消/资源实际终态、I/O压力/抖动/跨平台、局部与全局writer区分、候选覆盖率、WSL四环境各两轮、15/30/60/120分钟长稳及中文生成器损坏链。V1.3与Followup01/02归档实际恢复，A1成果保留不覆盖。",
+      "evidence_locator": "P3_V1.3_全量遗留整改与复审研发任务书.md；KernelForge_P3_V1.3_A2_存量全量整改与本地闭环任务包.zip；P3-V13-A1-FOLLOWUP-01/02-PARTIAL_BLOCKED.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "36包/40设计及技术限制",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 527,
+        "line_end": 539,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L527-L539"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10479,7 +10987,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L579-L591"
       },
       "status": "CURRENT_SCOPE",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "88任务159义务305历史责任44工作包35历史问题14必要阻塞96设计742父ID（609继承子集）147行动，重叠不可相加。候选独立工作根保留18未提交成果。P0操作安全及P2资源分别准入，Windows双解释器五精确测试、真实强杀、Worker1/2/4/8、四环境各两轮、六上下文、变异与覆盖、R06八类、五档600/1800/7200/14400/21600秒。",
+      "evidence_locator": "KernelForge-P4-CYCLE-03-V1.0-Task-Contract.md；P4 C04 V1.0/V1.3任务包",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "安全/资源准入、原测试合同",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 579,
+        "line_end": 591,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L579-L591"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10509,7 +11037,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L592-L604"
       },
       "status": "VERIFIED_BYTES_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "2260741B/1287成员，186候选=183原+3测试/Oracle/向量，96 AST。五项OB-005 setup、006 teardown、010 JUnit duplicate attempt、045 span SHA、061八任务Worker1/4尚未运行。147行动8等待139未启动。P0/P2申请C04-P0-ADMISSION-0001及C04-P2-RESOURCE-0001均PREPARED_NOT_SENT；先前4发送端文件缺后续Static包补回，接收方材料身份另核。",
+      "evidence_locator": "KernelForge-P4-Cycle04-Waiting-0001.zip；STATE_0004.json；两份转交MD",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "五精确测试及两申请",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 592,
+        "line_end": 604,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L592-L604"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:38:42Z",
@@ -10791,7 +11339,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L85-L97"
       },
       "status": "CURRENT_KF_UCI_POLICY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "用户明确五窗全部结束当前任务后依据最终报告决定依赖先后，不预定固定顺序、不开展下一期独立任务。当前KF-UCI-01已进入角色隔离实施；最新共同要求P2优先解决自身，四窗各自依赖建设、自测、整改与冻结，全部READY_FOR_P2后P2正式统一复核。合法最小接口/权威材料可提前交换，不等于正式复核。",
+      "evidence_locator": "用户原始指令；KF-UCI-01母子包；本次统一规范",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "四窗就绪与正式联合复核未验",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "旧仅等待所有报告才交流材料的过严解释",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 85,
+        "line_end": 97,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L85-L97"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10821,7 +11391,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L176-L188"
       },
       "status": "LIMITED_REPORT_SCOPE_ADOPTION",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "批准285条指定来源在报告目录限定采用，222相同/24变化/39新增，10缺失保留；五项变化历史作者及生成链UNKNOWN。四项暂扣测试允许独立清洁替代（build、git policy、release mirror、安全加固），不得读取/复制/导出原暂扣内容，原安全事件及UNCLASSIFIED保持。局部授权不授全局writer、产品写入、运行或正式验收。",
+      "evidence_locator": "C05 V7 SOURCE_ADOPTION_SUMMARY、USER_LIMITED_AUTHORIZATION、五弹窗用户裁决",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "10缺件、五来源链、暂扣及真实writer",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 176,
+        "line_end": 188,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L176-L188"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10851,7 +11441,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L189-L201"
       },
       "status": "VERIFIED_BYTES_ONLY_PARTIAL_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "4831135B、701成员、38267619B展开；701/701核验，285源码副本逐摘要匹配；原70任务从原包8个可交付成员恢复，受保护第9成员不导出。四项清洁参考56测试双解释器各56通过；LOCK独立夹具双解释器各32通过。实际产品候选UNASSIGNED、产品修改/测试0；原70任务13进行中57阻塞，86卡19进行中55阻塞12未执行；C04 300项34进行中266阻塞，2978义务UNKNOWN，88行动阻塞，12设计未运行。17类映射3669引用为作者报告，非全面语义审查。",
+      "evidence_locator": "P0-C05-UNBLOCK-INTEGRATION-FINAL-P0-C04-STOCK-RECOVERY-20261205-01-PARTIAL-BLOCKED.zip；P0_C05_V7_EXTERNAL_BYTE_REVIEW.json",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "正式候选未分配；历史任务和真实运行未闭",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 189,
+        "line_end": 201,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L189-L201"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10881,7 +11491,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L202-L214"
       },
       "status": "OPEN",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "来源十缺及完整候选；五历史变化生成链；writer/lease；P2合同/容量；P1旧终态/原轮次；P3 R01/F02/V2消费；P4 CID/准入；四暂扣测试/T09；凭据；LOCAL-01可信终态；LOCK生产与跨平台；Bazel/DFR/Source Lock/真实构建；性能资源；实际跨窗及联合复审。LOCAL-01未复现未修，02消费绑定、03恢复幂等、04清理容量、05证据恢复、06平台独审均设计未运行。PowerShell JSON异常曾展开未过滤输出，改用白名单投影；原输出继续隔离，内容UNKNOWN。",
+      "evidence_locator": "C05 V7综合报告、CONTINUATION_STATE.json",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "14类阻塞、LOCAL-01至06待实证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 202,
+        "line_end": 214,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L202-L214"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10911,7 +11541,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L280-L292"
       },
       "status": "VERIFIED_BYTES_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "13775389B/4980成员综合包A2实收；364任务338 REVIEWED_NOT_ACCEPTED、26 BOUNDARY_DENIED_NO_RETRY，正式0；撤回25无依据PARTIAL、保留12有证限定进展。6合成、18双解释器恢复、10门禁、38 strict_json；旧C03 576次通过不累计。提前压缩专项285347B/103成员此前未收到，后统一包14360595B/5102成员实际恢复，README绑定专项SHA 6d580308354b961daf0c48b77dfb1b6da0c6df60ec2a9423087d9517187771f5；仍不证明五窗运行。",
+      "evidence_locator": "KernelForge-P1-S10-Task08-Interim-Comprehensive-Evidence(2).zip；KernelForge-P1-C04-Compaction-Recovery-Unified-Evidence.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "五窗实际运行、历史义务与正式验收未闭",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 280,
+        "line_end": 292,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L280-L292"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10941,7 +11591,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L293-L305"
       },
       "status": "DISK_REMEDIATED_RUNTIME_UNKNOWN",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "P3项目整数buffer178000覆盖全局30%，按input268000理论90000吻合80–100k；P2/P3/P4经授权单字段改为字符串30%，原备份和差异核验据回执；P1原磁盘30%正确。P0服务模型目录1050000/922000/128000与UI 300000/105355词元35%冲突，采样间隔约3分钟，实际session request model.limit未知；暂停P0修改，不以目录等于实际容量。watcher、现有会话加载及真实自然压缩均未知。不得改成15%、medium或20万无授权参数。",
+      "evidence_locator": "用户提供P0 safe projection、P3/P2/P4回执、opencode.json、截图；P1统一包",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "watcher、真实容量、自然压缩未证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 293,
+        "line_end": 305,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L293-L305"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -10971,7 +11641,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L306-L318"
       },
       "status": "ROLLBACK_DISK_REPORTED_RUNTIME_NOT_ACCEPTED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "用户最终实验350000/322000/28000、buffer20%、keep12000、auto true/background false、主及摘要目标max，理论257600。实际P1显示约21万时报100轮模型响应上限、手动压缩无效，非成功自然压缩；实验TERMINATED_NOT_PASSED。新会话接续原角色及任务、旧未知操作不重放，用户授权恢复300000/268000/32000、30%、keep12000；作者报磁盘恢复，运行时仍待证。100轮究竟客户端、Provider或上游来源未知；提前检查点与受支持的会话交接，不以增大Token解决。",
+      "evidence_locator": "用户截图/配置指令、P1恢复及UCI报告",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "100轮根因及回退运行时未证",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "35万实验授权",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 306,
+        "line_end": 318,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L306-L318"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -11001,7 +11691,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L410-L422"
       },
       "status": "FULL_ARCHIVE_MISSING",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "发送方报告18761114B/2620成员、SHA256 798353e472a6e97ee69fff9e8d7114570a6b176cf9c1152382f7eff31cbfae60；1,850,000B实际可访问副本非有效ZIP，资料库另一5,600,000B副本亦不是声明完整包（未重开）。本地HTTP副本作者报核验，浏览器两次失败。报告RED28/72、修复100/0、consumer37/1、combined413/3，416身份316原+100新增；保护496输入383源码86run目录83作者回执3历史不完整。FAIL_RECORDED、原四FAIL未关闭，不以截断归档授接收信用。",
+      "evidence_locator": "FINAL_DELIVERY_CHECKPOINT.json；01_COMPREHENSIVE_REPORT_ZH.md；P2-V2.2-PROGRESS10-PARTIAL-BLOCKED-REVIEW.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "Progress10完整原包、原四FAIL",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 410,
+        "line_end": 422,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L410-L422"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -11031,7 +11741,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L540-L552"
       },
       "status": "P2_READY_FALSE",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "最新137/137本地通过，不存在需要凭空修复的当前137项FAIL；后续154/162精确范围保留，真实新增设计另核。P2最小接口申请含deadline、严格取消、owned进程树、租约/结果，合法路由/接收待证；7组外部请求需真正传递。原Cycle03 42包未准入不可伪造已启动。",
+      "evidence_locator": "P3-FOLLOWUP02-P2_MINIMUM_INTERFACE_REQUEST.json及中文原件；A2任务书；用户指令",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "7组请求、严格取消及42包",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 540,
+        "line_end": 552,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L540-L552"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -11061,7 +11791,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L605-L617"
       },
       "status": "SUPPLEMENT_NOT_NEW_CYCLE",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "A2任务包661747B/426成员：要求非外依赖任务实际落实，不拆多轮减量，39未启动为用户当时口径，实际主台账须按原ID核对；159义务96测试305历史及35遗留继续，强杀+覆盖率限期从实际准入开工，WSL恢复方案、八类性能、长稳、质量协议落地。P0/P2负责安全及资源；20k/10k引用冲突、0.05/0.08秒需owner裁决。",
+      "evidence_locator": "KernelForge_P4_Cycle04_V1.3_全量自主攻坚与五窗口质量协议任务包.zip",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "真实强杀/覆盖与owner裁决",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 605,
+        "line_end": 617,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L605-L617"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -11091,7 +11841,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L618-L630"
       },
       "status": "STATIC_IMPLEMENTED_NOT_RUN",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "Static 4078071B/1790成员，207候选（原186不变）21新增=4产品/4测试辅助/3夹具/3Schema/7文档；quality_protocol/adapters/cli/journal实际静态实现kf.quality/1.0；31声明测试、778静态绑定，104候选AST17控制AST。综合4666774B/1843成员本次恢复并CRC核验。主表8等待5静态134未启动，PEER06/07另2静态增量（合并7静态、8等待、132未启动）；正式0，产品/测试未运行。原Waiting四发送端原件4/4恢复。207文件非最终CID，旧186准入不得直接放行。",
+      "evidence_locator": "KernelForge-P4-Cycle04-V13-Static-0001.zip；KernelForge-P4-Cycle04-Consolidated-0001.zip；P4_V13_STATIC_0001_EXTERNAL_BYTE_REVIEW.json",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "产品未运行、207候选无正式CID",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 618,
+        "line_end": 630,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L618-L630"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -11121,7 +11891,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L631-L643"
       },
       "status": "OPEN",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "五旧终态：coverage02 py311 tests/controller、install02 py311 wheel round1/controller、v11rawaudit01 py311 wheel。真实强杀START缺、0.05/0.08争议、M03额外ERROR不作杀伤；语句≥95%、分支≥90%、核心有效变异≥80%、新增有效≥96；四环境各两轮、六上下文、Worker1/2/4/8、R06八类、五档长稳全缺；安全H07 SECURITY_STOP、通告/许可/REQ-02/03缺，浏览器0字节与19空补丁底层根因未证。600+1800+7200+14400+21600=45600秒=12h40m（纠正此前12h45m表述）。",
+      "evidence_locator": "C04 Consolidated中文报告；P4任务合同",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "真实强杀、覆盖、M03、长稳、H07及旧诊断",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 631,
+        "line_end": 643,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L631-L643"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -11151,7 +11941,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L657-L669"
       },
       "status": "ACTIVE_SCOPED_UCI",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "母包V1.0 88任务：A10、P0 14、P1 14、P2 20、P3 14、P4 16；执行端合计78，与62联合参考场景分离（20路由/32故障/10业务）。角色子包V1.0-role-isolated-r1各10成员，ROLE_SCOPE原始状态PLANNED_NOT_DISPATCHED是生成时，不覆盖后续实际收到/执行回执；母包和子包摘要不可混比。已恢复全部原件CRC和角色任务索引；现有用户弹窗允许限定独立范围，G0–G5不自动通过。",
+      "evidence_locator": "KernelForge-KF-UCI-01-V1.0-20261206.zip及五个Role-Isolated.zip；ROLE_SCOPE.json",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "88原任务/62引用未正式验收",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 657,
+        "line_end": 669,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L657-L669"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:38:42Z",
@@ -11403,7 +12215,21 @@
       "evidence_locator": "REPORT_ZH_09.md sha256 ab056640c1a0c33ee4976421716a90fe2dc0443b0157d866120f13b4f935ee23；CHECKPOINT_UCI_09.json sha256 a4ba982c8aea8f5fa045fb869f3785c9dede0f2c2bc8ea01bde5627aaa9cabcc；APPEND_READBACK_09.json sha256 6a23932f238835702cc79f019919618c20d9a43c07e6bf75fa78feee9572b378",
       "result_summary": "作者报告本地连接最小只读恢复，无共享重启；396显式源码、393继承字节，恢复期间未改产品源码。新增25 PASS/0 FAIL/0 SKIP/0 INCOMPLETE，12受控子进程回收；覆盖提交前后、事务、busy、模拟FULL、持久消息、四角色FIFO、背压、争用、有限循环等待。最终CID仅消息34+组合25=59；早期容量34、存储12、Queue25另计，跨CID通过次数130非最终回归。153项追加路径唯一，140任务七文件+13公共文件；10卡涉及本地/接口、10状态继承。5份实际附件重新计算SHA；REPORT 7338B、CHECKPOINT 13456B、申请901B与APPEND登记匹配，APPEND 30742B、PEER 5501B未被153项列表绑定。检查点11:14:21.647254Z，后续作者读回11:15:09.152181Z；读回不是独立Reviewer。原pytest拒绝、HTTP三FAIL、历史4FAIL/26失败、131 UNKNOWN/9760 Outbox、352专项/44行动/2058义务/52RUN/7624CASE/62接受/18独审/四环境双轮/45600秒长稳及预算不变。真实通信0、formal 0/20、headroom null、未生成ZIP；尚未接收全部396源码及153实物，不能独立复算CID或重跑。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "当时封包待裁决，A1-176/177后到；实际业务/真实权威未闭",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 29,
+        "line_end": 35,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L29-L35"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:46:36Z",
@@ -11600,7 +12426,21 @@
       "evidence_locator": "P0_KF_UCI_01_FINAL_EXTERNAL_BYTE_REVIEW.json 3804B SHA256 d4689286e91aa891d1274f0490658529fc5517c76636094c9b0927d5abcd7c40；原ZIP实物重新核对大小与SHA",
       "result_summary": "KF-UCI-01_P0_WINDOW1_FINAL_COMPREHENSIVE_20261207_01.zip 743765B/301成员/2060421B展开，SHA256 508446533fce93839f062759a4cb197ff182b25ccbbea300788eaa49383a1be3。外部CRC、301实际解压、300载荷、13旧G0载荷、9原任务载荷、105 AST、78 JSON、14角色均核验。262文件隔离树、7改2增；PowerShell5.1 ASCII原生边界导致中文丢失，6调用整改、2强化、7未改；作者7+22+6=35定向通过，未独立运行。14卡仅1非正式基线、3阻塞、10未启动；正式0，候选UNASSIGNED、CID UNKNOWN、READY false。历史300/2978/88与70/86保留：34进行/266阻塞、2978 UNKNOWN、88阻塞、13进行/57阻塞、19进行/55阻塞/12未运行。未进行WSL、Stage1–7.5全回归或真实构建，原STOP及安全门禁保持。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "三类来源/摘要问题、正式候选、全回归未闭",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 53,
+        "line_end": 59,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L53-L59"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "id": "A1-TL-20261207-176",
@@ -13742,7 +14582,42 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227"
       },
       "status": "G0_PARTIAL_NOT_READY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "实际恢复40649B/15成员G0包。P0专属14项；P0-01只读基线、P0-02候选来源阻塞，其余未启动；正式0。实际子包SHA与母包SHA不同属不同对象；本次取得母包及子包，原ROLE_SCOPE母包字段与真实母包吻合。可消除单纯摘要比较口径错误，但P0仍需正式候选根、CID、权威及自身确认，不自动关闭G0。",
+      "evidence_locator": "KF-UCI-01_P0_WINDOW1_G0_BASELINE_20261207_01.zip；母包及P0子包；G0中文报告",
+      "candidate_cid": null,
+      "task_ids": [
+        "UCI-P0-01",
+        "UCI-P0-02",
+        "UCI-P0-03",
+        "UCI-P0-04",
+        "UCI-P0-05",
+        "UCI-P0-06",
+        "UCI-P0-07",
+        "UCI-P0-08",
+        "UCI-P0-09",
+        "UCI-P0-10",
+        "UCI-P0-11",
+        "UCI-P0-12",
+        "UCI-P0-13",
+        "UCI-P0-14"
+      ],
+      "remaining_issues": "来源、正式CID、P0自身确认",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 215,
+        "line_end": 227,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13772,7 +14647,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331"
       },
       "status": "SCOPED_LOCAL_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "新会话继承全部C04分母、预算、冻结，KF-UCI-01加入队列后实际接收；附件名空格括号触发NATIVE_IO_DENIED，用户选择一次指定附件导入，保留原拒绝及受控副本，不改守卫。独立本地实现与封包获准；缺AUTH-02及真实合同保持阻塞。",
+      "evidence_locator": "用户弹窗裁决、P1 UCI归档中的intake和TASK_LEDGER",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "AUTH-02及真实合同",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 319,
+        "line_end": 331,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13802,7 +14699,42 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344"
       },
       "status": "VERIFIED_BYTES_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "14457043B/5305成员，64305038B展开，5303载荷/5304摘要/5305解压；52源码及AST、CID 920642036c195bf88ab422e4a82514985c3fa5adb15e0bf142a9b87ebccf6443；P1-03至13本地实现，-01阻塞、-02部分恢复、-14受限就绪包。26→27→27→28本地测试，最新28/28，Win3.12.10，非独立重跑。正式0/14，READY false，真实压缩/跨窗/四环境/长稳/独审未验。",
+      "evidence_locator": "KernelForge-P1-KF-UCI-01-V1.0-Scoped-Comprehensive-Evidence.zip；P1_KF_UCI_01_EXTERNAL_BYTE_REVIEW.json",
+      "candidate_cid": "920642036c195bf88ab422e4a82514985c3fa5adb15e0bf142a9b87ebccf6443",
+      "task_ids": [
+        "UCI-P1-01",
+        "UCI-P1-02",
+        "UCI-P1-03",
+        "UCI-P1-04",
+        "UCI-P1-05",
+        "UCI-P1-06",
+        "UCI-P1-07",
+        "UCI-P1-08",
+        "UCI-P1-09",
+        "UCI-P1-10",
+        "UCI-P1-11",
+        "UCI-P1-12",
+        "UCI-P1-13",
+        "UCI-P1-14"
+      ],
+      "remaining_issues": "跨窗、真实压缩、四环境、长稳及独审",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 332,
+        "line_end": 344,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13832,7 +14764,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L345-L357"
       },
       "status": "ACK_MANUAL_NOT_AUTOMATED_PEER",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "P1接收外部字节复审，回执PASS_EXTERNAL_BYTE_REVIEW_RECEIVED_AND_LOCAL_IDENTITY_MATCHED；归档未改，52源码及14任务匹配，外部Reviewer真实身份未独立认证；无新增执行。预期41回传历史封存路径0，A1/A2 15、P0 10、P2 3、P3 9、P4 4；本轮未重新探测。AUTH-01至11缺件计数3,8,3,2,3,3,6,3,5,3,2；管理端不得把15项全部推给执行端。",
+      "evidence_locator": "P1_KF_UCI_01_EXTERNAL_BYTE_REVIEW.json；RECEIPT(3).json；START(2).json",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "41原申请历史快照；逐项最新状态另核",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 345,
+        "line_end": 357,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L345-L357"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13862,7 +14816,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L423-L435"
       },
       "status": "ORIGINAL_FAIL_OPEN",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "候选 sha256:7e1d1bdbd4ef3eb8cd8044cb47a879f7d4c506344616c0205fd3082205d9468f。冻结生命周期27/0，停止5/0，原HTTP7/3，整次退出1；原三FAIL GLOBAL_API_AUTHORITY_UNPROVEN，现有适配无全局权威拒绝仍正确。S10 20项映射实际3、部分11、阻塞6；本地deadline不能硬打断原生阻塞I/O，SSE关闭不证明业务终态、远端取消或释放。",
+      "evidence_locator": "REPORT_ZH_07.md；CHECKPOINT_UCI_07.json",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "HTTP3原FAIL、真实容量和远端终态",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 423,
+        "line_end": 435,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L423-L435"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13892,7 +14868,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L436-L448"
       },
       "status": "LOCAL_TEST_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "候选 sha256:af53daea3e27f45b28eddae6c051be28b838088f953d764d16b2c4ff666af88f；六维原子预留、writer能力、epoch/fence、最终提交、STOP跨重启、UNKNOWN持资源；RED0/34 GREEN34/0，09/10共享34而非68。25份追加读回作者自检；原共享存储pytest前置扫描两次拒绝（未审查扫描命中及原始秘密模式），未收集未启动，保留拒绝。S10新增映射实际3/部分14/阻塞3。",
+      "evidence_locator": "REPORT_ZH_08.md；CHECKPOINT_UCI_08.json；APPEND_READBACK_08.json",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "原pytest拒绝、全局实际权威",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 436,
+        "line_end": 448,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L436-L448"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13922,7 +14920,35 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L449-L461"
       },
       "status": "SCOPED_LOCAL_AUTHORIZED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "USER_DECISION_09允许标准库补充fixture、P2-11/12 Queue、-04/05/08/15持久消息、-16公平/背压/争用/循环等待；不得改扫描规则、跑受拒pytest、真实路由、生产、UNKNOWN重放、新model/worker/reviewer、正式封包或新周期。历史CHECKPOINT_10仍唯一研发恢复入口，11_05与UCI追加不取代。",
+      "evidence_locator": "USER_DECISION_09.json；CHECKPOINT_UCI_08.json",
+      "candidate_cid": null,
+      "task_ids": [
+        "UCI-P2-04",
+        "UCI-P2-05",
+        "UCI-P2-08",
+        "UCI-P2-11",
+        "UCI-P2-12",
+        "UCI-P2-15",
+        "UCI-P2-16"
+      ],
+      "remaining_issues": "按限定范围续行；后到09单列",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 449,
+        "line_end": 461,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L449-L461"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13952,7 +14978,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L462-L474"
       },
       "status": "EXECUTION_CONNECTION_BLOCKED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "用户转交作者报告：标准库存储12/0、Queue RED0/25→25/0、L0 Outbox/Inbox RED0/34→34/0，与08的34合计105跨CID通过次数，非最终同候选回归。最新报告CID sha256:777d34d450e8b965982d0612c1ec03b536dd34eda2c88f190819d3f67af96769，尚未提供最新源码/manifest。Queue run→_one→start/wait/reap→提交，拒绝callback旁路，同deadline；持久幂等、冲突隔离、ACK、背压/FIFO均本地。崩溃恢复脚本未创建、测试未跑，任务七文件、报告、追加检查点未齐，ZIP未生成；原pytest、HTTP3、历史FAIL、预算及独审保持。",
+      "evidence_locator": "用户最新报告；四份上传08/09材料；最新CID待核",
+      "candidate_cid": "sha256:777d34d450e8b965982d0612c1ec03b536dd34eda2c88f190819d3f67af96769",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "当时连接、源码及09完整包缺；后到005/A1-176/177",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 462,
+        "line_end": 474,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L462-L474"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -13982,7 +15030,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L475-L487"
       },
       "status": "PROPOSED_CONTINUATION_NOT_DISPATCHED",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "先恢复既有本地执行连接、最小只读核验，核对最新候选及各run再完成脚本、崩溃恢复/一致性/公平性、09七文件及同CID综合回归。未经许可不重启共享服务、不绕过受拒扫描、不主动额外调用、不生成正式验收包。可在用户批准时产生部分阶段ZIP；四窗全READY后才正式统一复核。",
+      "evidence_locator": "A2本次阶段复审及用户最新规范",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "当时未派发建议；后到事实另列",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 475,
+        "line_end": 487,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L475-L487"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -14012,7 +15082,42 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L553-L565"
       },
       "status": "CRC_BYTE_CHECK_THIS_SYNC_NO_FORMAL_ACCEPTANCE",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "5044176B/2624成员，CID f6eab53f1f6b60f9ebbef94b51bb28e58c44f1fe7d3d464e89e2bd5216d67349；P3-01/04/06 REUSE_VERIFIED，05/11部分，12/14准入，其他7外部。正式0，READY false。36包当前24/36，距31差7，历史25仍保留；R10-D停止后最多25；11历史未PASS：R04-D,R07-A/B/C/D,R08-C/D,R09-C,R10-A/B/C。40设计27当前PASS、5部分、2外部、6准入；162方法收据及137/154精确集合复用，无新产品运行。产品280/386分支398/400行，文本44/50分支79/80行，LOCAL/UNAPPROVED；四档长稳0、性能INCONCLUSIVE。P0/P1 11文件合法闭包及6采用回执、P2路由/合同、P4阈值/Oracle、WSL3.11原生等缺；真实联合0。",
+      "evidence_locator": "KernelForge-P3-KF-UCI-01-Window4-V1.0-PARTIAL_BLOCKED.zip / FINAL_REPORT_ZH.md",
+      "candidate_cid": "f6eab53f1f6b60f9ebbef94b51bb28e58c44f1fe7d3d464e89e2bd5216d67349",
+      "task_ids": [
+        "UCI-P3-01",
+        "UCI-P3-02",
+        "UCI-P3-03",
+        "UCI-P3-04",
+        "UCI-P3-05",
+        "UCI-P3-06",
+        "UCI-P3-07",
+        "UCI-P3-08",
+        "UCI-P3-09",
+        "UCI-P3-10",
+        "UCI-P3-11",
+        "UCI-P3-12",
+        "UCI-P3-13",
+        "UCI-P3-14"
+      ],
+      "remaining_issues": "11文件许可、6采用回执、真实消费及跨平台",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 553,
+        "line_end": 565,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L553-L565"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -14042,7 +15147,44 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L644-L656"
       },
       "status": "VERIFIED_BYTES_ONLY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "182846B/84成员、1296765B展开，83载荷、84选单，20 AST、24候选、CID 32917437a928741b2b91b42b0de4e36a273d22ded37f557d81a1d6771dec13eb；P4-01基线，02/03/04/05/10/14本地通过，9阻塞，正式0/16。84→86最新Win3.12.10单Worker自测，86 START/END及174总事件，85 subTest观测不累加；4解包CLI smoke为作者回执。真实路由0/20、故障0/32、业务0/10。协议草案0.1.0、结构子集，标准Schema引擎/签名canonicalization/持久通信未实现；新24文件不等于旧207最终候选。四方材料未回传，请求PREPARED_NOT_SENT；专业独审及READY false。",
+      "evidence_locator": "KernelForge-P4-KF-UCI-01-Scoped-0001.zip；P4_KF_UCI_01_EXTERNAL_BYTE_REVIEW.json",
+      "candidate_cid": "32917437a928741b2b91b42b0de4e36a273d22ded37f557d81a1d6771dec13eb",
+      "task_ids": [
+        "UCI-P4-01",
+        "UCI-P4-02",
+        "UCI-P4-03",
+        "UCI-P4-04",
+        "UCI-P4-05",
+        "UCI-P4-06",
+        "UCI-P4-07",
+        "UCI-P4-08",
+        "UCI-P4-09",
+        "UCI-P4-10",
+        "UCI-P4-11",
+        "UCI-P4-12",
+        "UCI-P4-13",
+        "UCI-P4-14",
+        "UCI-P4-15",
+        "UCI-P4-16"
+      ],
+      "remaining_issues": "真实联合、四方消费、标准引擎及独审",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 644,
+        "line_end": 656,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L644-L656"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -14072,7 +15214,27 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L670-L682"
       },
       "status": "CURRENT_MANAGEMENT_POLICY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "共享总账为共同恢复入口；每次接收、恢复、复审、制定计划、下发前读最新。同步用户要求、五窗状态、候选CID与ZIP、复审、依赖/责任、任务、安全/预算、合同与验收、待协调、纠错。对等不替代；冲突保留两方原始记录交用户裁决。写入前读最新、增量、不强推；回读。此规范仅管理记录，不新增执行端研发或门禁解除。",
+      "evidence_locator": "用户本次八节统一规范",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "以最新授权取代旧常设解释",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 670,
+        "line_end": 682,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L670-L682"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -14102,7 +15264,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L683-L695"
       },
       "status": "CURRENT_DELIVERY_POLICY",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "执行端唯一完整ZIP，优先可下载附件；不支持则经批准绑定127.0.0.1临时只读下载服务，用浏览器实下，核对字节/SHA后关闭；本地HTTP副本或路径不等于用户端收到。截断/失败保留冻结ZIP，中文弹窗，不盲重封。分开发送后发轻量回执与冻结包，禁止以回执改变归档。",
+      "evidence_locator": "用户本次第六节；历史P2下载截断",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "实际落盘与停服须回执",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "NONE",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 683,
+        "line_end": 695,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L683-L695"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -14132,7 +15316,29 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L696-L710"
       },
       "status": "CORRECTED_EVIDENCE_SCOPE",
-      "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+      "duplicate_policy": "引用原A2记录，不复制或改写原证据",
+      "result_summary": "曾把P0模型目录105万当会话容量、把理论阈值当实测风险、将停止执行误当研发结束风险、把137通过误读为失败、母子包SHA比较口径、把长稳45600秒误算12h45m。均保留旧证据并纠正。本次已直接恢复P0/P3 UCI包，故旧A2仅2/5专项交付观察已过时；并不等于对这两份进行完整专业复审或其相互接收。",
+      "evidence_locator": "本对话历史；直接恢复的母子包和P3/P0报告；最新状态表",
+      "candidate_cid": null,
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "remaining_issues": "未知原件与实际运行保留",
+      "change_reason": "原历史源缺字段补齐，不改变原事件日期、状态及验收信用",
+      "source_supersedes_text": "此前不完整接收快照与算术错误",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
+        "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+        "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde",
+        "line_start": 696,
+        "line_end": 710,
+        "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L696-L710"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:19:06Z",
@@ -14163,7 +15369,26 @@
         "line_end": null,
         "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md"
       },
-      "status": "MANAGEMENT_INDEX_ONLY_NOT_EXECUTION_AUTHORITY"
+      "status": "MANAGEMENT_INDEX_ONLY_NOT_EXECUTION_AUTHORITY",
+      "result_summary": "建立共同事件时间轴、最近登记、机器索引及共同维护规范，区分原事件/登记/修订时间；不授工程权限。",
+      "evidence_locator": "原政策固定提交8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b 1–13行",
+      "candidate_cid": null,
+      "task_ids": null,
+      "remaining_issues": "当时A1尚未确认接入；后到A1-046",
+      "change_reason": "补齐原管理记录结构化摘要及固定来源",
+      "verified_source": {
+        "path": "docs/project-memory/timeline/TIMELINE_POLICY.md",
+        "commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
+        "blob_sha": "ff2c20fa339fccd45ff5f73b8b3b2ba419400fa3",
+        "line_start": 1,
+        "line_end": 13,
+        "url": "https://github.com/20592504720/KernelForge/blob/8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b/docs/project-memory/timeline/TIMELINE_POLICY.md#L1-L13"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14204,7 +15429,21 @@
       "evidence_locator": "本会话用户明确指令（日期已知，精确时刻未记录）",
       "result_summary": "用户明确禁止A2未经许可向项目总账同步任何消息；目的是防止A1/A2同时写入。允许读取，逐次明确授权并限定内容；另一管理端应保持只读，写前核对HEAD/Blob，发现并发变化立即停止报告，不自动合并或覆盖。当前一次性授权只用于本次同步，成功或中止后恢复只读。不能实时观察对方读取/工具调用；A1是否已接受相同限制待用户确认，不冒认。历史自动维护条款仅在新明确授权下执行。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "A1后续授权及暂停以A1-179/204/209为准",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 5,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14244,7 +15483,21 @@
       "evidence_locator": "用户P4弹窗截图及A2统一成果交付异常预防补充指令",
       "result_summary": "截图显示原6082813B冻结ZIP已通过作者CRC、实际解压和逐文件SHA256，内置浏览器下载0B，临时服务/进程/端口已终止。A2建议选择普通浏览器手动另存同一原包，其他窗口可将预防指令加入队列；不重封、不分包、不开放公网、不要求用户自行打包。仅绑定127.0.0.1单文件只读服务，实际下载核验后停服；再次失败中文弹窗。底层下载故障根因未证；本条是现场观察及建议，不证明所有窗口执行。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "下载底层根因、实际停服和重交逐包确认",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 13,
+        "line_end": 19,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14286,7 +15539,21 @@
       "evidence_locator": "P4_KF_UCI_01_COMPREHENSIVE_EXTERNAL_BYTE_REVIEW.json；包内REPORTS/COMPREHENSIVE_STATUS_ZH.md及TASK_STATUS_16_ZH.md；本次重新核对原ZIP大小与SHA",
       "result_summary": "KernelForge-P4-KF-UCI-01-Comprehensive-Status-Evidence.zip，6082813B，SHA256 d43c84a4c78774e96ef584f3d979557a2fd80c49c38cc2e721874a8fdfb61706。外层60成员/59载荷、内层5141成员/131818064B、5201实际解压比对；3200历史路径映射。29引用详情文件：47238含字节匹配、10570原件未纳入、58私人或配置不支持、64历史/冻结容器外部引用；不可将缺原件当闭合。24文件现候选与207继承清单身份分别匹配；后者清单摘要 c11b7e59e767ebe32201fdf651f08ab0c1d84c0a0ae5d7e203b5cd63a77ae98c，非发行CID。16任务正式0，报告分类部分7/外部4/准入5，与原基线1/本地6/阻塞9不同视图。现86自测、85 subTest为既有作者结果，本次运行0；35历史问题正式0，23明确父、12缺父；14必要阻塞未闭、18当前阻塞、5历史UNKNOWN终态。真实20/32/10场景NOT_RUN，READY false；不把7卡有证据当43.75%研发完成。无独审、产品重跑或实际跨窗采用。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "10570原件缺及58/64引用限制；专业审查、真实采用未证",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 21,
+        "line_end": 27,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14326,7 +15593,21 @@
       "evidence_locator": "STAGE_PACKAGE_RULING_REQUEST_09_ZH.md sha256 3b707e32b8ab3e0d33fad82519f27c2eeeb99745d93c8b8a43571743385a3ff2；PEER_HANDOFF_09_ZH.md sha256 a46ef61bc6286371da690cbac1f28e21c419a13d4f4fcc6f86e0b7480852151f；A2裁定建议",
       "result_summary": "作者申请仅安全阶段证据包，A2建议用户批准准入检查后唯一PARTIAL_BLOCKED ZIP；专业独审不必成为该阶段证据封包前置，但原正式工程/L2/联合独审仍强制。实际用户发送/接受裁定未见回执，不认定执行或封包。PEER_HANDOFF_09_ZH.md须补独立SHA及新进程读回；排除运行数据库、私人邮件、认证配置、受拒内容、原冻结容器，保留合法引用。P2自身缺业务状态与Outbox同事务、任务聚合及parent、完整DLQ、合法UNKNOWN对账和有界退避重试；L0 TEST_ONLY不是完整协议。P0需真实资源权威；P1需宿主端口；P3需严格取消/owned树及远端ACK；P4需共同Schema/Oracle。清单未实际发送、采用或消费。原历史保护和所有门禁不变。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "封包后到A1-176/177；正式联合门禁未闭",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 37,
+        "line_end": 43,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L37-L43"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14366,7 +15647,21 @@
       "evidence_locator": "用户P1现场截图及A2安全中断恢复建议",
       "result_summary": "用户截图P1尝试独立Edge实例，出现补丁失败，统一交付补充指令仍待发送。A2建议只停止当前响应，非取消审计；先确认工具/服务终态，队列已发送不重复，检查安全点/原冻结ZIP/服务状态后采用普通浏览器同一原包下载。若审计未完成按安全点续行，不重复测试或重封。未收到P1新综合ZIP、实际中断结果或新指令接收回执；不宣称已下载/已停服务。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "P1停止报告见013；补丁根因、新汇报待证",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 45,
+        "line_end": 51,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L45-L51"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14407,7 +15702,21 @@
       "evidence_locator": "P0外部复审回执qualifications；原始日志差异保留在本地审查材料",
       "result_summary": "旧编码回执6日志中4摘要不一致；后续GREEN元数据6/6、最终材料15/15匹配。需保留旧日志关系与变化原因，不宣布历史链闭合。另一个G0接收记录误将ROLE_SCOPE文件摘要标为角色ZIP摘要，与已纠正母包/子包比较是不同问题，须追加纠正。隔离树发现3个与历史受拒对象相同相对路径；只证明路径重合，不能证明原字节身份、违规或合法采用，需来源权威澄清。为保护敏感内容不公开原文件、具体受拒内容或配置，不授采用。冻结原件不重建。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "日志变化、ROLE_SCOPE摘要、三路径来源待证",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 61,
+        "line_end": 67,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:53:11Z",
@@ -14448,7 +15757,21 @@
       "evidence_locator": "本会话用户评价及A2管理分析；各窗口最新可访问报告/归档与A1原记录",
       "result_summary": "最新可核对正式UCI验收仍0/78（执行端14+14+20+14+16），不含10管理任务及62联合场景。用户认为成果不理想；A2建议审计结束后按真实依赖与存量任务关闭率集中纠偏，优先真实消费、合法准入、关键路径，减少重复证据整理与非必要新增任务，不削减原分母和安全标准。不是已下发任务或新周期。当前P0最终包已收；P4新综合报告包已收；P1此前专项包及人工回执已核、当前新汇报待收；P3此前阶段包已恢复、当前新汇报待收；P2 09仅材料及封包申请。P0/P1/P3/P4仍未READY，P2正式统一复核未准入；等待其余实际审计证据，不预定新轮次。",
       "change_reason": "本次用户一次性授权补录后到事实；不重复旧记录",
-      "duplicate_policy": "原记录及来源保留；不增加工程验收信用"
+      "duplicate_policy": "原记录及来源保留；不增加工程验收信用",
+      "remaining_issues": "实际依赖整改、采用及验收待证",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md",
+        "commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+        "blob_sha": "b8c4089220443dfa30da501b4deead7828dbb577",
+        "line_start": 69,
+        "line_end": 75,
+        "url": "https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T11:59:19Z",
@@ -14492,7 +15815,20 @@
       "result_summary": "用户现场截图显示P1已明确确认收到统一成果交付异常预防补充指令，随后读取archive_common.py（limit=110），至少3次补丁工具调用标记失败，另一次补丁调用仍在工作中，终态未知。截图未展开失败详情，不能断言实际补丁目标、失败码、安全扫描命中、上下文不匹配、空补丁、文件编码或底层根因。与A2-TL-20261207-007中较早独立Edge下载尝试期间补丁失败属于相同可见现象，可能是同一持续事故，不确认独立复发；P1 A2-H-025为历史NATIVE_IO_DENIED附件路径访问限制，不能认定同根因；P4 A2-H-049记录19空补丁及浏览器0字节，根因未证，亦不能归并。此次对账范围为远端主总账、A1首次补录、P1/P4历史、A2上次同步、历史索引、缺件文档、全局时间轴JSON；未找到更早P1完全同类工具故障的明确证据，不等于从未发生。建议停止当前重复补丁尝试而不取消审计；保留失败工具回执并只读核对错误类别及目标文件当前摘要/差异、冻结ZIP和临时服务状态；不继续研发下载工具、不重封、不绕过安全门禁；优先按已知合法原生附件或127.0.0.1单文件普通浏览器交付机制传原ZIP，用户下载后核验字节/SHA并确认停服。若无完整ZIP或必须修改交付脚本，先明确具体最小必要改动和授权，禁止自动回滚/覆盖来源不明的文件。建议未实际派发或执行，P1新报告ZIP仍待实物；正式验收、轮次、预算、STOP与UNKNOWN保持。",
       "remaining_issues": "补丁错误详情、实际修改目标及现时文件摘要、原ZIP及服务状态、实际交付结果均待核。",
       "change_reason": "用户本次单独授权历史查询与异常同步",
-      "duplicate_policy": "可能同一持续故障，不重复计独立事故或验收信用"
+      "duplicate_policy": "可能同一持续故障，不重复计独立事故或验收信用",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md",
+        "commit": "769fb4998f4d288bb9ae82b6c215f46503a35b39",
+        "blob_sha": "b48ac100a48c7f5aa5d365c9a4f429e7d97f7fda",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/769fb4998f4d288bb9ae82b6c215f46503a35b39/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T12:07:42Z",
@@ -14537,7 +15873,20 @@
       "result_summary": "用户明确要求等待五窗口本轮统一研发结束，必须由第2号会话窗口P1定位连续补丁失败问题所在并尝试修复。本次仅登记后置必办事项，不提前打断或新增本轮研发任务，不认定问题已解决。启动条件为本轮五窗口统一研发实际收尾、管理端核对状态后安排P1执行；不要求所有正式验收先通过才启动故障定位。后续执行应保留既有失败回执、实际工具错误及目标文件身份、版本与合法脱敏上下文；对照archive_common.py读取后的连续补丁失败、较早同一交付故障，区分补丁内容/上下文/编码换行/路径权限/安全守卫/工具调用及Provider传输等可能层级，先在P1获准隔离范围进行可重复最小复现、定位证据、针对根因尝试最小修复，再执行正负测试、回归及实际适用的补丁调用验证；不得将猜测当根因，不能将P4历史空补丁自动归并。若属于共享工具、外部Provider或需扩大权限，则先形成证据及最小方案，提交用户授权，不绕过守卫、不擅改共享服务或其他窗口。修复成功需可复核证据；未成功则如实报告已尝试路线、剩余原因与责任方，不以报告代替实际尝试。保留原冻结ZIP及现有任务、预算、轮次、安全门禁。上述实施与验收建议为A2拟定方向，具体执行合同后续根据实际收尾证据制定，不表示已派发。",
       "remaining_issues": "五窗本轮实际收尾、P1原始错误回执、根因复现、修复尝试与复验均待后续实际执行。",
       "change_reason": "用户本次明确授权登记后置必办整改",
-      "duplicate_policy": "关联原故障，不重复计事故或正式验收信用"
+      "duplicate_policy": "关联原故障，不重复计事故或正式验收信用",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md",
+        "commit": "82257c265d63acfc30f07e1cb1193af0eb5271d9",
+        "blob_sha": "143f45c903fcfe3e9aa8936f04c072c309dc18e5",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/82257c265d63acfc30f07e1cb1193af0eb5271d9/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
     },
     {
       "recorded_utc": "2026-12-07T12:23:45Z",
@@ -14584,7 +15933,246 @@
       "result_summary": "P1作者回报已停止补丁和封包，审计任务未取消；只读核验称archive_common.py、52份源码及原冻结ZIP未变；补丁失败原始报错缺失，根因为UNKNOWN。作者提供仅本机127.0.0.1单文件临时下载服务、最长30分钟，要求用户普通浏览器保存后提供云电脑完整落盘路径，核对大小及摘要后关闭服务并确认进程/端口终止。A2本次实际读取用户上传的ZIP副本，重新计算大小14457043B、SHA256 91ad6d4e730d4e60656807a5fbb63e7ac903e39175975e641a41396afd33ce33、5305成员、64305038B展开大小、CRC全部通过；身份与A2-H-026原冻结包完全一致，不是本轮新增全面任务完成情况审计包。未连接云电脑或访问其本机下载服务，不能确认实际落盘路径、下载来源或停服，52份源码及archive_common.py未变为作者报告而非本次独立主机核验。原冻结包再次接收不得增加独立工程信用，不重复审查已知同一字节归档。依据A1最新174至179记录，P2/P3新综合材料由A1接收，P0/P4由A2接收，新全面汇报仍为4/5，P1尚未收尾；正式0/78、四窗READY false、62联合场景未验。P1后置强制根因定位与实际修复尝试仍待本轮五窗统一研发实际收尾，不提前下发。建议用户向P1提供实际保存文件路径并核对摘要、确认关服，另要求P1说明新全面汇报现状和合法交付路径，不将旧包重交冒充新报告。保持历史任务、预算、STOP、UNKNOWN、安全门禁不变。",
       "remaining_issues": "云电脑落盘及停服回执、新全面汇报ZIP、补丁根因定位和修复均待证。",
       "change_reason": "用户本次单次授权补录实际接收与状态差异",
-      "duplicate_policy": "同一旧包不重复授予工程或新交付信用"
+      "duplicate_policy": "同一旧包不重复授予工程或新交付信用",
+      "verified_source": {
+        "path": "docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md",
+        "commit": "e97d259962b23a361b210eaab697d4a06309bc8a",
+        "blob_sha": "30b35011c61d22825a268745eb69a34aca624caa",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/e97d259962b23a361b210eaab697d4a06309bc8a/docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md#L5-L9"
+      },
+      "metadata_enrichment": {
+        "at_utc": "2026-12-07T14:41:34Z",
+        "source_record_id": "A2-TL-20261207-016",
+        "reason": "仅增补字段及固定来源，原值与原时间保持；原版见固定基线6ff6df1fb835983b890a2d7da43caa0d41bf6341"
+      }
+    },
+    {
+      "recorded_utc": "2026-12-07T14:41:34Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:41:34Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-013",
+        "A2-TL-20261207-012",
+        "A1-TL-20261207-180",
+        "A1-TL-20261207-185"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-014",
+      "record_source": "A2",
+      "record_type": "USER_REPORT_AND_MANAGEMENT_CORRECTION",
+      "role": "ALL",
+      "title": "P1静置状态及五窗启动顺序的A2补录",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_OR_CURRENT_AUDIT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md",
+        "commit": null,
+        "blob_sha": "4fe2a868880b79f27d81ceea245c741e40ea22bf",
+        "line_start": 5,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L11"
+      },
+      "status": "USER_REPORTED_IDLE_DEPENDENCY_SCHEDULING_ADVICE_ONLY",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户直接纠正及A2调度答复；A1-180/185",
+      "result_summary": "用户明确纠正2号P1无旧活动任务、当时静置。A2由原建议P1旧任务结束再加入调整为五窗依赖驱动并行，建议下发3→1→2→4→5，不要求全窗串行。静置不证明旧全面报告已交付或正式验收，补丁后置必办仍按012等待旧轮五窗实际收尾，不因静置自动启动。之后五窗弹窗和第二轮协同由A1-181至209记录，不重复派发。",
+      "remaining_issues": "新全面报告、真实收尾与后置整改触发待证。",
+      "change_reason": "用户本次单次授权A2自审与纠偏",
+      "duplicate_policy": "管理补录与历史关联，不重复计工程信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:41:34Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:41:34Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-043",
+        "A1-TL-20261207-192",
+        "A1-TL-20261207-193",
+        "A1-TL-20261207-198",
+        "A1-TL-20261207-205"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-015",
+      "record_source": "A2",
+      "record_type": "USER_OBSERVATION_AND_RECOMMENDATION",
+      "role": "P3",
+      "title": "P3 D03与D12补件弹窗及独立研发继续建议",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_OR_CURRENT_AUDIT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md",
+        "commit": null,
+        "blob_sha": "4fe2a868880b79f27d81ceea245c741e40ea22bf",
+        "line_start": 13,
+        "line_end": 19,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L13-L19"
+      },
+      "status": "POPUP_OBSERVED_RECOMMENDED_COORDINATION_NOT_VERIFIED_APPLIED",
+      "task_ids": [
+        "UCI-P3-02",
+        "UCI-P3-08",
+        "UCI-P3-13"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户P3截图、A2选项及附言；A1-192/193/198/205",
+      "result_summary": "P3截图作者称恢复输入已冻结读回、dr01退出0且RELEASED、旧产物保留原字节；现有捕获只控制直接子进程，owned树回收拟作隔离候选新增能力。D03缺P0十一文件当前候选来源、许可、可发行范围批准闭包；D12缺P1→P3九项原AUTH请求，正式D12回传方向P3→P1。此次只读退出0，非技术命令失败。A2建议选项1由A1协调并追加精确缺件ZIP及继续FLOW-01/owned树/D09/离线验证，未证点击或执行。后到A1-198/205已记录新版D12转交P1、九项原ID及文件名作者核验匹配，AUTH-03四身份、AUTH-07五Gap映射与签发仍缺。D03批准待证，不重发已收到材料、不自签、不把运输当采用。",
+      "remaining_issues": "D03、D12权威、owned树严格取消及实际采用待证。",
+      "change_reason": "用户本次单次授权A2自审与纠偏",
+      "duplicate_policy": "管理补录与历史关联，不重复计工程信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:41:34Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:41:34Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-001",
+        "A2-H-001",
+        "A2-H-052",
+        "A1-TL-20261207-188"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-016",
+      "record_source": "A2",
+      "record_type": "MANAGEMENT_SELF_AUDIT",
+      "role": "ALL",
+      "title": "A2原67条来源、时间轴及结构字段复核",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_OR_CURRENT_AUDIT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md",
+        "commit": null,
+        "blob_sha": "4fe2a868880b79f27d81ceea245c741e40ea22bf",
+        "line_start": 21,
+        "line_end": 27,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L21-L27"
+      },
+      "status": "STRUCTURE_VERIFIED_METADATA_ENRICHED_LIMITATIONS_RETAINED",
+      "task_ids": null,
+      "candidate_cid": null,
+      "evidence_locator": "固定基线JSON/两视图、RECORD_INDEX、角色档案及实际固定源；两份精确时刻回执",
+      "result_summary": "固定430条中A2 67、A1 209、其他154。430 ID唯一，两视图对应JSON；原54/54与六份治理/角色档案及时间轴身份一致，A2关联ID无失效，事件及登记时间排序无逆序。A2时间精度19区间、46日期、2亚秒；P2 APPEND_READBACK_09和P0外部复审回执两精确时刻实际核对，其他不可造时刻。原66/67有Blob和行范围，001缺固定身份；本次67/67固定历史提交来源读回，001补原政策Blob及行范围。54历史+001合计55条原机器索引缺结构化摘要、证据定位、任务/CID等；仅追加缺字段及固定来源和增补元数据，原字段和值、事件/登记/原修订时刻不改，未知null；9早期后到记录补remaining_issues。7管理提交身份和Git committer UTC单列，不冒充研发时间。",
+      "remaining_issues": "早期原聊天及完整历史合同未全恢复，不能保证无更早语义漏项。",
+      "change_reason": "用户本次单次授权A2自审与纠偏",
+      "duplicate_policy": "管理补录与历史关联，不重复计工程信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:41:34Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:41:34Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-012",
+        "A2-H-026",
+        "A2-H-032",
+        "A2-TL-20261207-004",
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-008",
+        "A2-TL-20261207-013"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-017",
+      "record_source": "A2",
+      "record_type": "EVIDENCE_INDEX_CORRECTION",
+      "role": "ALL",
+      "title": "A2原46份归档实物重核及后到证据索引补齐",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_OR_CURRENT_AUDIT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md",
+        "commit": null,
+        "blob_sha": "4fe2a868880b79f27d81ceea245c741e40ea22bf",
+        "line_start": 29,
+        "line_end": 35,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L29-L35"
+      },
+      "status": "46_HISTORICAL_ARCHIVE_IDENTITIES_MATCH_SUPPLEMENTED",
+      "task_ids": null,
+      "candidate_cid": null,
+      "evidence_locator": "EVIDENCE_INDEX.json及实测49副本、五附件和P0/P4复审回执",
+      "result_summary": "实际读取49个ZIP副本：48外层CRC通过，1截断无效；47个有效唯一SHA。原46/46大小、成员数、SHA256与实测一致且CRC通过。305历史库元数据中45/46原归档有同名同尺寸记录，C04-P0-evidence-and-source-20261205.zip实际存在但未入目录，追加独立实物定位，历史库日期null。P0最终包及回执复算；P4综合包原复审回执实际恢复并复算，本次未找到可重开原ZIP，不冒充本次CRC复验。后到P0/P4身份追加统一证据索引；P1同SHA旧包重复副本不新计；P2第09五附件实测字节和SHA补入。A1后到P2/P3归档引用原A1记录，非本次A2独立重开。Progress10完整原包仍缺，原声明及截断身份保留。未运行产品/测试。",
+      "remaining_issues": "P4本次未恢复原ZIP，Progress10完整原包及其他历史原件未齐。",
+      "change_reason": "用户本次单次授权A2自审与纠偏",
+      "duplicate_policy": "管理补录与历史关联，不重复计工程信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T14:41:34Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T14:41:34Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-017",
+        "A2-H-027",
+        "A2-H-036",
+        "A2-TL-20261207-005",
+        "A2-TL-20261207-008",
+        "A2-TL-20261207-013",
+        "A1-TL-20261207-176",
+        "A1-TL-20261207-177",
+        "A1-TL-20261207-204",
+        "A1-TL-20261207-205",
+        "A1-TL-20261207-206",
+        "A1-TL-20261207-207",
+        "A1-TL-20261207-208"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-018",
+      "record_source": "A2",
+      "record_type": "STATE_PROJECTION_CORRECTION",
+      "role": "ALL",
+      "title": "A2旧当前状态导航及后到依赖投影纠偏",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_OR_CURRENT_AUDIT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md",
+        "commit": null,
+        "blob_sha": "4fe2a868880b79f27d81ceea245c741e40ea22bf",
+        "line_start": 37,
+        "line_end": 43,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L37-L43"
+      },
+      "status": "LATEST_EVIDENCE_PROJECTION_CREATED_NO_NEW_CREDIT",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "LATEST_STATE.json，P0最终包task_status，旧CURRENT_STATE及A1-174至209",
+      "result_summary": "11:02:52Z CURRENT_STATE/README/缺件/任务索引是历史快照，不应将P2连接阻塞/09未封包、P0 G0、A1未接入、P1 41历史缺件及旧权限当现时。新增LATEST_STATE.json并在主入口及A2 README置顶。原P0任务索引13/14旧NOT_STARTED由最终包时点BLOCKED后到状态补齐；01非正式基线、02阻塞、03–12未启动。P2 09实收及CID复算引用A1-176/177，59同CID与130跨CID通过次数分离；P1旧包再交不计新汇报，41原申请分母保留，当前缺件总数null；P3/P4依赖按A1-198/202/205–208，D12/D13前置与正式回传方向区分。A1旧长期写权已被暂停裁决取代，当前A1/A2均逐次授权。原0/78、四窗READY false、62未验及STOP/7.5/8/9/安全/预算/轮次不变。不是实时主机观测，不从旧状态重复派发。",
+      "remaining_issues": "新综合4/5，P1待证，真实候选、权威、采用及复扫尚缺。",
+      "change_reason": "用户本次单次授权A2自审与纠偏",
+      "duplicate_policy": "管理补录与历史关联，不重复计工程信用"
     }
   ],
   "undated_records": [
@@ -15882,6 +17470,11 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261207-014",
+    "A2-TL-20261207-015",
+    "A2-TL-20261207-016",
+    "A2-TL-20261207-017",
+    "A2-TL-20261207-018",
     "A1-TL-20261207-205",
     "A1-TL-20261207-206",
     "A1-TL-20261207-207",
@@ -16161,5 +17754,18 @@
   ],
   "a1_increment_base_commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
   "a1_coverage_base_commit": "3296c525bdd0e2927c160f4ac0c7bad57d9605da",
-  "a2_post_timeline_base_commit": "40dc002ca2481d804eed6b3664b17845ba3d3142"
+  "a2_post_timeline_base_commit": "6ff6df1fb835983b890a2d7da43caa0d41bf6341",
+  "a2_self_audit": {
+    "baseline": "6ff6df1fb835983b890a2d7da43caa0d41bf6341",
+    "record_id": "A2-TL-20261207-016",
+    "original_records": 67,
+    "metadata_enriched": 67,
+    "previous_thin_records": 55,
+    "previous_missing_remaining_issues": 9,
+    "source_fixed_verified": 67,
+    "prior_exact_times_verified": 2,
+    "latest_state_path": "docs/project-memory/a2/20261207/LATEST_STATE.json",
+    "original_archive_rechecked": 46,
+    "new_records": 5
+  }
 }

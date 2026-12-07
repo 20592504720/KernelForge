@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 430 条来源索引记录（393 条有事件日期或原章节日期、37 条日期不确定）。原425条保留，本次A1增量5条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 435 条来源索引记录（398 条有事件日期或原章节日期、37 条日期不确定）。原430条及原字段保留，本次A2增量5条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -30,6 +30,10 @@ A1本次同步 2026-12-07T12:19:22Z：[P2/P3综合成果及特许授权](../a1/2
 
 
 A2本次授权补录 2026-12-07T12:23:45Z：[P1原冻结ZIP再次交付与新汇报缺口](../a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md)。完成后恢复只读。
+
+
+
+A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md) · [最新证据状态](../a2/20261207/LATEST_STATE.json)。旧67条仅增补字段及固定来源，原时间精度不变；A1原记录未改。
 
 
 ## 2026-11-20
@@ -442,8 +446,6 @@ A2本次授权补录 2026-12-07T12:23:45Z：[P1原冻结ZIP再次交付与新汇
 | 2026-12-06—2026-12-07（区间） | A2 · ALL | [A2-H-051](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L657-L669) KF-UCI-01母包与角色隔离 | 2026-12-07T11:02:52Z |
 
 
-A1本次全量对账 2026-12-07T14:20:09Z：[五窗第二轮协同补录](../a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md)。新增3条；后续继续暂停远端写入。
-
 ## 2026-12-07
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
@@ -453,12 +455,12 @@ A1本次全量对账 2026-12-07T14:20:09Z：[五窗第二轮协同补录](../a1/
 | 2026-12-07T02:27:37.313477Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P2 | [A1-TL-20261207-032](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L286-L293) UCI07追加作者读回及A1核验边界 | 2026-12-07T11:38:42Z |
 | 2026-12-07T02:54:45.333864Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P3 | [A1-TL-20261207-033](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L295-L302) P3 UCI阶段冻结交付与本地停止 | 2026-12-07T11:38:42Z |
 | 2026-12-07T11:12:20Z（Git committer时间，仅文档提交）（SECOND） | A1 · ALL | [A1-TL-20261207-140](https://github.com/20592504720/KernelForge/commit/efa4afe2654dc507d14a753c0b8d846c5f49bb5a) 总账维护提交：docs(memory): A2 historical recovery and A1/A2 coordination ledger (54 records; KF-UCI-01) | 2026-12-07T11:46:36Z |
-| 2026-12-07T11:15:09.152181Z（SUBSECOND） | A2 · P2 | [A2-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L29-L35) P2第09阶段连接恢复与同CID局部综合结果 | 2026-12-07T11:53:11Z |
+| 2026-12-07T11:15:09.152181Z（SUBSECOND） | A2 · P2 | [A2-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L29-L35) P2第09阶段连接恢复与同CID局部综合结果 | 2026-12-07T11:53:11Z |
 | 2026-12-07T11:23:30Z（Git committer时间，仅文档提交）（SECOND） | A1 · ALL | [A1-TL-20261207-141](https://github.com/20592504720/KernelForge/commit/8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b) 总账维护提交：docs(memory): establish shared A1/A2 global event timeline and update index | 2026-12-07T11:46:36Z |
 | 2026-12-07T11:28Z（MINUTE，MINUTE_DIRECT_USER_INSTRUCTION） | A1 · ALL | [A1-TL-20261207-046](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L412-L419) 用户确认A2完成并授权A1接入共同时间轴 | 2026-12-07T11:38:42Z |
 | 2026-12-07T11:38:52Z（Git committer时间，仅文档提交）（SECOND） | A1 · ALL | [A1-TL-20261207-142](https://github.com/20592504720/KernelForge/commit/3296c525bdd0e2927c160f4ac0c7bad57d9605da) 总账维护提交：docs(memory): A1 reconcile 46 historical and current records into shared timeline | 2026-12-07T11:46:36Z |
 | 2026-12-07T11:46:36Z（本次管理审计登记）（SECOND） | A1 · ALL | [A1-TL-20261207-173](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/HISTORICAL_COVERAGE_AUDIT_20261207.md#L1-L15) A1复核旧总账及补齐维护提交、主题与历史细节索引 | 2026-12-07T11:46:36Z |
-| 2026-12-07T11:50:52.337236Z（SUBSECOND） | A2 · P0 | [A2-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L53-L59) P0 UCI最终综合交付及编码整改实证 | 2026-12-07T11:53:11Z |
+| 2026-12-07T11:50:52.337236Z（SUBSECOND） | A2 · P0 | [A2-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L53-L59) P0 UCI最终综合交付及编码整改实证 | 2026-12-07T11:53:11Z |
 | 2026-12-07T11:59:02.313545Z（作者读回时刻）（SUBSECOND） | A1 · P2 | [A1-TL-20261207-176](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P2_P3_DELIVERY_AND_AUTHORITY_ZH.md#L23-L30) P2第09阶段冻结交付及安全待命 | 2026-12-07T12:19:22Z |
 | 2026-12-07T12:29:43Z（原A1报告响应时间）（SECOND） | A1 · ALL | [A1-TL-20261207-184](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L13) A1五窗综合审查与研发低效根因分析补录 | 2026-12-07T13:23:38Z |
 | 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P0 | [A1-TL-20261207-030](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L268-L275) A1纠正母包与子包摘要误比较 | 2026-12-07T11:38:42Z |
@@ -522,17 +524,22 @@ A1本次全量对账 2026-12-07T14:20:09Z：[五窗第二轮协同补录](../a1/
 | 2026-12-07（日期） | A2 · ALL | [A2-H-052](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L670-L682) A1/A2平级长期同步规范 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · ALL | [A2-H-053](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L683-L695) 长期单一ZIP真实下载 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · ALL | [A2-H-054](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L696-L710) 管理端复审及观察边界 | 2026-12-07T11:02:52Z |
-| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md) 建立全局时间轴并向A1提供共同维护指令 | 2026-12-07T11:19:06Z |
-| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11) 管理端单次显式授权写入、默认只读 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · P4 | [A2-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19) P4浏览器零字节下载及通用交付预案 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · P4 | [A2-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27) P4全面状态综合归档实际接收及结构审查 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · P2 | [A2-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L37-L43) P2阶段封包裁定建议与自身接口缺口 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L45-L51) P1下载异常与待发送指令的安全中断建议 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · P0 | [A2-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67) P0最终包三类证据问题及待澄清来源 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75) 五窗口完成率不足与后续管理纠偏建议 | 2026-12-07T11:53:11Z |
-| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9) P1综合报告交付期间连续补丁失败及历史对账 | 2026-12-07T11:59:19Z |
-| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9) 用户裁决：五窗统一研发结束后P1必须定位并尝试修复重复补丁失败 | 2026-12-07T12:07:42Z |
-| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-013](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md#L5-L9) P1停止补丁及封包，原冻结ZIP再次完整接收，新全面汇报仍未交付 | 2026-12-07T12:23:45Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b/docs/project-memory/timeline/TIMELINE_POLICY.md#L1-L13) 建立全局时间轴并向A1提供共同维护指令 | 2026-12-07T11:19:06Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11) 管理端单次显式授权写入、默认只读 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · P4 | [A2-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19) P4浏览器零字节下载及通用交付预案 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · P4 | [A2-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27) P4全面状态综合归档实际接收及结构审查 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · P2 | [A2-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L37-L43) P2阶段封包裁定建议与自身接口缺口 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L45-L51) P1下载异常与待发送指令的安全中断建议 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · P0 | [A2-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67) P0最终包三类证据问题及待澄清来源 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/a2548cc70a134fddc2c910565565058f1ecae15e/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75) 五窗口完成率不足与后续管理纠偏建议 | 2026-12-07T11:53:11Z |
+| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/769fb4998f4d288bb9ae82b6c215f46503a35b39/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9) P1综合报告交付期间连续补丁失败及历史对账 | 2026-12-07T11:59:19Z |
+| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/82257c265d63acfc30f07e1cb1193af0eb5271d9/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9) 用户裁决：五窗统一研发结束后P1必须定位并尝试修复重复补丁失败 | 2026-12-07T12:07:42Z |
+| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-013](https://github.com/20592504720/KernelForge/blob/e97d259962b23a361b210eaab697d4a06309bc8a/docs/project-memory/a2/20261207/P1_FROZEN_ZIP_REDELIVERY_ZH.md#L5-L9) P1停止补丁及封包，原冻结ZIP再次完整接收，新全面汇报仍未交付 | 2026-12-07T12:23:45Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L11) P1静置状态及五窗启动顺序的A2补录 | 2026-12-07T14:41:34Z |
+| 2026-12-07（日期） | A2 · P3 | [A2-TL-20261207-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L13-L19) P3 D03与D12补件弹窗及独立研发继续建议 | 2026-12-07T14:41:34Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L21-L27) A2原67条来源、时间轴及结构字段复核 | 2026-12-07T14:41:34Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L29-L35) A2原46份归档实物重核及后到证据索引补齐 | 2026-12-07T14:41:34Z |
+| 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L37-L43) A2旧当前状态导航及后到依赖投影纠偏 | 2026-12-07T14:41:34Z |
 
 ## 日期未确定的历史索引
 
