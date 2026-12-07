@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T11:19:06Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-07T11:38:42Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,16 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 209,
-    "dated": 172,
+    "total": 255,
+    "dated": 218,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 55,
-    "registration_unknown": 154
+    "registration_known": 101,
+    "registration_unknown": 154,
+    "a1_increment": 46
   },
   "source_manifest": [
     {
@@ -35,6 +36,13 @@
       "path": "docs/project-memory/a2/20261207/RECORD_INDEX.json",
       "commit": "24b6a039c48518568af74c702b6cbd144725c48d",
       "blob_sha": "ed547c6be9f60618788346bcfdf2cd573440bbde"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+      "commit": null,
+      "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+      "base_commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
+      "source": "A1"
     }
   ],
   "dated_records": [
@@ -164,6 +172,253 @@
       "status": "HISTORICAL_SUMMARY_NOT_VERBATIM_OR_NEW_AUTHORIZATION"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-001",
+        "KF-LEGACY-2"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-005",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_FAILURE",
+      "role": "ALL",
+      "title": "早期Windows双解释器CI失败记录",
+      "event_date_text": "2026-11-21T07:06:43Z（原始记录时间；SECOND_HISTORICAL_NOTIFICATION）",
+      "event_start_date": "2026-11-21",
+      "event_end_date": "2026-11-21",
+      "event_at_utc": "2026-11-21T07:06:43Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_NOTIFICATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 43,
+        "line_end": 50,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L43-L50"
+      },
+      "status": "HISTORICAL_FAILURE_PRESERVED",
+      "task_ids": [
+        "Stage1–4"
+      ],
+      "candidate_cid": "e694ffb",
+      "evidence_locator": "历史CI通知摘要2026-11-21T07:06:43–44Z（不上传邮件原文）",
+      "result_summary": "历史CI通知检索：Ubuntu 3.11/3.12通过，Windows 3.11/3.12失败；此时刻是通知记录，不是测试开始。后续成功不能删除原失败。",
+      "remaining_issues": "原run日志和根因仍需对应候选定位",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-003",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_FAILURE",
+      "role": "ALL",
+      "title": "Stage4.5最新SUSFS真实源码补丁冲突",
+      "event_date_text": "2026-11-21T10:16:43Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-21",
+      "event_end_date": "2026-11-21",
+      "event_at_utc": "2026-11-21T10:16:43Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 25,
+        "line_end": 32,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L25-L32"
+      },
+      "status": "HISTORICAL_CONFLICT_PRESERVED",
+      "task_ids": [
+        "Stage4.5"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "历史对话检索2026-11-21T10:16:43Z A1报告；原Stage4.5报告索引",
+      "result_summary": "历史A1消息报告KSU 2a60b289、BakaSU 7b65bde、SUSFS 756abbf、GKI 498f91c（均短SHA）；50_add_susfs_in_gki-android14-6.1.patch在fs/exec.c:64和fs/namespace.c:32冲突。四种版本策略及不重复BakaSU内置SUSFS继续，失败组合不得宣称兼容。时刻是历史报告时间，不是补丁运行时刻。",
+      "remaining_issues": "最新组合需真实兼容证据",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-001",
+        "KF-LEGACY-2"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-006",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_FAILURE",
+      "role": "ALL",
+      "title": "真实源码八组合历史失败",
+      "event_date_text": "2026-11-21T10:45:36Z（原始记录时间；SECOND_HISTORICAL_NOTIFICATION）",
+      "event_start_date": "2026-11-21",
+      "event_end_date": "2026-11-21",
+      "event_at_utc": "2026-11-21T10:45:36Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_NOTIFICATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 52,
+        "line_end": 59,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L52-L59"
+      },
+      "status": "HISTORICAL_FAILURE_PRESERVED",
+      "task_ids": [
+        "Stage4.5"
+      ],
+      "candidate_cid": "9c41bb7",
+      "evidence_locator": "历史CI通知2026-11-21T10:45:36Z及相关通知摘要",
+      "result_summary": "历史CI通知记录真实源码矩阵8项均失败；相邻45b6fa9也报告8项失败，3197e80/2fd51a8/bd96954有official或bakasu true组合失败。此条仅为通知历史，不是当前候选失败。",
+      "remaining_issues": "原始job日志待核",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-001",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DETAIL",
+      "role": "ALL",
+      "title": "Stage2源码检出与双适配强化",
+      "event_date_text": "2026-11-21",
+      "event_start_date": "2026-11-21",
+      "event_end_date": "2026-11-21",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 7,
+        "line_end": 14,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L7-L14"
+      },
+      "status": "HISTORICAL_REPORT_NOT_CURRENT_ACCEPTANCE",
+      "task_ids": [
+        "Stage2"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "前两轮A1历史恢复摘要；原总账§2",
+      "result_summary": "前两轮A1历史摘要登记Stage2初始11项、强化22项测试及四环境CI；原总账§2明确GKI/Vendor adapter、固定Commit、命令/失败报告与产物摘要。完整Vendor真实构建未验证。当前检索未重获原消息时间戳，故仅保留历史报告日期和数量，不写入此前恢复摘要中的具体分钟。",
+      "remaining_issues": "原始测试执行回执、精确消息时间待恢复",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-002",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DETAIL",
+      "role": "ALL",
+      "title": "Stage3 Toolchain Manager历史通过81项",
+      "event_date_text": "2026-11-21",
+      "event_start_date": "2026-11-21",
+      "event_end_date": "2026-11-21",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 16,
+        "line_end": 23,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L16-L23"
+      },
+      "status": "HISTORICAL_REPORT_NOT_CURRENT_ACCEPTANCE",
+      "task_ids": [
+        "Stage3"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "原总账§2；A1历史恢复摘要",
+      "result_summary": "初期81项测试通过，下载HTTP/SHA256、安全ZIP/TAR解压、原子安装、并发锁/租约、缓存及AUTO/LOCAL_ONLY/DOWNLOAD_ONLY；真实大型发行包需独立验证。原总账§2已有技术正文，本条细化日期索引，不新增接受信用。",
+      "remaining_issues": "原执行精确时间待恢复",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "KF-LEGACY-10-E02",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-004",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DETAIL",
+      "role": "ALL",
+      "title": "Stage4.6迁移与真实源码CI",
+      "event_date_text": "2026-11-21",
+      "event_start_date": "2026-11-21",
+      "event_end_date": "2026-11-21",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 34,
+        "line_end": 41,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L34-L41"
+      },
+      "status": "HISTORICAL_REPORT_NOT_CURRENT_ACCEPTANCE",
+      "task_ids": [
+        "Stage4.6"
+      ],
+      "candidate_cid": "c213c5a0a2003ecfea0d48ac24f787074d1cb1c5",
+      "evidence_locator": "原总账§2、Stage4.6历史报告及A1恢复摘要",
+      "result_summary": "E盘迁移核验1361文件；142项历史本地测试、四平台回归、8组真实源码任务，固定Clang17基线Image摘要核对；原有CFI配置保留。提交身份来自A1历史记忆，待原报告核验；Image通过不证明设备启动、Root、ABI或完整OKI。",
+      "remaining_issues": "精确报告时刻及完整设备验收待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": null,
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -195,6 +450,88 @@
       "status": "HISTORICAL_SUMMARY_NOT_VERBATIM_OR_NEW_AUTHORIZATION"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-007",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DETAIL",
+      "role": "ALL",
+      "title": "Stage5第二轮定向与真实构建边界",
+      "event_date_text": "2026-11-22T00:43:30Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-22",
+      "event_end_date": "2026-11-22",
+      "event_at_utc": "2026-11-22T00:43:30Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 61,
+        "line_end": 68,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L61-L68"
+      },
+      "status": "HISTORICAL_REPORT_NOT_CURRENT_ACCEPTANCE",
+      "task_ids": [
+        "Stage5"
+      ],
+      "candidate_cid": "a91bdb6 / 789b2d75 / Tree 652a76",
+      "evidence_locator": "历史消息2026-11-22T00:43:30Z；STAGE5_REPORT.md历史检索",
+      "result_summary": "历史A1报告29/29定向、4/4 CI，报告索引run44961989086；当时Stage5尚未接受，真实一加13/ABI、BBG、Unicode未验。后续限范围接受为另一事件，不倒推至该时刻。",
+      "remaining_issues": "真实设备与当前候选验证未关闭",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-008",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_FAILURE",
+      "role": "ALL",
+      "title": "SM8750源码锁同步历史失败",
+      "event_date_text": "2026-11-22T02:09:51Z（原始记录时间；SECOND_HISTORICAL_NOTIFICATION）",
+      "event_start_date": "2026-11-22",
+      "event_end_date": "2026-11-22",
+      "event_at_utc": "2026-11-22T02:09:51Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_NOTIFICATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 70,
+        "line_end": 77,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L70-L77"
+      },
+      "status": "HISTORICAL_FAILURE_PRESERVED",
+      "task_ids": [
+        "Stage5–6"
+      ],
+      "candidate_cid": "78aec63",
+      "evidence_locator": "历史CI通知摘要2026-11-22T02:09:51Z",
+      "result_summary": "历史通知Manifest成功、locked-sync失败；前一e357a08和后续0a14ade亦有locked-sync失败；78aec63 Windows3.12另有失败。原失败与随后35/35恢复分开。",
+      "remaining_issues": "实际运行日志/失败原因须原件证明",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": null,
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -224,6 +561,88 @@
         "url": "https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L228"
       },
       "status": "HISTORICAL_SUMMARY_NOT_VERBATIM_OR_NEW_AUTHORIZATION"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-009",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_REPORT",
+      "role": "ALL",
+      "title": "OnePlus13源码35/35历史同步恢复",
+      "event_date_text": "2026-11-22T16:04:46Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-23",
+      "event_end_date": "2026-11-23",
+      "event_at_utc": "2026-11-22T16:04:46Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 79,
+        "line_end": 86,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L79-L86"
+      },
+      "status": "HISTORICAL_SOURCE_SYNC_REPORTED",
+      "task_ids": [
+        "Stage5–6"
+      ],
+      "candidate_cid": "2192361c",
+      "evidence_locator": "用户历史消息2026-11-22T16:04:46Z（北京时间11月23日）",
+      "result_summary": "用户历史报告source_sync=TESTED、35/35项目匹配、Manifest f8e506778短摘要、远端2192361c；不以该历史同步证明当前工作树或真实构建。",
+      "remaining_issues": "当前HEAD、锁及工作树须单独验证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-010",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_REPORT",
+      "role": "ALL",
+      "title": "Stage6.3缺失链接第一轮分类",
+      "event_date_text": "2026-11-23T12:38:20Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-23",
+      "event_end_date": "2026-11-23",
+      "event_at_utc": "2026-11-23T12:38:20Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 88,
+        "line_end": 95,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L88-L95"
+      },
+      "status": "HISTORICAL_INTERMEDIATE_REPORT",
+      "task_ids": [
+        "Stage6.3"
+      ],
+      "candidate_cid": "fdb6113 / 76ebdcb / Tree 83c648",
+      "evidence_locator": "用户历史消息2026-11-23T12:38:20Z",
+      "result_summary": "用户历史报告29缺失链接、5项有证据不影响、24项BLOCKED_UNDETERMINED。保留中间分类，不能与后续报告简单合并。",
+      "remaining_issues": "逐路径原报告与后续口径待对账",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": null,
@@ -259,6 +678,88 @@
       },
       "status": "HISTORICAL_SOURCE_SUMMARY",
       "duplicate_policy": "同一证据引用不赋新验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-011",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DISCREPANCY",
+      "role": "ALL",
+      "title": "Stage6.3链接分类历史差异",
+      "event_date_text": "2026-11-23T12:51:52Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-23",
+      "event_end_date": "2026-11-23",
+      "event_at_utc": "2026-11-23T12:51:52Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 97,
+        "line_end": 104,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L97-L104"
+      },
+      "status": "HISTORICAL_SCOPE_DIFFERENCE_OPEN",
+      "task_ids": [
+        "Stage6.3"
+      ],
+      "candidate_cid": "f0b59040d018f8cdc8e0e2f380b1949f8cf8bf72",
+      "evidence_locator": "用户历史消息2026-11-23T12:51:52Z；原总账§2 Stage6.3",
+      "result_summary": "本次历史检索恢复用户当时报告28/29 VERIFIED_NOT_REQUIRED、1 DFR include BLOCKED_UNDETERMINED；共享总账§2另记录精准依赖审计23条VERIFIED_NOT_REQUIRED（20 LLVM、2 Rust、1 mkdtboimg），口径或候选范围待原件核对。保留二者，不将28或23冒充当前全部路径裁决，DFR仍未证。",
+      "remaining_issues": "需原始逐路径矩阵确认两种统计关系",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-2",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-012",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_REPORT",
+      "role": "ALL",
+      "title": "Stage6.4固定ACK6.1组合验收历史",
+      "event_date_text": "2026-11-23T13:02:30Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-23",
+      "event_end_date": "2026-11-23",
+      "event_at_utc": "2026-11-23T13:02:30Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 106,
+        "line_end": 113,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L106-L113"
+      },
+      "status": "HISTORICAL_PASS_LIMITED",
+      "task_ids": [
+        "Stage6.4"
+      ],
+      "candidate_cid": "e17bf2df01c138cf4eb1279078c77195bd5a4fca",
+      "evidence_locator": "历史A1消息2026-11-23T13:02:30Z；原总账§2",
+      "result_summary": "历史A1报告Push和PR 1152/1152项次、每环境288、零失败错误；只限固定ACK6.1兼容组合，不证明当前OnePlus13官方6.6或全部Root/SUSFS组合。",
+      "remaining_issues": "原CI和当前候选身份须匹配",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -352,6 +853,48 @@
       },
       "status": "HISTORICAL_SOURCE_SUMMARY",
       "duplicate_policy": "同一证据引用不赋新验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-3",
+        "KF-LEGACY-10-E06",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-013",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DETAIL",
+      "role": "ALL",
+      "title": "Stage7.4本地资源门禁修复及全回归要求",
+      "event_date_text": "2026-11-24",
+      "event_start_date": "2026-11-24",
+      "event_end_date": "2026-11-24",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 115,
+        "line_end": 122,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L115-L122"
+      },
+      "status": "HISTORICAL_PASS_LIMITED",
+      "task_ids": [
+        "Stage7.4"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "原总账§3、§3.1；A1历史恢复摘要",
+      "result_summary": "本地先18/21，3项WSL_PHYSICAL_HOST_DISK_REQUIRED，后21/21通过；35/35源码HEAD历史匹配；用户要求全量Stage1–7.4安全、漏洞、语法及回归，不用局部检查代替。与11/24云端12/12及其他候选测试分开。",
+      "remaining_issues": "当前资源及源码需新证据",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": null,
@@ -512,6 +1055,48 @@
       "duplicate_policy": "同一证据引用不赋新验收信用"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-E-13-3-01",
+        "KF-LEGACY-13.3"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-014",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_REPORT",
+      "role": "ALL",
+      "title": "T01–T06用户原状态与阶段边界",
+      "event_date_text": "2026-11-27T00:24:44Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-27",
+      "event_end_date": "2026-11-27",
+      "event_at_utc": "2026-11-27T00:24:44Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 124,
+        "line_end": 131,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L124-L131"
+      },
+      "status": "HISTORICAL_PARTIAL_PASS",
+      "task_ids": [
+        "T01–T06",
+        "Stage7.4"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户历史消息2026-11-27T00:24:44Z；原总账§13.3",
+      "result_summary": "用户历史报告Windows3.12 502通过/53跳过记录，WSL 546/8，Python3.11受阻；T01–T06范围无代码改动、提交、推送或真实构建；当时是Stage7.4而非7.5。跳过计数与方法数按原报告解释，不能相加或误算。",
+      "remaining_issues": "T01–T06逐项原合同仍缺",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": null,
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -542,6 +1127,48 @@
       },
       "status": "HISTORICAL_SOURCE_SUMMARY",
       "duplicate_policy": "同一证据引用不赋新验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-13.5",
+        "A2-H-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-015",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_REPORT",
+      "role": "ALL",
+      "title": "T08异主Git保护定向验证原用户报告",
+      "event_date_text": "2026-11-27T01:19:57Z（原始记录时间；SECOND_HISTORICAL_MESSAGE）",
+      "event_start_date": "2026-11-27",
+      "event_end_date": "2026-11-27",
+      "event_at_utc": "2026-11-27T01:19:57Z",
+      "time_precision": "SECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SECOND_HISTORICAL_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 133,
+        "line_end": 140,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L133-L140"
+      },
+      "status": "HISTORICAL_PARTIAL_PASS",
+      "task_ids": [
+        "T08",
+        "KF-SEC-001"
+      ],
+      "candidate_cid": "100f327120023b70f20f6a6707e2cf5a8daa66e2",
+      "evidence_locator": "用户历史消息2026-11-27T01:19:57Z；原总账§13.5",
+      "result_summary": "用户历史报告Win/WSL3.12分别129/126通过、3/6跳过、零失败；WSL ext4/NTFS异主拒绝通过；Windows真实异主账户测试BLOCKED，未提交/合并/推送。隔离补丁不是原HEAD已包含修复。",
+      "remaining_issues": "原生Windows异主账户与正式候选绑定待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": null,
@@ -807,6 +1434,45 @@
       },
       "status": "HISTORICAL_SOURCE_REFERENCE_NOT_NEW_ACCEPTANCE",
       "duplicate_policy": "章节索引可与细粒度记录交叠，不计独立研发成果"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "KF-LEGACY-12.5",
+        "A2-H-052"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-016",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_GOVERNANCE",
+      "role": "ALL",
+      "title": "长期总账维护原始责任",
+      "event_date_text": "2026-11-27",
+      "event_start_date": "2026-11-27",
+      "event_end_date": "2026-11-27",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 142,
+        "line_end": 149,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L142-L149"
+      },
+      "status": "CURRENT_POLICY",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "原总账§12.5；A1与用户12月7日对话",
+      "result_summary": "用户自11月27日授权长期增量维护，项目新会话优先读取固定入口，重要任务/授权/审查/失败/变更在当次具权限交互中实际更新并回读；不得默默遗漏。A1承认12月部分事项未同步，本次以补录而非覆写纠正。",
+      "remaining_issues": "A1/A2以后共同按时间轴执行",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": null,
@@ -1391,6 +2057,47 @@
       },
       "status": "HISTORICAL_SOURCE_REFERENCE_NOT_NEW_ACCEPTANCE",
       "duplicate_policy": "章节索引可与细粒度记录交叠，不计独立研发成果"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-003",
+        "KF-LEGACY-17.12"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-017",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_GOVERNANCE",
+      "role": "ALL",
+      "title": "集中修复原批次与资源要求",
+      "event_date_text": "2026-11-28",
+      "event_start_date": "2026-11-28",
+      "event_end_date": "2026-11-28",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 151,
+        "line_end": 158,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L151-L158"
+      },
+      "status": "HISTORICAL_AUTHORIZATION_NOT_CURRENT_START",
+      "task_ids": [
+        "Stage7.5"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "原总账§17.12及A1历史恢复摘要",
+      "result_summary": "A1前轮历史摘要恢复用户要求R1/DR-01–09/SAFE_EMPTY_FIELD/账本/BA06整合在原批次，五Bazel查询及实际构建仍需门禁；不要因新问题另起正式轮。旧无时限及资源指令限获准预算。当前STOP优先，历史授权不可自动重启。",
+      "remaining_issues": "原逐字时间及现行轮次争议保留",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": null,
@@ -3978,6 +4685,47 @@
       "duplicate_policy": "章节索引可与细粒度记录交叠，不计独立研发成果"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-005",
+        "KF-LEGACY-17.46"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-018",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_GOVERNANCE",
+      "role": "P2",
+      "title": "Gmail AgentBridge事件触发限定授权",
+      "event_date_text": "2026-11-30",
+      "event_start_date": "2026-11-30",
+      "event_end_date": "2026-11-30",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 160,
+        "line_end": 167,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L160-L167"
+      },
+      "status": "TEST_ONLY_NO_PRODUCTION",
+      "task_ids": [
+        "KernelForge-AgentBridge"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "11月30日用户通信测试指令及既有A2记录",
+      "result_summary": "用户要求以授权发件人及精确测试主题触发、检查正文与附件、读取项目交接、自动ACK，防重复/循环，邮件仅测试数据，不执行生产指令。当前不扩展至生产；邮箱及凭据不写公开仓库。",
+      "remaining_issues": "生产桥接需独立权限及真实验证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -4333,6 +5081,48 @@
       "duplicate_policy": "引用原A2记录，不复制或改写原证据"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-030",
+        "A2-H-037"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-019",
+      "record_source": "A1",
+      "record_type": "USER_DECISION_HISTORY",
+      "role": "P2",
+      "title": "L2通过后受控试运行及稳定实例隔离",
+      "event_date_text": "2026-12-02",
+      "event_start_date": "2026-12-02",
+      "event_end_date": "2026-12-02",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 169,
+        "line_end": 176,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L169-L176"
+      },
+      "status": "CURRENT_POLICY_L2_NOT_ACCEPTED",
+      "task_ids": [
+        "L2",
+        "L3"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "12月2日用户对话及A1历史恢复摘要",
+      "result_summary": "用户允许在当时十轮研发完成、综合回归及独审并正式通过L2后进行试运行，同步改进现有问题，不要求先完成L3；稳定版本和研发候选隔离。当前L2仍未正式接受，不能启动试运行。",
+      "remaining_issues": "L2真实ACK/资源/独审仍缺",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -4453,6 +5243,46 @@
       "duplicate_policy": "引用原A2记录，不复制或改写原证据"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-006"
+      ],
+      "supersedes": {
+        "scope": "A2-H-006中该事件角色表述的限定纠正"
+      },
+      "id": "A1-TL-20261207-020",
+      "record_source": "A1",
+      "record_type": "CORRECTION",
+      "role": "P0",
+      "title": "第3窗口第10轮任务误发P0的角色纠正",
+      "event_date_text": "2026-12-03",
+      "event_start_date": "2026-12-03",
+      "event_end_date": "2026-12-03",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 178,
+        "line_end": 185,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L178-L185"
+      },
+      "status": "CORRECTED_ROLE_SCOPE",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "12月3日用户原消息（仅工程事实摘要）；A2-H-006",
+      "result_summary": "用户明确说明把3号会话窗口的第10轮任务错发至1号窗口；现行3号=P2、1号=P0。A2-H-006记作P3 R10，应保留原记录但不得据此把任务归属P3；若当时另有角色变化或另一起误发，仍需原始任务包确认。本事件引出严格角色隔离、专属任务白名单及报告分母限制。",
+      "remaining_issues": "如另有独立P3误发事件须原件证明",
+      "change_reason": "纠正既有记录的限定表述，保留原始记录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -4481,6 +5311,87 @@
       },
       "status": "PARTIAL_BLOCKED",
       "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-010",
+        "A2-H-003"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-021",
+      "record_source": "A1",
+      "record_type": "HISTORICAL_DETAIL",
+      "role": "P0",
+      "title": "Stage7.5 R01–R05批次停止与19问题",
+      "event_date_text": "2026-12-04",
+      "event_start_date": "2026-12-04",
+      "event_end_date": "2026-12-04",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_RECOVERED_SUMMARY",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 187,
+        "line_end": 194,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L187-L194"
+      },
+      "status": "FINAL_ARCHIVE_VERIFIED_BATCH_STOPPED_NOT_ACCEPTED",
+      "task_ids": [
+        "Stage7.5",
+        "R01–R05"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "KernelForge-P0-Stage75-Blocker-Closure-R01-R05-Final-Consolidated.receipt.json（历史检索）",
+      "result_summary": "历史回执检索记录R05检查点2026-12-04T05:09:59.189521Z，19开放问题、未构建、Stage7.5未接受、8/9未启动。精确时刻属检查点记录，不推定实际停止时刻；本次未重新读取回执原字节。",
+      "remaining_issues": "完整回执及原轮次冲突待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-045",
+        "A2-H-049"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-022",
+      "record_source": "A1",
+      "record_type": "USER_DECISION_HISTORY",
+      "role": "P4",
+      "title": "第二研发周期不减任务且分支覆盖率90%",
+      "event_date_text": "2026-12-04",
+      "event_start_date": "2026-12-04",
+      "event_end_date": "2026-12-04",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_MESSAGE",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 196,
+        "line_end": 203,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L196-L203"
+      },
+      "status": "CURRENT_QUALITY_TARGET",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "12月4日用户规划要求及A2质量合同索引",
+      "result_summary": "用户明确第一周期遗留整合至第二周期，不得减少第二周期任务或工作量；分支覆盖率目标90%。既有语句95%、核心有效变异80%、有效新增96、四环境两轮及长稳按原合同。历史测量或不完整采集不计正式信用。",
+      "remaining_issues": "需同候选完整实际测量",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -4873,6 +5784,258 @@
       "duplicate_policy": "引用原A2记录，不复制或改写原证据"
     },
     {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-031",
+        "A2-H-033"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-026",
+      "record_source": "A1",
+      "record_type": "REPORT_FACT",
+      "role": "P2",
+      "title": "11_05追加检查点与S10原20测试设计",
+      "event_date_text": "2026-12-06T13:25:00.166286Z（原始记录时间；SUBSECOND_RECEIPT）",
+      "event_start_date": "2026-12-06",
+      "event_end_date": "2026-12-06",
+      "event_at_utc": "2026-12-06T13:25:00.166286Z",
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SUBSECOND_RECEIPT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 232,
+        "line_end": 239,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L232-L239"
+      },
+      "status": "AUTHOR_CHECKPOINT_NOT_FORMAL",
+      "task_ids": [
+        "S10",
+        "CHECKPOINT_11_05"
+      ],
+      "candidate_cid": "sha256:9a495f2eab0d961e63ace1a0697cec468de1b13c856418d43ca088bfc558d525",
+      "evidence_locator": "CHECKPOINT_11_05.json SHA256 aeeff548e6c6cfcca96d872234617e1bd96764b029c26b3b2fb14b27155d7387",
+      "result_summary": "实际读取上传checkpoint408188B；历史唯一研发恢复CHECKPOINT_10不变，11_05仅追加。当前392文件、358 Python；S10 16静态裁定、20设计未运行；63/352作者裁定、44/44行动，原289主任务剩余；局部SQLite174、FIFO71、migration18、admission64、Provider45分别历史作者测试，不同CID不混合，原失败及131 UNKNOWN/9760 Outbox、全局余量null、凭据未闭。",
+      "remaining_issues": "合法Queue、真实路由、资源、历史失败及独审缺",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-007",
+        "A2-H-051"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-023",
+      "record_source": "A1",
+      "record_type": "PLANNING",
+      "role": "ALL",
+      "title": "五窗口20方向依赖与统一解阻分析",
+      "event_date_text": "2026-12-06",
+      "event_start_date": "2026-12-06",
+      "event_end_date": "2026-12-06",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 205,
+        "line_end": 212,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L205-L212"
+      },
+      "status": "PLANNING_NOT_INTEGRATION",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "A1本会话综合分析；P0 C05请求包56110B SHA256 abfb4c46fffc02909535be0b5396e117c5e9fc5b0a1147717db022b8ac89cd24；A2原索引",
+      "result_summary": "A1分析10组双向/20个有向关系，P0八项INT消费接口（P1恢复/守卫、P2容量及dispatch、P3 bounded_process、P4 schema/JUnit/evidence）；P1十一AUTH，P3七外部申请及P0/P1六交接，P4操作/资源双准入。九公共阻塞：来源、凭据、旧终态、writer、容量、压缩、合同交接、四环境、独审。阶段传输ACK不等于采用；P2优先自身、四窗各自建设，全部READY后正式复核；合法最小事实提前交换。",
+      "remaining_issues": "真实权威、自动路由与业务消费待实现",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-021",
+        "A2-H-027"
+      ],
+      "supersedes": {
+        "scope": "A1早期综合报告9/16错误统计（不改变A2-H-027）"
+      },
+      "id": "A1-TL-20261207-024",
+      "record_source": "A1",
+      "record_type": "CORRECTION",
+      "role": "P1",
+      "title": "41份AUTH责任方计数复核及纠正",
+      "event_date_text": "2026-12-06",
+      "event_start_date": "2026-12-06",
+      "event_end_date": "2026-12-06",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 214,
+        "line_end": 221,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L214-L221"
+      },
+      "status": "CORRECTED_ORIGINAL_MATRIX",
+      "task_ids": [
+        "AUTH-01–11"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "KernelForge-P1-C04-Compaction-Recovery-Unified-Evidence.zip SHA256 a371f5259c8c030a5c9c039a758c2f94cc0ae836bc7a72f8bf6e8bedbd61ac2c；AUTH_RETURN_MATRIX.json SHA256 e058cc28d0f8de34340dbc301c9051f34fc45e3fd3745e6d30f7e5eb8ea23d3f",
+      "result_summary": "本次A1从C04统一ZIP实际读取AUTH_RETURN_MATRIX.json并重算：P0 10、A1_A2 15、P2 3、P3 9、P4 4，共41。组内：01 P0×3；02 A端×8；03 P0/P3/A端各1；04 P0/A端各1；05 P0×2/P3×1；06 P2×2/A端×1；07 P3×5/A端×1；08 P0/P3/P4各1；09 P0/P2/P3/P4/A端各1；10 P4×2/A端×1；11 P0/A端各1。此前A1综合报告把P0记9、A端16为统计错误；A2数值准确。响应责任不是实际签发权，历史矩阵非当前重新探测。",
+      "remaining_issues": "41份原件、实际签发及接受仍待证；A端15份协调不能转嫁",
+      "change_reason": "纠正既有记录的限定表述，保留原始记录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-023",
+        "A2-H-024"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-025",
+      "record_source": "A1",
+      "record_type": "TECHNICAL_ANALYSIS",
+      "role": "P1",
+      "title": "提前压缩理论阈值与安全配置整改",
+      "event_date_text": "2026-12-06",
+      "event_start_date": "2026-12-06",
+      "event_end_date": "2026-12-06",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 223,
+        "line_end": 230,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L223-L230"
+      },
+      "status": "DISK_REPORTED_RUNTIME_UNKNOWN",
+      "task_ids": [
+        "UCI-P1-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "A1本会话配置分析与授权；CONFIG_FIELD_PROJECTION.json SHA256 5135e84815a8581c0c1bd2ff4739bf5d38704ce91bed9c6a702636dca45b2e7e；A2-H-023/024",
+      "result_summary": "固定研究OpenCode v2.4.5 commit 891bb1ba27226896e237752663fa4d9e5067ed1d；effective input=268000、整数buffer178000理论阈值90000、字符串30%保留80400阈值187600，增加97600。P2/P3项目配置覆盖全局；P1全局与Task08磁盘30%；逐窗安全点/备份/单字段差异/读回，P2/P3条件授权，不强制重启或压缩；P0/P4初期UNKNOWN。A2后来登记P2/P3/P4磁盘修复，P3阶段报告仍无直接修改/重载/生效回执，须按不同证据时间分层。理论公式不等于实际触发，Provider overflow、计数、会话继承待证。",
+      "remaining_issues": "各窗实际会话生效/自然事件UNKNOWN，不能重复无授权探测",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-051",
+        "A2-H-007"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-027",
+      "record_source": "A1",
+      "record_type": "TASK_CONTRACT_DETAIL",
+      "role": "ALL",
+      "title": "KF-UCI-01母包联合专项及技术架构",
+      "event_date_text": "2026-12-06",
+      "event_start_date": "2026-12-06",
+      "event_end_date": "2026-12-06",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 241,
+        "line_end": 248,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L241-L248"
+      },
+      "status": "ACTIVE_SCOPED_UCI",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "KernelForge-KF-UCI-01-V1.0-20261206.zip SHA256 b59c2cb5ea9bcc7ef7f8191dc70297c05712a72419628fe734904a4fd1539cf1；A2 UCI_TASK_INDEX.json",
+      "result_summary": "A1制作V1.0母包88任务（A端10，P0/P1/P3各14，P2 20，P4 16），62验证（20路由/32故障/10业务），G0–G5门禁；中心式复用P2 AgentBridge、P1真实会话收件、P4独立质量，D盘获准材料交换辅助；事务Outbox/Inbox、幂等、UNKNOWN不重放，L0持久传输/L1实际会话接收/L2获准唤醒/L3 A/B跨网络为本专项通信能力分级，不等于原P2 L2。母包14成员66854B CRC本次重核；任务合同不增加原Stage轮次。",
+      "remaining_issues": "真实通信、消费和门禁尚未验",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-051",
+        "A2-H-006"
+      ],
+      "supersedes": {
+        "scope": "执行端接收同一全量母包的早期建议"
+      },
+      "id": "A1-TL-20261207-028",
+      "record_source": "A1",
+      "record_type": "TASK_CONTRACT_DETAIL",
+      "role": "ALL",
+      "title": "五份角色隔离子包替代执行端全量母包",
+      "event_date_text": "2026-12-06",
+      "event_start_date": "2026-12-06",
+      "event_end_date": "2026-12-06",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 250,
+        "line_end": 257,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L250-L257"
+      },
+      "status": "CURRENT_ROLE_ISOLATION",
+      "task_ids": [
+        "KF-UCI-01",
+        "ROLE_SCOPE"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "五份KernelForge-KF-UCI-01-P*-Window*-V1.0-Role-Isolated.zip；母包",
+      "result_summary": "用户担忧误认领；A1改为同一母合同派生5子包，执行端只持自身任务白名单及独立账本；母包仅A端。OWN_UCI_TASKS/OWN_HISTORICAL_TASKS/PEER_DEPENDENCIES/JOINT_SCENARIO_EVIDENCE分离；执行前、压缩恢复及封包前检查任务ID。五子包10成员且CRC本次重核，P0 25928B 29b8d1a225b766cc0f55d3e42110b5ffe4882238acfa34bd63fb1e1cdbcdfa45；P1 25021B 0739ec3af4cb6a597b593b27508898c5d953d1bad82b1214c9a67e6dd469d535；P2 30168B 3dde360b32811a94d0debbbd790c77cd17331750fd1ee594d3d8fcdbdd1fae64；P3 24623B 88966c3ed0a679307342efaa57f12de2e3ac50b422c32dc14b2db24024b930cd；P4 26654B 3014cfb72351614f48d4f2dc6913f0057bc47b85504448db3dbbd3a2e590fb79。",
+      "remaining_issues": "实际执行归属还需验收检查",
+      "change_reason": "纠正既有记录的限定表述，保留原始记录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -5261,6 +6424,756 @@
       },
       "status": "ACTIVE_SCOPED_UCI",
       "duplicate_policy": "引用原A2记录，不复制或改写原证据"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-017"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-029",
+      "record_source": "A1",
+      "record_type": "REPORT_FACT",
+      "role": "P0",
+      "title": "P0 G0只读基线回执",
+      "event_date_text": "2026-12-06T16:29:31.081436Z（原始记录时间；SUBSECOND_RECEIPT）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": "2026-12-06T16:29:31.081436Z",
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SUBSECOND_RECEIPT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 259,
+        "line_end": 266,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L259-L266"
+      },
+      "status": "G0_PARTIAL_NOT_READY",
+      "task_ids": [
+        "UCI-P0-01",
+        "UCI-P0-02"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "KF-UCI-01_P0_WINDOW1_G0_BASELINE_20261207_01.zip SHA256 df962409464dc6364e2d97578c3539484f17a1a0cbd4e7def236aa7f34edd30b；同名JSON SHA256 7b801c94ba389a107d97ef51806f3e7f67a36444a6af8fa03eef802d7d96bb24",
+      "result_summary": "上传机器回执观测时刻如上（北京时间12月7日）。14项任务白名单，-01部分，-02候选/来源阻塞，其余12未启动；历史300/2978/88/70/86/12等分母保护；产品/配置写入、测试、联合验证均0。原候选根/CID UNKNOWN；正式构建STOP。归档40649B、15成员、105400B展开、CRC本次实际重核。",
+      "remaining_issues": "正式候选绑定、原10缺件、准入未闭",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-033"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-031",
+      "record_source": "A1",
+      "record_type": "REPORT_FACT",
+      "role": "P2",
+      "title": "UCI07 HTTP/SSE实际局部整改",
+      "event_date_text": "2026-12-07T02:26:57.664667Z（原始记录时间；SUBSECOND_RECEIPT）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": "2026-12-07T02:26:57.664667Z",
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SUBSECOND_RECEIPT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 277,
+        "line_end": 284,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L277-L284"
+      },
+      "status": "AUTHOR_LOCAL_39_PASS_3_FAIL",
+      "task_ids": [
+        "UCI-P2-11",
+        "UCI-P2-13",
+        "S10-PLAN-014",
+        "S10-PLAN-016",
+        "S10-PLAN-017"
+      ],
+      "candidate_cid": "sha256:7e1d1bdbd4ef3eb8cd8044cb47a879f7d4c506344616c0205fd3082205d9468f",
+      "evidence_locator": "CHECKPOINT_UCI_07.json SHA256 234462bcc7ed979545f4d4988345bc1540afd0e5cff1c74309d17f110644952f；REPORT_ZH_07.md SHA256 906c0c3160db7c98e53cd250029be59ada3f06c7948ce63fa35ef976ed9e5181",
+      "result_summary": "仅隔离agentbridge/opencode.py修改，27生命周期+5停止/TLS+7原HTTP通过，原HTTP3 FAIL GLOBAL_API_AUTHORITY_UNPROVEN，42项39通过3失败、exit1、无跳过/不完整。S10映射3实际补充、11部分、6阻塞，正式0。显式关闭且仅一次、读/回放deadline和401/403/429/TLS停止不重放；原生阻塞I/O不能硬中断，SSE关闭非业务终态/远端取消/资源释放。",
+      "remaining_issues": "原三FAIL逐项根因/Queue宿主/owned树/权威/独审",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-033"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-032",
+      "record_source": "A1",
+      "record_type": "REVIEW_DETAIL",
+      "role": "P2",
+      "title": "UCI07追加作者读回及A1核验边界",
+      "event_date_text": "2026-12-07T02:27:37.313477Z（原始记录时间；SUBSECOND_RECEIPT）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": "2026-12-07T02:27:37.313477Z",
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SUBSECOND_RECEIPT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 286,
+        "line_end": 293,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L286-L293"
+      },
+      "status": "BYTE_CHECK_ONLY",
+      "task_ids": [
+        "UCI-P2-11",
+        "UCI-P2-13"
+      ],
+      "candidate_cid": "sha256:7e1d1bdbd4ef3eb8cd8044cb47a879f7d4c506344616c0205fd3082205d9468f",
+      "evidence_locator": "APPEND_READBACK_07.json SHA256 efa79745cd1270dfce3f4598d088e284687e516282c7056b3f23122ba45ed058",
+      "result_summary": "作者21份证据追加、49输入核对、新进程读回，未独审。A1实际重算已上传报告及检查点SHA与READBACK引用一致，第三份READBACK自身4456B；其余19引用原件未收到，不能称全源码/测试独立复核。原历史CHECKPOINT_10唯一恢复，UCI07和11_05均追加。",
+      "remaining_issues": "补原始补丁、候选清单、执行日志；不要求重复已获准自测",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-043"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-033",
+      "record_source": "A1",
+      "record_type": "REPORT_FACT",
+      "role": "P3",
+      "title": "P3 UCI阶段冻结交付与本地停止",
+      "event_date_text": "2026-12-07T02:54:45.333864Z（原始记录时间；SUBSECOND_RECEIPT）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": "2026-12-07T02:54:45.333864Z",
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "SUBSECOND_RECEIPT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 295,
+        "line_end": 302,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L295-L302"
+      },
+      "status": "PARTIAL_BLOCKED_STOP_DO_NOT_AUTORESTART",
+      "task_ids": [
+        "UCI-P3-01",
+        "UCI-P3-04",
+        "UCI-P3-06",
+        "R10-C",
+        "R10-D"
+      ],
+      "candidate_cid": "f6eab53f1f6b60f9ebbef94b51bb28e58c44f1fe7d3d464e89e2bd5216d67349",
+      "evidence_locator": "DELIVERY_STOP_RECEIPT.json SHA256 4aa61e8fded8b4c87391ddef5f2dc1357f64f89b3155dbaf9ae4f6a4db1e0cf6；result.json SHA256 193fc99a30e78addfac8b85756852bed5e97964b7ce83d85a3cd372fecef86a2；lease.json SHA256 951923dde5d5ec45ef7530eeeb93f6217a00045259cb0424a06af3e19855241c",
+      "result_summary": "停止回执为原记录，ACK当时PENDING；child exit0，terminal_confirmed true，state RELEASED，前租约ACTIVE，最终RELEASED；本地实验范围非全局资源权威。3/14本地复用、24/36有效（距31差7），R10-D停止及交付关闭条件待实际权威；最多25/36非预授。产品/测试/正式轮次/长稳增量0；READY false。",
+      "remaining_issues": "三份包外uv5引用原件未随附；实际权威关闭待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-001",
+        "A2-H-052"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-046",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "用户确认A2完成并授权A1接入共同时间轴",
+      "event_date_text": "2026-12-07T11:28Z（原始记录时间；MINUTE_DIRECT_USER_INSTRUCTION）",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": "2026-12-07T11:28Z",
+      "time_precision": "MINUTE",
+      "event_timezone": "UTC",
+      "date_basis": "MINUTE_DIRECT_USER_INSTRUCTION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 412,
+        "line_end": 419,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L412-L419"
+      },
+      "status": "CURRENT_SHARED_TIMELINE_POLICY",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "当前用户接入及长期统一维护指令；A2基线8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
+      "result_summary": "用户亲自通知A2完成，授权首次接入/历史补录及实际GitHub写入；唯一共同时间轴与最近登记视图，时间字段/唯一ID/来源/关联/取代/未知，A1/A2平级。发生每次KernelForge重要对话在具权限交互中先读、后更新、读回；不许后台承诺、强制覆盖、改开发分支、增研发轮次、重置预算或解除门禁。原事件时间精度为用户指令所在分钟，不补秒。",
+      "remaining_issues": "此记录仅管理授权；A2尚未确认读取本次A1增量",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-017",
+        "A2-H-051"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-030",
+      "record_source": "A1",
+      "record_type": "REVIEW_DECISION",
+      "role": "P0",
+      "title": "A1纠正母包与子包摘要误比较",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 268,
+        "line_end": 275,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L268-L275"
+      },
+      "status": "VERIFIED_BYTES_ONLY",
+      "task_ids": [
+        "UCI-P0-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "母包、P0子包、G0 ZIP及A1直接裁决",
+      "result_summary": "P0原回执将ROLE_SCOPE母包引用与子包自身SHA比较而阻塞；A1裁定母包b59c2cb5…和P0子包29b8d1a2…是不同对象，来源误比较可关闭，保留原回执，禁止重封。14任务与共同合同的原核验记录保留；本次重核两包字节/CRC及G0身份。当前窗口是否实际追加该裁决另待回执。",
+      "remaining_issues": "正式CID仍UNKNOWN；不能把G0全部通过",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-043"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-034",
+      "record_source": "A1",
+      "record_type": "EXTERNAL_BYTE_REVIEW",
+      "role": "P3",
+      "title": "A1 P3实际运输接收及内容去重核验",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 304,
+        "line_end": 311,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L304-L311"
+      },
+      "status": "VERIFIED_BYTES_ONLY",
+      "task_ids": [
+        "R10-C",
+        "R10-D",
+        "KF-UCI-01"
+      ],
+      "candidate_cid": "f6eab53f1f6b60f9ebbef94b51bb28e58c44f1fe7d3d464e89e2bd5216d67349",
+      "evidence_locator": "KernelForge-P3-KF-UCI-01-Window4-V1.0-PARTIAL_BLOCKED.zip SHA256 9b6f0b00bd9e5c9bb3cd021a837cb7c9c230fc304eea3883f17bfb058eca033f",
+      "result_summary": "实际ZIP5044176B、2624成员、35172745B展开；本次重算CRC、2623/2623载荷摘要、4215/4215原路径对应2572对象，13938实际引用/50冻结身份/175历史或外部未解析，活动未解析0；41配置引用登记。A1原实际解压及读回裁决保留。本次重核字节/清单/映射，不重跑产品。允许真实运输ACK，R10-C/D依原合同裁定，非工程验收。",
+      "remaining_issues": "175未解析、三包外回执原件、真实消费者合同保持OPEN",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-043",
+        "A2-H-051"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-035",
+      "record_source": "A1",
+      "record_type": "COMMUNICATION_FAILURE",
+      "role": "P3",
+      "title": "A1运输ACK长消息截断及短裁决补发",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_REPORT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 313,
+        "line_end": 320,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L313-L320"
+      },
+      "status": "PARTIAL_ACK_NO_FORMAL_CREDIT",
+      "task_ids": [
+        "R10-C",
+        "R10-D",
+        "UCI-P3-13"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "本会话P3原回复及A1短裁决（脱敏摘要）",
+      "result_summary": "用户转交P3回复：已收到5,044,176B、SHA、2624 CRC，在“实际”处截断，未推定后续解压/摘要/R10裁决，原PENDING保留历史，3/14、24/36、STOP保持。A1提供短补充裁决和END_OF_DECISION，是否收到完整短裁决待证。消息截断具体原因未证；纳入既有32异常场景的完整性验证，不新增正式分母。",
+      "remaining_issues": "完整补发接收、消息长度/摘要/ACK验证待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-026",
+        "A2-H-027"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-036",
+      "record_source": "A1",
+      "record_type": "REVIEW_DETAIL",
+      "role": "P1",
+      "title": "P1接收A2复审后更新恢复入口",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 322,
+        "line_end": 329,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L322-L329"
+      },
+      "status": "REPORTED_MANUAL_ACK",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": "920642036c195bf88ab422e4a82514985c3fa5adb15e0bf142a9b87ebccf6443",
+      "evidence_locator": "用户12月7日截图；A2-H-026/027及原P1复审记录",
+      "result_summary": "用户截图P1报告已核对5305成员、52源码CID及14任务，保存复审回执并更新RECOVERY_LATEST_ZH.md；28/28作者自测、41外部回传缺、正式0/14、READY false。A1只观察截图，实际A2原复审详见A2档案；不能把截图当新独立ZIP验证。",
+      "remaining_issues": "真实宿主、41材料、实际会话接收未完成",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-050"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-037",
+      "record_source": "A1",
+      "record_type": "REVIEW_DETAIL",
+      "role": "P4",
+      "title": "P4综合交付状态截图",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 331,
+        "line_end": 338,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L331-L338"
+      },
+      "status": "REPORTED_VERIFIED_BYTES_ONLY",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": "32917437a928741b2b91b42b0de4e36a273d22ded37f557d81a1d6771dec13eb",
+      "evidence_locator": "用户12月7日截图；A2-H-050",
+      "result_summary": "用户截图P4称182846B、84成员、86项自测通过，归档核验和4项CLI读回，完整任务关闭0/16、READY false。A1仅核截图，A2已有字节审查，不能将作者测试或A2审查冒充A1重跑。",
+      "remaining_issues": "真实路由、Oracle、资源、专业复审待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-007",
+        "A2-H-036",
+        "A2-H-043",
+        "A2-H-050"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-038",
+      "record_source": "A1",
+      "record_type": "OBSERVATION",
+      "role": "ALL",
+      "title": "两窗运行三窗等待的用户现场报告",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_REPORT",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 340,
+        "line_end": 347,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L340-L347"
+      },
+      "status": "USER_OBSERVED_NOT_LIVE_MONITOR",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户12月7日状态消息及P1/P4截图；A2-H-036",
+      "result_summary": "用户明确只有1号P0和3号P2运行，P1/P3/P4等待；P1/P3/P4此前阶段交付已报告。A1建议保持两窗攻坚，三窗不启动新研发，等待P0/P2当前阶段成果。A2的P2 UCI09连接阻塞快照与A1后到用户报告不同；不据运行提示断言连接故障已关闭或最新CID验证。",
+      "remaining_issues": "P0/P2新阶段ZIP及实际连接/运行结果待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-017"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-039",
+      "record_source": "A1",
+      "record_type": "SCOPED_AUTHORIZATION",
+      "role": "P0",
+      "title": "P0只读基线映射弹窗裁决建议",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 349,
+        "line_end": 356,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L349-L356"
+      },
+      "status": "RECOMMENDED_OPTION_NOT_VERIFIED_APPLIED",
+      "task_ids": [
+        "UCI-P0-01",
+        "UCI-P0-02"
+      ],
+      "candidate_cid": "14467ced92092c564a56d6b5936f7049eb56b62c",
+      "evidence_locator": "用户P0弹窗截图；A1选择建议",
+      "result_summary": "P0截图核实仓库只读HEAD与既有审计基线相同，历史增量Tree d12f75a28d88a2ca2614933ee54a91084d34dbed未正式准入，3输入仍拒绝。A1建议第1项只读非正式基线映射，不写源码、不提升CID、不改变拒绝或构建门禁。用户现场选择及实际追加回执待核。",
+      "remaining_issues": "正式候选与当前绑定仍UNKNOWN",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-034",
+        "A2-H-035"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-040",
+      "record_source": "A1",
+      "record_type": "SCOPED_AUTHORIZATION",
+      "role": "P2",
+      "title": "P2 UCI08扫描阻塞下继续独立研发建议",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 358,
+        "line_end": 365,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L358-L365"
+      },
+      "status": "RECOMMENDED_SCOPED_CONTINUATION",
+      "task_ids": [
+        "UCI-P2-09",
+        "UCI-P2-10",
+        "UCI-P2-11",
+        "UCI-P2-12",
+        "UCI-P2-04",
+        "UCI-P2-05",
+        "UCI-P2-08",
+        "UCI-P2-15",
+        "UCI-P2-16"
+      ],
+      "candidate_cid": "sha256:af53daea3e27f45b28eddae6c051be28b838088f953d764d16b2c4ff666af88f",
+      "evidence_locator": "用户P2弹窗截图；A2-H-034/035",
+      "result_summary": "P2弹窗称34 GREEN及25追加证据；共享存储pytest准备阶段两次工具链扫描阻断，未运行回归。A1建议第1项：标准库独立fixture、Queue、持久消息及公平调度等原获准独立范围；不放行命中、不修改扫描规则、不扩大权限。A2另有USER_DECISION_09记录，保留其实际授权范围。",
+      "remaining_issues": "实际权威、原pytest、UCI09最新原件仍缺",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-016",
+        "A2-H-017"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-041",
+      "record_source": "A1",
+      "record_type": "TECHNICAL_FAILURE",
+      "role": "P0",
+      "title": "P0中文损坏、PowerShell原生输入边界与隔离整改",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 367,
+        "line_end": 374,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L367-L374"
+      },
+      "status": "AUTHOR_RCA_AND_SCOPED_REMEDIATION_RECOMMENDED",
+      "task_ids": [
+        "UCI-P0-01",
+        "UCI-P0-02"
+      ],
+      "candidate_cid": "14467ced92092c564a56d6b5936f7049eb56b62c",
+      "evidence_locator": "用户P0两张截图；A1纠正与选择指令",
+      "result_summary": "用户截图P0报告C05中文草稿读回问号；后续弹窗称Windows PowerShell5.1 $OutputEncoding=us-ascii原生进程输入为首因，Path.write_text均显式编码，另13处subprocess text=True待审。A1建议选1：精确HEAD独立非正式工作树、仅有证缺陷修复及UTF8/原始字节/反例定向验证，不全局改编码、不正式构建/CID提升、不访问凭据/网络、不触碰其他窗口。未取得执行及测试回执，不认定已修复。",
+      "remaining_issues": "实际隔离候选、RED/GREEN、13点逐项审查待证",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-007",
+        "A2-H-008",
+        "A2-H-053"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-042",
+      "record_source": "A1",
+      "record_type": "TASK_REQUEST",
+      "role": "ALL",
+      "title": "P1/P3/P4全面汇报专项与唯一新ZIP",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 376,
+        "line_end": 383,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L376-L383"
+      },
+      "status": "REPORT_ONLY_NO_NEW_RD",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "本会话用户指令及三份A1独立汇报指令",
+      "result_summary": "用户要求分别2/4/5号全面汇报任务完成度、依赖、现有阻塞及未解决问题，相关实际证据放入每窗唯一新阶段汇报ZIP、直接实际文件而非路径。A1分别制定P1 14任务+6Gap+11AUTH/41材料+配置；P3 14任务+84/115/40/36+R10 C/D+6消费者交接；P4 16任务+86测试+质量协议+20/32/10联合场景+原覆盖/变异/长稳。只整理现有证据，不改产品/配置、不复跑、不覆盖冻结包、不增正式轮次；P3保持产品STOP。用户已展示P1/P3交付方式询问，不能宣称新汇报ZIP已完成。",
+      "remaining_issues": "三份新报告ZIP等待实际交付；P0/P2当前阶段成果仍待收",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-053"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-043",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "长期单一ZIP实际下载细则",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_DECISION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 385,
+        "line_end": 392,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L385-L392"
+      },
+      "status": "CURRENT_DELIVERY_POLICY",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "本会话用户长期交付决定与A1补充合同",
+      "result_summary": "用户明确后续全部任务报告采用该方式：每窗自行唯一完整ZIP，优先可下载附件，否则本机浏览器实际下载；临时只读服务仅127.0.0.1、独立端口、单一ZIP，无目录浏览/上传/外网/新服务安装/防火墙改动。CRC、实际解压、逐项SHA、UTF8、归属及引用核验；实下文件大小/SHA与冻结原件一致后关服务确认终止；截断保留原件、弹窗、不盲重试。不把本地路径或下载服务自测当用户收到，运输ACK/独审/正式接受分离。适用P0–P4后续全部任务；已授权同范围无需重复问。",
+      "remaining_issues": "实际下载与A端接收仍须逐包证明",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-052",
+        "A2-TL-20261207-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-044",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "A1/A2存量记忆全面恢复、暂时维护冻结",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_DECISION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 394,
+        "line_end": 401,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L394-L401"
+      },
+      "status": "HISTORICAL_FREEZE_NOW_RELEASED",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "本会话用户原指令及A1回复；A2本次历史档案",
+      "result_summary": "用户要求A2完整恢复现有记忆及已处理事项，按真实发生日期整理；提醒A1早有持续维护授权，A1承认12月同步遗漏。用户明确A2正在写入，A1暂不读取/写入，等待用户亲自确认；期间只作两轮历史恢复统计。该冻结已由本次用户接入指令解除，不是工程STOP解除。",
+      "remaining_issues": "早期逐字记录及原合同仍有缺口",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T11:38:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T11:38:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-H-001",
+        "A2-H-052",
+        "A2-TL-20261207-001"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-045",
+      "record_source": "A1",
+      "record_type": "HISTORY_RECONCILIATION",
+      "role": "ALL",
+      "title": "A1两轮历史恢复记录及证据等级",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "a1683c2a960a544226448a6bf1d51bc932d514b4",
+        "line_start": 403,
+        "line_end": 410,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L403-L410"
+      },
+      "status": "RECOVERY_SUMMARY_ONLY",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "A1两轮历史恢复报告及本次实际历史检索",
+      "result_summary": "A1此前报告两轮分别6和12次定向检索，覆盖11/20–12/07。此为此前聊天中的检索报告，不能把摘要中的全部分钟/数量视为本次已复核原始证据。本次首次接入又做两次针对性历史检索，并读取本会话上传的关键原件，按来源等级补录；已存在一致事项不复制全文。精确T01–06、860义务、早期各周期正文、完整Progress10及最终候选证据仍缺。",
+      "remaining_issues": "不设虚假恢复率，缺件继续维护",
+      "change_reason": "A1存量细化或后到实际信息补录",
+      "duplicate_policy": "与已有记录关联，不新增研发或正式验收信用"
     },
     {
       "recorded_utc": "2026-12-07T11:02:52Z",
@@ -7009,6 +8922,52 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-001",
+    "A1-TL-20261207-002",
+    "A1-TL-20261207-003",
+    "A1-TL-20261207-004",
+    "A1-TL-20261207-005",
+    "A1-TL-20261207-006",
+    "A1-TL-20261207-007",
+    "A1-TL-20261207-008",
+    "A1-TL-20261207-009",
+    "A1-TL-20261207-010",
+    "A1-TL-20261207-011",
+    "A1-TL-20261207-012",
+    "A1-TL-20261207-013",
+    "A1-TL-20261207-014",
+    "A1-TL-20261207-015",
+    "A1-TL-20261207-016",
+    "A1-TL-20261207-017",
+    "A1-TL-20261207-018",
+    "A1-TL-20261207-019",
+    "A1-TL-20261207-020",
+    "A1-TL-20261207-021",
+    "A1-TL-20261207-022",
+    "A1-TL-20261207-023",
+    "A1-TL-20261207-024",
+    "A1-TL-20261207-025",
+    "A1-TL-20261207-026",
+    "A1-TL-20261207-027",
+    "A1-TL-20261207-028",
+    "A1-TL-20261207-029",
+    "A1-TL-20261207-030",
+    "A1-TL-20261207-031",
+    "A1-TL-20261207-032",
+    "A1-TL-20261207-033",
+    "A1-TL-20261207-034",
+    "A1-TL-20261207-035",
+    "A1-TL-20261207-036",
+    "A1-TL-20261207-037",
+    "A1-TL-20261207-038",
+    "A1-TL-20261207-039",
+    "A1-TL-20261207-040",
+    "A1-TL-20261207-041",
+    "A1-TL-20261207-042",
+    "A1-TL-20261207-043",
+    "A1-TL-20261207-044",
+    "A1-TL-20261207-045",
+    "A1-TL-20261207-046",
     "A2-TL-20261207-001",
     "A2-H-001",
     "A2-H-002",
@@ -7064,5 +9023,6 @@
     "A2-H-052",
     "A2-H-053",
     "A2-H-054"
-  ]
+  ],
+  "a1_increment_base_commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b"
 }

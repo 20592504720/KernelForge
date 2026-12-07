@@ -4,9 +4,11 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 209 条来源索引记录（172 条有事件日期或原章节日期、37 条日期不确定）。覆盖原总账 131 个编号章节、§10 8 条变更、15 条明确日期或时刻摘录、A2原54条及本次1条。章节与细粒度来源可能重叠，不等于独立研发事件数量或验收信用。原文保留。
+共 255 条来源索引记录（218 条有事件日期或原章节日期、37 条日期不确定）。原A2基线209条全部保留，新增A1细化/裁决/管理记录 46 条；索引可能重叠，不等于独立研发事件或验收信用。原文保留。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
+
+本次A1增量登记 2026-12-07T11:38:42Z；以 [A2基线提交](/20592504720/KernelForge/commit/8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b) 对账，详情见 [A1首次接入原始来源档案](../a1/20261207/INITIAL_RECONCILIATION_ZH.md)。新增记录中的历史摘要、作者回执及实际用户决定分别标注。
 
 ## 2026-11-20
 
@@ -17,34 +19,52 @@
 | 2026-11-20—2026-11-30（区间） | A2 · ALL | [A2-H-001](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L7-L19) 项目建立与历史恢复入口 | 2026-12-07T11:02:52Z |
 | 2026-11-20（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E01](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L226) 2026-11-20：建立 GKI/Vendor 双适配及增强内核规划，随后扩展工具链、版本锁、安全补丁及设备支持。 | 未知 |
 
+
 ## 2026-11-21
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-11-21T07:06:43Z（SECOND，SECOND_HISTORICAL_NOTIFICATION） | A1 · ALL | [A1-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L43-L50) 早期Windows双解释器CI失败记录 | 2026-12-07T11:38:42Z |
+| 2026-11-21T10:16:43Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L25-L32) Stage4.5最新SUSFS真实源码补丁冲突 | 2026-12-07T11:38:42Z |
+| 2026-11-21T10:45:36Z（SECOND，SECOND_HISTORICAL_NOTIFICATION） | A1 · ALL | [A1-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L52-L59) 真实源码八组合历史失败 | 2026-12-07T11:38:42Z |
+| 2026-11-21（日期，DATE_RECOVERED_SUMMARY） | A1 · ALL | [A1-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L7-L14) Stage2源码检出与双适配强化 | 2026-12-07T11:38:42Z |
+| 2026-11-21（日期，DATE_RECOVERED_SUMMARY） | A1 · ALL | [A1-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L16-L23) Stage3 Toolchain Manager历史通过81项 | 2026-12-07T11:38:42Z |
+| 2026-11-21（日期，DATE_RECOVERED_SUMMARY） | A1 · ALL | [A1-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L34-L41) Stage4.6迁移与真实源码CI | 2026-12-07T11:38:42Z |
 | 2026-11-21（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E02](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L227) 2026-11-21：Stage4.6 后保护 E 盘工程、main、PR #1；保留已测试/未测试界线，增量交接。 | 未知 |
+
 
 ## 2026-11-22
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-11-22T00:43:30Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L61-L68) Stage5第二轮定向与真实构建边界 | 2026-12-07T11:38:42Z |
+| 2026-11-22T02:09:51Z（SECOND，SECOND_HISTORICAL_NOTIFICATION） | A1 · ALL | [A1-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L70-L77) SM8750源码锁同步历史失败 | 2026-12-07T11:38:42Z |
 | 2026-11-22（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E03](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L228) 2026-11-22：长任务至少10分钟轮询、节省额度、复用已通过 CI；重型任务安全边界。 | 未知 |
+
 
 ## 2026-11-23
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-11-22T16:04:46Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L79-L86) OnePlus13源码35/35历史同步恢复 | 2026-12-07T11:38:42Z |
+| 2026-11-23T12:38:20Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L88-L95) Stage6.3缺失链接第一轮分类 | 2026-12-07T11:38:42Z |
 | 2026-11-23T12:43:00Z 至 2026-11-23T12:45:00Z（分钟区间） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-1-03](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L310) Antigravity GitHub接入优先（原文12:43–12:45 UTC） | 未知 |
+| 2026-11-23T12:51:52Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L97-L104) Stage6.3链接分类历史差异 | 2026-12-07T11:38:42Z |
+| 2026-11-23T13:02:30Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L106-L113) Stage6.4固定ACK6.1组合验收历史 | 2026-12-07T11:38:42Z |
 | 2026-11-23—2026-11-29（区间） | A2 · ALL | [A2-H-002](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L20-L32) 功能与发布范围 | 2026-12-07T11:02:52Z |
 | 2026-11-23（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E04](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L229) 2026-11-23：接受 Stage5 限定范围结果，不重复验收；Stage6 能完成的先做，其余交本地执行端；Stage7.4 保留失败与设备门禁；7.5 后续交 Antigravity、单轮单模型、首次权限验收。 | 未知 |
+
 
 ## 2026-11-24
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
 | 2026-11-24T12:21:41.000Z（SECOND） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-1-04](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L311) 历史一次性main README中文化许可 | 未知 |
+| 2026-11-24（日期，DATE_RECOVERED_SUMMARY） | A1 · ALL | [A1-TL-20261207-013](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L115-L122) Stage7.4本地资源门禁修复及全回归要求 | 2026-12-07T11:38:42Z |
 | 2026-11-24（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E05](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L230) 2026-11-24：Stage8 精简至 S01–S10、其他 D01–D14 暂缓；新增构建时间自定义默认当前实际时间；安全加固与 Stage1–7.4 全量回归、最终安全报告之后中文化，后续项目主页默认中文。 | 未知 |
 | 2026-11-24—2026-11-27（区间） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E06](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L231) 2026-11-24 至 27：要求全面代码、漏洞和语法检查，逐轮安全整改、全量回归，不以局部检查代替；T09 收尾，保留历史失败。性能复审以真实证据为准。 | 未知 |
 | 2026-11-24（日期） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-3-1-01](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L121) Stage1–7.4历史四环境与云端安全验收 | 未知 |
+
 
 ## 2026-11-25
 
@@ -52,17 +72,21 @@
 |---|---|---|---|
 | 2026-11-25（日期） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-2-01](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L317) Stage7.4-O R1集中环境整改及可靠性报告 | 未知 |
 
+
 ## 2026-11-26
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
 | 2026-11-26T02:21:51.761617Z（SUBSECOND） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-12-2-01](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L261) Stage7.4-O-Final独立复审报告生成 | 未知 |
 
+
 ## 2026-11-27
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-11-27T00:24:44Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L124-L131) T01–T06用户原状态与阶段边界 | 2026-12-07T11:38:42Z |
 | 2026-11-27T00:25:15.000Z（SECOND） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-3-01](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L326) T01–T06合并PARTIAL_PASS历史总结 | 未知 |
+| 2026-11-27T01:19:57Z（SECOND，SECOND_HISTORICAL_MESSAGE） | A1 · ALL | [A1-TL-20261207-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L133-L140) T08异主Git保护定向验证原用户报告 | 2026-12-07T11:38:42Z |
 | 2026-11-27T05:22:39.000Z（SECOND） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-6-01](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L341) T09本地候选历史PARTIAL_PASS | 未知 |
 | 2026-11-27T05:23:24.000Z（SECOND） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-6-02](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L341) T09独立复核：111文件差异与源锁 | 未知 |
 | 2026-11-27T05:39:32.000Z（SECOND） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-13-6-03](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L341) T09云端流程exit2及后续门禁定位 | 未知 |
@@ -71,6 +95,7 @@
 | 2026-11-27T10:38:00.000Z（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-14](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L364-L369) §14 Stage 7.5 官方工作区初始化整改与生成仓库新阻塞（2026-11-27 10:38 UTC） | 未知 |
 | 2026-11-27T11:08:00.000Z（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-15B](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L501-L511) §15B Stage 7.5 生成仓库闭包集中静态审计（2026-11-27 11:08 UTC，历史；原重复第15节） | 未知 |
 | 2026-11-27T13:32:00.000Z（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.1](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L533-L537) §16.1 运行中观察（2026-11-27 21:32 UTC+8，用户截图，尚未独立验收） | 未知 |
+| 2026-11-27（日期，DATE_RECOVERED_SUMMARY） | A1 · ALL | [A1-TL-20261207-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L142-L149) 长期总账维护原始责任 | 2026-12-07T11:38:42Z |
 | 2026-11-27（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E07](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L232) 2026-11-27：Stage7.5/8/9 整阶段集中执行，每阶段原则上最多两轮；T09 为 7.4 收尾，无 T10。确认 Stage9 正式规划；重申主页中文化和待实现功能是正式必做任务。较早 WSL 阻塞保留；后续首条查询失败，见 §12.1；真实编译未执行。 | 未知 |
 | 2026-11-27（日期） | LEGACY_SHARED_UNATTRIBUTED · ALL | [KF-LEGACY-10-E08](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L233) 2026-11-27：用户要求在 GitHub 建立可长期读取和更新的项目云端记忆文档，记录全阶段规划、用户指令、变更与要求；本文件初建。选择独立文档分支以不移动原开发 PR、main 或 T09 证据分支，不是代码分支迁移。 | 未知 |
 | 2026-11-27（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-12](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L242-L245) §12 第二次历史恢复与纠错（2026-11-27，增量补遗） | 未知 |
@@ -87,12 +112,14 @@
 | 2026-11-27（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-9](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L210-L223) §9 历史待办总账（2026-11-27 快照，现行恢复见§0.1） | 未知 |
 | 2026-11-27（日期） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-E-3-1-02](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L123) T09云端最终候选及独立交付报告 | 未知 |
 
+
 ## 2026-11-28
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
 | 2026-11-28T00:34:00.000Z（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.8](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L590-L594) §16.8 单位电脑实测硬件纠正（2026-11-28 08:34 UTC+8） | 未知 |
 | 2026-11-28T01:40:00.000Z（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.14](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L619-L628) §16.14 迁移包 v8 链接审计与剩余阻塞（2026-11-28 09:40 UTC+8） | 未知 |
+| 2026-11-28（日期，DATE_RECOVERED_SUMMARY） | A1 · ALL | [A1-TL-20261207-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L151-L158) 集中修复原批次与资源要求 | 2026-12-07T11:38:42Z |
 | 2026-11-28（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.10](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L600-L605) §16.10 远程主机初步硬件验收与WSL安装（2026-11-28，用户截图） | 未知 |
 | 2026-11-28（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.11](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L606-L609) §16.11 远程主机CPU与WSL安装回执（2026-11-28，用户截图） | 未知 |
 | 2026-11-28（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.12](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L610-L613) §16.12 WSL重启后基础状态验证（2026-11-28，用户截图） | 未知 |
@@ -126,6 +153,7 @@
 | 2026-11-28（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-16.9](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L595-L599) §16.9 租用远程主机部署（2026-11-28，用户确认已购买） | 未知 |
 | 2026-11-28（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L777-L807) §17 历史对话主题与摘要索引（截至 2026-11-28，可恢复范围） | 未知 |
 | 2026-11-28（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.2](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L821-L831) §17.2 截图重点确认：高效执行、禁止拖沓及重复工作（2026-11-28 UTC+08:00） | 未知 |
+
 
 ## 2026-11-29
 
@@ -173,10 +201,12 @@
 | 2026-11-29（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.8](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L890-L901) §17.8 无人值守总证据ZIP交付独立核验及最新工程状态（2026-11-29 UTC+08:00） | 未知 |
 | 2026-11-29（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.9](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L902-L905) §17.9 主线证据包重复交付识别（2026-11-29 UTC+08:00） | 未知 |
 
+
 ## 2026-11-30
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-11-30（日期，DATE_RECOVERED_SUMMARY） | A1 · P2 | [A1-TL-20261207-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L160-L167) Gmail AgentBridge事件触发限定授权 | 2026-12-07T11:38:42Z |
 | 2026-11-30—2026-12-05（区间） | A2 · ALL | [A2-H-004](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L46-L58) 从三窗到五窗的职责变化 | 2026-12-07T11:02:52Z |
 | 2026-11-30—2026-12-01（区间） | A2 · ALL | [A2-H-005](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L59-L71) 非生产邮件桥接第一阶段 | 2026-12-07T11:02:52Z |
 | 2026-11-30（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.42](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L1215-L1218) §17.42 三对话持续自主探索与禁止提前收尾（2026-11-30） | 未知 |
@@ -184,6 +214,7 @@
 | 2026-11-30（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.44](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L1225-L1230) §17.44 S10持续探索：队列、检查点和恢复链边界（2026-11-30） | 未知 |
 | 2026-11-30（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.45](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L1231-L1240) §17.45 第三对话Stage8/9前置专项终稿及九项发现关闭（2026-11-30） | 未知 |
 | 2026-11-30（章节日期，非事件确证） | LEGACY_SHARED_UNATTRIBUTED · 未归属 | [KF-LEGACY-17.46](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/PROJECT_HANDOFF.md#L1241-L1244) §17.46 无人值守仍提前结束：外部监督与任务生命周期候选（2026-11-30） | 未知 |
+
 
 ## 2026-12-01
 
@@ -194,26 +225,34 @@
 | 2026-12-01—2026-12-02（区间） | A2 · P2 | [A2-H-028](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L358-L370) AgentBridge本地候选发展 | 2026-12-07T11:02:52Z |
 | 2026-12-01—2026-12-02（区间） | A2 · P3 | [A2-H-038](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L488-L500) Task07普通组件与十一轮候选 | 2026-12-07T11:02:52Z |
 
+
 ## 2026-12-02
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-12-02（日期，DATE_RECOVERED_SUMMARY） | A1 · P2 | [A1-TL-20261207-019](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L169-L176) L2通过后受控试运行及稳定实例隔离 | 2026-12-07T11:38:42Z |
 | 2026-12-02—2026-12-06（区间） | A2 · ALL | [A2-H-006](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L72-L84) 跨窗独立任务、资源及错误归属 | 2026-12-07T11:02:52Z |
 | 2026-12-02—2026-12-04（区间） | A2 · P0 | [A2-H-010](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L124-L136) 十一轮、R10及两周期主线恢复 | 2026-12-07T11:02:52Z |
 | 2026-12-02（日期） | A2 · P1 | [A2-H-019](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L241-L253) 十一轮及R01–R10纠正版 | 2026-12-07T11:02:52Z |
 | 2026-12-02—2026-12-04（区间） | A2 · P4 | [A2-H-044](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L566-L578) 质量基础、R01–10与Cycle01 | 2026-12-07T11:02:52Z |
 
+
 ## 2026-12-03
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-12-03（日期，DATE_DIRECT_USER_MESSAGE） | A1 · P0 | [A1-TL-20261207-020](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L178-L185) 第3窗口第10轮任务误发P0的角色纠正 | 2026-12-07T11:38:42Z |
 | 2026-12-03—2026-12-04（区间） | A2 · P2 | [A2-H-029](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L371-L383) R01–R10及Cycle01根因研究 | 2026-12-07T11:02:52Z |
+
 
 ## 2026-12-04
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-12-04（日期，DATE_RECOVERED_SUMMARY） | A1 · P0 | [A1-TL-20261207-021](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L187-L194) Stage7.5 R01–R05批次停止与19问题 | 2026-12-07T11:38:42Z |
+| 2026-12-04（日期，DATE_DIRECT_USER_MESSAGE） | A1 · P4 | [A1-TL-20261207-022](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L196-L203) 第二研发周期不减任务且分支覆盖率90% | 2026-12-07T11:38:42Z |
 | 2026-12-04（日期） | A2 · P1 | [A2-H-020](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L254-L266) ROOT-00及周期02原生机制研究 | 2026-12-07T11:02:52Z |
+
 
 ## 2026-12-05
 
@@ -232,10 +271,17 @@
 | 2026-12-05（日期） | A2 · P4 | [A2-H-045](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L579-L591) C03 V1.0/V1.1与C04 | 2026-12-07T11:02:52Z |
 | 2026-12-05（日期） | A2 · P4 | [A2-H-046](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L592-L604) Waiting-0001静态精确测试 | 2026-12-07T11:02:52Z |
 
+
 ## 2026-12-06
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-12-06T13:25:00.166286Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P2 | [A1-TL-20261207-026](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L232-L239) 11_05追加检查点与S10原20测试设计 | 2026-12-07T11:38:42Z |
+| 2026-12-06（日期，DATE_DIRECT_CONVERSATION） | A1 · ALL | [A1-TL-20261207-023](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L205-L212) 五窗口20方向依赖与统一解阻分析 | 2026-12-07T11:38:42Z |
+| 2026-12-06（日期，DATE_DIRECT_CONVERSATION） | A1 · P1 | [A1-TL-20261207-024](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L214-L221) 41份AUTH责任方计数复核及纠正 | 2026-12-07T11:38:42Z |
+| 2026-12-06（日期，DATE_DIRECT_CONVERSATION） | A1 · P1 | [A1-TL-20261207-025](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L223-L230) 提前压缩理论阈值与安全配置整改 | 2026-12-07T11:38:42Z |
+| 2026-12-06（日期，DATE_DIRECT_CONVERSATION） | A1 · ALL | [A1-TL-20261207-027](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L241-L248) KF-UCI-01母包联合专项及技术架构 | 2026-12-07T11:38:42Z |
+| 2026-12-06（日期，DATE_DIRECT_CONVERSATION） | A1 · ALL | [A1-TL-20261207-028](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L250-L257) 五份角色隔离子包替代执行端全量母包 | 2026-12-07T11:38:42Z |
 | 2026-12-06—2026-12-07（区间） | A2 · ALL | [A2-H-007](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L85-L97) 先结束各自周期再集中解阻 | 2026-12-07T11:02:52Z |
 | 2026-12-06（日期） | A2 · P0 | [A2-H-014](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L176-L188) 源字节现时采用及四项清洁替代 | 2026-12-07T11:02:52Z |
 | 2026-12-06（日期） | A2 · P0 | [A2-H-015](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L189-L201) C05 V7最终综合交付 | 2026-12-07T11:02:52Z |
@@ -250,10 +296,29 @@
 | 2026-12-06—2026-12-07（区间） | A2 · P4 | [A2-H-049](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L631-L643) 操作、安全、质量验收缺口 | 2026-12-07T11:02:52Z |
 | 2026-12-06—2026-12-07（区间） | A2 · ALL | [A2-H-051](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L657-L669) KF-UCI-01母包与角色隔离 | 2026-12-07T11:02:52Z |
 
+
 ## 2026-12-07
 
 | 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
 |---|---|---|---|
+| 2026-12-06T16:29:31.081436Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P0 | [A1-TL-20261207-029](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L259-L266) P0 G0只读基线回执 | 2026-12-07T11:38:42Z |
+| 2026-12-07T02:26:57.664667Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P2 | [A1-TL-20261207-031](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L277-L284) UCI07 HTTP/SSE实际局部整改 | 2026-12-07T11:38:42Z |
+| 2026-12-07T02:27:37.313477Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P2 | [A1-TL-20261207-032](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L286-L293) UCI07追加作者读回及A1核验边界 | 2026-12-07T11:38:42Z |
+| 2026-12-07T02:54:45.333864Z（SUBSECOND，SUBSECOND_RECEIPT） | A1 · P3 | [A1-TL-20261207-033](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L295-L302) P3 UCI阶段冻结交付与本地停止 | 2026-12-07T11:38:42Z |
+| 2026-12-07T11:28Z（MINUTE，MINUTE_DIRECT_USER_INSTRUCTION） | A1 · ALL | [A1-TL-20261207-046](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L412-L419) 用户确认A2完成并授权A1接入共同时间轴 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P0 | [A1-TL-20261207-030](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L268-L275) A1纠正母包与子包摘要误比较 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P3 | [A1-TL-20261207-034](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L304-L311) A1 P3实际运输接收及内容去重核验 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_USER_REPORT） | A1 · P3 | [A1-TL-20261207-035](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L313-L320) A1运输ACK长消息截断及短裁决补发 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P1 | [A1-TL-20261207-036](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L322-L329) P1接收A2复审后更新恢复入口 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P4 | [A1-TL-20261207-037](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L331-L338) P4综合交付状态截图 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_USER_REPORT） | A1 · ALL | [A1-TL-20261207-038](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L340-L347) 两窗运行三窗等待的用户现场报告 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P0 | [A1-TL-20261207-039](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L349-L356) P0只读基线映射弹窗裁决建议 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P2 | [A1-TL-20261207-040](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L358-L365) P2 UCI08扫描阻塞下继续独立研发建议 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · P0 | [A1-TL-20261207-041](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L367-L374) P0中文损坏、PowerShell原生输入边界与隔离整改 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · ALL | [A1-TL-20261207-042](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L376-L383) P1/P3/P4全面汇报专项与唯一新ZIP | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_USER_DECISION） | A1 · ALL | [A1-TL-20261207-043](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L385-L392) 长期单一ZIP实际下载细则 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_USER_DECISION） | A1 · ALL | [A1-TL-20261207-044](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L394-L401) A1/A2存量记忆全面恢复、暂时维护冻结 | 2026-12-07T11:38:42Z |
+| 2026-12-07（日期，DATE_DIRECT_CONVERSATION） | A1 · ALL | [A1-TL-20261207-045](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L403-L410) A1两轮历史恢复记录及证据等级 | 2026-12-07T11:38:42Z |
 | 2026-12-07（日期） | A2 · P0 | [A2-H-017](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227) UCI G0基线及母子包差异 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-025](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331) 会话恢复与附件准入 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-026](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344) UCI 14项与本地28项 | 2026-12-07T11:02:52Z |

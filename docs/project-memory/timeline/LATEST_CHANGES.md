@@ -4,8 +4,56 @@
 
 建立记录时间 2026-12-07T11:19:06Z。按确证最后更新时间、否则首次登记时间倒序；154 条历史记录未能确定登记时间，仍保留在全局时间轴。原54条同一批登记的A2记录按ID稳定排列，不表示实际先后。后续补录旧事同时出现在旧事件日期与最近登记视图。
 
+本次A1于 2026-12-07T11:38:42Z 增量登记 46 条；历史首次登记/独立修订时间未知的154条保持未知。A1/A2原登记记录不删除。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L7-L14) Stage2源码检出与双适配强化 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L16-L23) Stage3 Toolchain Manager历史通过81项 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L25-L32) Stage4.5最新SUSFS真实源码补丁冲突 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L34-L41) Stage4.6迁移与真实源码CI |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L43-L50) 早期Windows双解释器CI失败记录 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L52-L59) 真实源码八组合历史失败 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L61-L68) Stage5第二轮定向与真实构建边界 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L70-L77) SM8750源码锁同步历史失败 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L79-L86) OnePlus13源码35/35历史同步恢复 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L88-L95) Stage6.3缺失链接第一轮分类 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L97-L104) Stage6.3链接分类历史差异 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L106-L113) Stage6.4固定ACK6.1组合验收历史 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-013](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L115-L122) Stage7.4本地资源门禁修复及全回归要求 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L124-L131) T01–T06用户原状态与阶段边界 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L133-L140) T08异主Git保护定向验证原用户报告 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L142-L149) 长期总账维护原始责任 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L151-L158) 集中修复原批次与资源要求 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L160-L167) Gmail AgentBridge事件触发限定授权 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-019](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L169-L176) L2通过后受控试运行及稳定实例隔离 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-020](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L178-L185) 第3窗口第10轮任务误发P0的角色纠正 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-021](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L187-L194) Stage7.5 R01–R05批次停止与19问题 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-022](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L196-L203) 第二研发周期不减任务且分支覆盖率90% |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-023](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L205-L212) 五窗口20方向依赖与统一解阻分析 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-024](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L214-L221) 41份AUTH责任方计数复核及纠正 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-025](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L223-L230) 提前压缩理论阈值与安全配置整改 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-026](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L232-L239) 11_05追加检查点与S10原20测试设计 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-027](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L241-L248) KF-UCI-01母包联合专项及技术架构 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-028](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L250-L257) 五份角色隔离子包替代执行端全量母包 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-029](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L259-L266) P0 G0只读基线回执 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-030](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L268-L275) A1纠正母包与子包摘要误比较 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-031](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L277-L284) UCI07 HTTP/SSE实际局部整改 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-032](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L286-L293) UCI07追加作者读回及A1核验边界 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-033](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L295-L302) P3 UCI阶段冻结交付与本地停止 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-034](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L304-L311) A1 P3实际运输接收及内容去重核验 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-035](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L313-L320) A1运输ACK长消息截断及短裁决补发 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-036](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L322-L329) P1接收A2复审后更新恢复入口 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-037](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L331-L338) P4综合交付状态截图 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-038](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L340-L347) 两窗运行三窗等待的用户现场报告 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-039](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L349-L356) P0只读基线映射弹窗裁决建议 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-040](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L358-L365) P2 UCI08扫描阻塞下继续独立研发建议 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-041](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L367-L374) P0中文损坏、PowerShell原生输入边界与隔离整改 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-042](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L376-L383) P1/P3/P4全面汇报专项与唯一新ZIP |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-043](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L385-L392) 长期单一ZIP实际下载细则 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-044](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L394-L401) A1/A2存量记忆全面恢复、暂时维护冻结 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-045](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L403-L410) A1两轮历史恢复记录及证据等级 |
+| 2026-12-07T11:38:42Z | 无单独修订证据 | A1 | [A1-TL-20261207-046](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md#L412-L419) 用户确认A2完成并授权A1接入共同时间轴 |
 | 2026-12-07T11:19:06Z | 无单独修订证据 | A2 | [A2-TL-20261207-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md) 建立全局时间轴并向A1提供共同维护指令 |
 | 2026-12-07T11:02:52Z | 无单独修订证据 | A2 | [A2-H-001](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L7-L19) 项目建立与历史恢复入口 |
 | 2026-12-07T11:02:52Z | 无单独修订证据 | A2 | [A2-H-002](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L20-L32) 功能与发布范围 |

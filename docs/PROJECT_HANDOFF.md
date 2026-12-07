@@ -13,6 +13,14 @@
 **[全局时间轴（事件日期）](project-memory/timeline/GLOBAL_TIMELINE.md) · [最近登记与修订](project-memory/timeline/LATEST_CHANGES.md) · [机器索引](project-memory/timeline/GLOBAL_TIMELINE.json) · [A1/A2共同维护规范](project-memory/timeline/TIMELINE_POLICY.md)。** 覆盖原总账编号章节和已有A2历史记录，事件、登记、修订时间分开，未知不补造；历史补录按实际日期归位。原正文保持不变，两端共同增量维护同一索引，不授新工程权限。索引建立记录时间 2026-12-07T11:19:06Z。
 
 
+### A1首次接入与后到事实（2026-12-07T11:38:42Z）
+
+用户已明确A2完成并授权A1接入；A1实际读取远端基线 8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b、共同四文件及A2档案。此处为 [A1历史细化与差异补录](project-memory/a1/20261207/INITIAL_RECONCILIATION_ZH.md) 导航；同一 [全局时间轴](project-memory/timeline/GLOBAL_TIMELINE.md) 与 [最近登记](project-memory/timeline/LATEST_CHANGES.md) 为唯一索引，原A2快照不覆盖。新增46条来源索引记录，历史时间与登记时间分离。
+
+现行后到事实：A1 P0 G0字节/CRC复核、母子包比较裁决、P3运输接收及截断处理；P1 AUTH原矩阵为P0 10/A端15/P2 3/P3 9/P4 4；P2 UCI07原3 FAIL未关闭，08/09按A2记录与后到报告分层；用户报告P0/P2运行、P1/P3/P4阶段交付后等待，不是实时主机观测。P1/P3/P4另有只读汇报及唯一新ZIP请求，实际交付待证。P0隔离编码整改是授权建议/待执行回执。正式构建STOP、Stage7.5 NOT_ACCEPTED、8/9 NOT_RUN、四窗READY false、真实62联合场景未验，均不改变。
+
+后续每次KernelForge相关交互检查新增事实，重要事项在当次权限和授权内更新共同索引、两阅读视图及必要来源，读回核验；无法写入须明示。用户长期唯一ZIP实际交付规则、角色隔离、中文弹窗、预算及轮次不变。不在本次文档操作中派发执行任务，不公开原始私聊、凭据或敏感附件。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md
