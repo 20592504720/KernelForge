@@ -8,8 +8,20 @@
 
 本次A1于 2026-12-07T11:46:36Z 登记127条旧总账覆盖补充；事件/提交原时间与本次登记时间分离。
 
+
+A2于 2026-12-07T11:53:11Z 经用户本次单独授权登记9条后到事实，原登记记录保留；同步结束恢复只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L5-L11) 管理端单次显式授权写入、默认只读 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L13-L19) P4浏览器零字节下载及通用交付预案 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L21-L27) P4全面状态综合归档实际接收及结构审查 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L29-L35) P2第09阶段连接恢复与同CID局部综合结果 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L37-L43) P2阶段封包裁定建议与自身接口缺口 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L45-L51) P1下载异常与待发送指令的安全中断建议 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L53-L59) P0 UCI最终综合交付及编码整改实证 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67) P0最终包三类证据问题及待澄清来源 |
+| 2026-12-07T11:53:11Z | 无单独修订证据 | A2 | [A2-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75) 五窗口完成率不足与后续管理纠偏建议 |
 | 2026-12-07T11:46:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-047](https://github.com/20592504720/KernelForge/commit/0e0d773076d972b6a03b527bc883d9cc9047dcb4) 总账维护提交：docs: archive KernelForge project memory and stage 1-9 handoff |
 | 2026-12-07T11:46:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-048](https://github.com/20592504720/KernelForge/commit/b1ea8662191b63187ca05d30621589bf556567e3) 总账维护提交：docs: recover O1-O8 evidence and correct Stage 7.5 checkpoint |
 | 2026-12-07T11:46:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-049](https://github.com/20592504720/KernelForge/commit/fc118043f652ee25df55429d31ed124309f42ba2) 总账维护提交：docs: restore T07 T08, R5 evidence and historical execution constraints |
