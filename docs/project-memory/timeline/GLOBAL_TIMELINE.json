@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T12:44:22Z",
+  "generated_utc": "2026-12-07T13:07:12Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 401,
-    "dated": 364,
+    "total": 402,
+    "dated": 365,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 247,
+    "registration_known": 248,
     "registration_unknown": 154,
-    "a1_increment": 180,
+    "a1_increment": 181,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -103,6 +103,13 @@
       "commit": null,
       "blob_sha": "12bdc322ebbc27476be1c82d6dd8941fc0f3c5a0",
       "base_commit": "e97d259962b23a361b210eaab697d4a06309bc8a",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/FIVE_WINDOW_INTAKE_POPUPS_ZH.md",
+      "commit": null,
+      "blob_sha": "752274bc2c97fd404dccc63fcfcc41d0c0eafa8d",
+      "base_commit": "309f6f0c5f84c0d1435a0b5b74dadd3c85caf720",
       "source": "A1"
     }
   ],
@@ -12364,6 +12371,51 @@
       "duplicate_policy": "不新增正式分母、轮次或工程信用"
     },
     {
+      "recorded_utc": "2026-12-07T13:07:12Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:07:12Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-180",
+        "A2-TL-20261207-012",
+        "A2-TL-20261207-013"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-181",
+      "record_source": "A1",
+      "record_type": "USER_OBSERVATION_PACKAGE_REISSUE_AND_RECOMMENDATION",
+      "role": "ALL",
+      "title": "五窗任务包接收弹窗及P1 ASCII路径合规重新发行",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/FIVE_WINDOW_INTAKE_POPUPS_ZH.md",
+        "commit": null,
+        "blob_sha": "752274bc2c97fd404dccc63fcfcc41d0c0eafa8d",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/FIVE_WINDOW_INTAKE_POPUPS_ZH.md#L5-L7"
+      },
+      "status": "FIVE_POPUPS_OBSERVED_P1_REISSUED_USER_DECISIONS_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "DEP-RECOVERY-V1.0",
+        "D07",
+        "D13"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "五张用户现场截图；P1原及新版ZIP实际SHA见来源记录",
+      "result_summary": "用户提供五个窗口现场弹窗，尚未提供用户实际选择或后续执行回执。P0将管理文档HEAD与工程基线比较，A1建议只读参考且不切换基线，再由用户明确恢复合法隔离整改。P1因SHARED_ASCII_PATH_POLICY拒绝原V1.0的8个非ASCII成员名；此问题与历史重复补丁失败不同。A1作为提供方实际重新发行V1.0.1 ASCII路径版，保留13成员、12载荷、中文UTF-8正文、14任务索引、17依赖索引和管理责任索引不变，重算清单并通过CRC、JSON、成员路径、字节及SHA验证；原包及拒绝应保留。P2建议选择恢复原授权范围并优先D07接口及D11；P3建议按任务包恢复并优先D09及D12；P4建议协调P2 D07原件和P1 D13四项精确申请、并行D10。五窗均建议选项1，并附用户裁决文本，尚未确认点击、发送、接收或执行。P1先完成旧交付，后置补丁整改依旧在旧五窗实际收尾后执行。所有原正式门禁、分母、预算、轮次保持。",
+      "remaining_issues": "用户实际选择、P1新版准入、旧P1交付及后置补丁整改、D07/D13原件转交、管理端15回传及正式验收待证",
+      "change_reason": "纠正提供方包路径兼容及管理基线语义，协调五窗准入",
+      "duplicate_policy": "不把截图或任务包接收当正式工程信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -14531,6 +14583,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-181",
     "A1-TL-20261207-180",
     "A2-TL-20261207-013",
     "A1-TL-20261207-174",
