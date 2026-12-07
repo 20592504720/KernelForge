@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T13:40:36Z",
+  "generated_utc": "2026-12-07T13:45:09Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 412,
-    "dated": 375,
+    "total": 413,
+    "dated": 376,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 258,
+    "registration_known": 259,
     "registration_unknown": 154,
-    "a1_increment": 191,
+    "a1_increment": 192,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -152,6 +152,13 @@
       "commit": null,
       "blob_sha": "b7be854fe10c770183b7094764e749a121546d5a",
       "base_commit": "57dfaef2ae4b9bf336be61a98187c9ae8dff7f58",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/D07_THREE_TRANSFERS_AND_D03_REQUEST_ZH.md",
+      "commit": null,
+      "blob_sha": "580c549661d69351f79b8e0895834847962e99cc",
+      "base_commit": "a8705a994b9fb14a1cf1b206568f3102a1be5cd2",
       "source": "A1"
     }
   ],
@@ -12901,6 +12908,49 @@
       "duplicate_policy": "不增加正式验收信用"
     },
     {
+      "recorded_utc": "2026-12-07T13:45:09Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:45:09Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-189",
+        "A1-TL-20261207-191"
+      ],
+      "supersedes": "更新191中D07四窗待转交状态；保留历史记录",
+      "id": "A1-TL-20261207-192",
+      "record_source": "A1",
+      "record_type": "USER_TRANSFER_REPORT_AND_DEPENDENCY_RECOMMENDATION",
+      "role": "ALL",
+      "title": "D07已转交三窗用户报告及P0 D03当前候选补件",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/D07_THREE_TRANSFERS_AND_D03_REQUEST_ZH.md",
+        "commit": null,
+        "blob_sha": "580c549661d69351f79b8e0895834847962e99cc",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D07_THREE_TRANSFERS_AND_D03_REQUEST_ZH.md#L5-L7"
+      },
+      "status": "D07_THREE_TRANSFERS_USER_REPORTED_P0_PENDING_D03_BLOCKED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D03"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户明确转交报告及P0现场弹窗截图",
+      "result_summary": "用户明确报告D07除1号窗口外已全部传送，即P1/P3/P4已转交，P0尚待转交；附件原件及各窗接收核验、实际采用仍待证。P0现场弹窗显示D03缺当前P3候选11文件精确manifest、provider CID/commit/tree、来源链、许可及再分发权威；历史CB-08十一文件闭包、149文件排除及旧清单不等于当前候选许可。A1建议选择1协调P3最小清单，继续D03对账及独立隔离研发，正式签发仍BLOCKED；随后转交D07并开展合法核验采用。A1编制P3 S0补件指令，要求当前候选精确路径、SHA256、来源、补丁/生成链、许可原文及实际批准证据（如有），独立ASCII ZIP，禁止补造，不要求149文件全树或私有工作区。实际弹窗选择、指令发送和P0转交待证。原任务、轮次及正式门禁不变。",
+      "remaining_issues": "P0 D07转交、四窗接收采用、P3当前11文件原件、合法批准待证",
+      "change_reason": "实际转交进度更新及D03精确补件",
+      "duplicate_policy": "不增加正式验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -15068,6 +15118,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-192",
     "A1-TL-20261207-191",
     "A1-TL-20261207-190",
     "A1-TL-20261207-189",
