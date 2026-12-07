@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 453 条来源索引记录（416 条有事件日期或原章节日期、37 条日期不确定）。原446条及原字段保留，本次A1单次授权增量4条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 458 条来源索引记录（421 条有事件日期或原章节日期、37 条日期不确定）。原453条及原字段保留，本次A1单次授权增量5条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -558,6 +558,16 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-07至2026-12-08（DATE_RANGE） | A2 · P4/P0/P1/P2/P3 | [A2-TL-20261208-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L5-L10) D10 P4独立增量包四窗转交用户确认 | 2026-12-07T16:01:35Z |
 | 2026-12-07至2026-12-08（DATE_RANGE） | A2 · P3/P1 | [A2-TL-20261208-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L12-L17) P3指定专项文件向P1转交用户确认 | 2026-12-07T16:01:35Z |
 | 2026-12-07至2026-12-08（DATE_RANGE） | A2 · ALL | [A2-TL-20261208-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/DELIVERY_TRANSFERS_AND_SHARED_RECONCILIATION_ZH.md#L19-L24) A2读取A1/A2共同450条基线及接续最新管理规范 | 2026-12-07T16:01:35Z |
+| 2026-12-07至2026-12-08（DATE_RANGE） | A1 · ALL | [A1-TL-20261208-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L5-L9) A1读取共同450条基线并整合A2后到D11及历史审查 | 2026-12-07T16:04:52Z |
+| 2026-12-07至2026-12-08（DATE_RANGE） | A1 · ALL | [A1-TL-20261208-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L11-L15) 后续任务包必须明确逐文件接收窗口及P编号 | 2026-12-07T16:04:52Z |
+| 2026-12-07至2026-12-08（DATE_RANGE） | A1 · ALL | [A1-TL-20261208-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L17-L21) 用户报告可能误删下载副本及A1对账恢复V1.0母包形成 | 2026-12-07T16:04:52Z |
+| 2026-12-07至2026-12-08（DATE_RANGE） | A1 · ALL | [A1-TL-20261208-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L23-L27) 用户最新裁决暂缓五窗统一暂停及对账包派发 | 2026-12-07T16:04:52Z |
+
+### 2026-12-08
+
+| 事件日期/时间 | 来源 · 角色 | 记录 | 首次登记UTC |
+|---|---|---|---|
+| 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L29-L33) 用户单次授权读取与写入云端总账 | 2026-12-07T16:04:52Z |
 
 ## 日期未确定的历史索引
 

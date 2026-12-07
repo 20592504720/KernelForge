@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T16:01:35Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-07T16:04:52Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 453,
-    "dated": 416,
+    "total": 458,
+    "dated": 421,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 299,
+    "registration_known": 304,
     "registration_unknown": 154,
-    "a1_increment": 223,
+    "a1_increment": 228,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -233,6 +233,13 @@
       "base_commit": "f0a55d72a9dc3be9ea1c3cfa6d9b25a1e0f7b33a",
       "source": "A2",
       "scope": "user-confirmed D10 and P3 transfers; shared baseline reconciliation"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md",
+      "commit": null,
+      "blob_sha": "7084d4f964dc91b121a893de9cf79e4dc91951ce",
+      "base_commit": "69ec48e18ca497d0adea3e6502dd44fdff7b9529",
+      "source": "A1"
     }
   ],
   "dated_records": [
@@ -16966,6 +16973,215 @@
       "supersedes": null,
       "change_reason": "用户明确授权本次同步所有新增事实",
       "duplicate_policy": "后到转交/管理接续记录，不重复计已有来源或正式工程信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T16:04:52Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:04:52Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-019",
+        "A2-TL-20261207-012",
+        "A2-TL-20261207-018",
+        "A1-TL-20261207-214",
+        "A1-TL-20261207-220",
+        "A2-TL-20261208-003"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-001",
+      "record_source": "A1",
+      "record_type": "MANAGEMENT_READ_ONLY_RECONCILIATION",
+      "role": "ALL",
+      "title": "A1读取共同450条基线并整合A2后到D11及历史审查",
+      "event_date_text": "2026-12-07至2026-12-08",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md",
+        "commit": null,
+        "blob_sha": "7084d4f964dc91b121a893de9cf79e4dc91951ce",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L5-L9"
+      },
+      "status": "SHARED_BASELINE_RECONCILED_NOT_LIVE_HOST_STATE",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户裁决/会话报告/远端记录；未观察执行端",
+      "result_summary": "A1此前实际只读读取f0a55d72a9dc3be9ea1c3cfa6d9b25a1e0f7b33a，450条、A1 223、A2 73、其他154，整合D11 P2核验报告（72778B/33成员、回执待接收）、P1补丁后置必办、A2历史证据复审、P1新综合材料5/5与Worker预检。再次读取时HEAD未变。本次单次授权读取最新453条、保留A2-20261208-001至003：用户已确认P4 D10 Independent Increment四窗转交及P3一个未识别文件向P1转交；不将运输推定为准入、当前落盘、采用或运行。",
+      "remaining_issues": "原件及五窗实时情况仍未齐；P2未定位的交付物不能推定为D11回执；不重复转交已确认运输的文件，后续实际对账优先。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T16:04:52Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:04:52Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-222"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-002",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "后续任务包必须明确逐文件接收窗口及P编号",
+      "event_date_text": "2026-12-07至2026-12-08",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md",
+        "commit": null,
+        "blob_sha": "7084d4f964dc91b121a893de9cf79e4dc91951ce",
+        "line_start": 11,
+        "line_end": 15,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L11-L15"
+      },
+      "status": "NEXT_TASK_PACKAGE_POLICY_CONFIRMED_NO_CURRENT_REDISPATCH",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户裁决/会话报告/远端记录；未观察执行端",
+      "result_summary": "用户要求文件完成弹窗标明需要转交几号窗口，并明确只需纳入后续任务包，不必立即向当前五窗另发指令。后续所有任务包必须要求弹窗与正文逐文件注明来源、目标窗口数字与P编号、多接收方逐一列出，仅管理审查注明无须跨窗转交；同时列文件身份、用途、下载状态、可复制路径。原浏览器优先、原生链接第二、正文路径强制保底保持。",
+      "remaining_issues": "待后续任务包编制及实际落实；当前轮不为本增补单独派发指令或生成交付包。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T16:04:52Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:04:52Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-221",
+        "A1-TL-20261207-222",
+        "A2-TL-20261208-001",
+        "A2-TL-20261208-002"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-003",
+      "record_source": "A1",
+      "record_type": "USER_REPORTED_RISK_AND_MANAGEMENT_PACKAGE_GENERATION",
+      "role": "ALL",
+      "title": "用户报告可能误删下载副本及A1对账恢复V1.0母包形成",
+      "event_date_text": "2026-12-07至2026-12-08",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md",
+        "commit": null,
+        "blob_sha": "7084d4f964dc91b121a893de9cf79e4dc91951ce",
+        "line_start": 17,
+        "line_end": 21,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L17-L21"
+      },
+      "status": "RECONCILIATION_PACKAGE_GENERATED_PAUSE_NOT_VERIFIED_DISPATCHED",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "实际母包及5子包CRC/外层SHA清单/JSON解析；用户报告误删风险，执行端未核验",
+      "result_summary": "用户报告交付密集、可能把重新下载的有效文件作为重复文件删除，具体缺失身份及原件是否仍存在未知；A1建议在安全检查点暂停新研发/封包/跨窗转交，不强制杀进程、保留冻结成果。已形成KernelForge-A1-Delivery-Reconciliation-V1.zip，55900B，SHA256 313e145861caae5e0a4fe8058a5af877d6a8ede3a419accc0f85e3e7cee2ef88；本次实际重开母包与5子包，外层9成员及各子包8成员CRC通过、外层SHA清单/JSON解析通过，母包manifest记录P0/P1/P2/P3/P4原任务14/14/20/14/16共78，20条近期对账锚点不替代原17依赖。子包身份依次：P0 9755B 807d4cb0c9e48c7a7003c92cf8a5d66b3d9ad9ae862f8901c8a60e2c895eb082；P1 11054B 1c447511a86f169ae593b39782a93608d8b194955c639c0880d34ee1e4918240；P2 11020B eaea2393fe2375adca819c622d21c9d2a3195d0ee73840561f48391908906bd9；P3 10160B b84b27a9420b1dae4625f17b055077e695ba77776936e2c50f5d1fb7169f127f；P4 10323B 7cba333a078333ea17d86105c52ff49109339291ba02eccf97a83d4bcce4233a。包为基于450条旧快照的R0–R4临时对账计划，不替代原研发合同；拟五份回执先集中管理审查，仅必要文件逐条重传、同SHA确认后下一项。",
+      "remaining_issues": "未取得实际五窗磁盘或收件清单；不认定原件丢失、用户已暂停五窗、任务包已派发或串行转交队列已生效；后到用户决定暂缓。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T16:04:52Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:04:52Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261208-003",
+        "A2-TL-20261208-001",
+        "A2-TL-20261208-002"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-004",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "用户最新裁决暂缓五窗统一暂停及对账包派发",
+      "event_date_text": "2026-12-07至2026-12-08",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE_RANGE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md",
+        "commit": null,
+        "blob_sha": "7084d4f964dc91b121a893de9cf79e4dc91951ce",
+        "line_start": 23,
+        "line_end": 27,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L23-L27"
+      },
+      "status": "PAUSE_DEFERRED_RECON_V1_HELD_NOT_DISPATCHED",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户裁决/会话报告/远端记录；未观察执行端",
+      "result_summary": "用户明确五窗目前有变化、暂时不能暂停。该最新决定优先于A1提出的暂停计划：暂缓五窗统一暂停及V1.0对账包派发，现有第二轮研发不因该计划中止，等待用户提供最新变化再评估统一/分批暂停或调整任务包。A1建议用户暂不继续删除、清理、覆盖现有交付物，不要求重复封包或交付；拟议A1串行交付队列暂未生效，不把潜在误删推定为所有已运输文件失效。",
+      "remaining_issues": "五窗实际变化、当前执行/暂停情况及文件身份待用户或原件证实；V1.0计划不得直接派发，需更新后再决定。原研发合同、任务量、轮次、证据及门禁不变。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T16:04:52Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T16:04:52Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-223",
+        "A2-TL-20261208-003"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-005",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "用户单次授权读取与写入云端总账",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md",
+        "commit": null,
+        "blob_sha": "7084d4f964dc91b121a893de9cf79e4dc91951ce",
+        "line_start": 29,
+        "line_end": 33,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L29-L33"
+      },
+      "status": "ONE_TIME_LEDGER_SYNC_AUTHORIZED_DEFAULT_NO_WRITE_AFTER",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "用户裁决/会话报告/远端记录；未观察执行端",
+      "result_summary": "用户明确一次性授权读取与写入云端总账。A1读取最新453条共同基线，增量记录A1对账、后续目标窗口标注规则、对账包形成及暂缓决定；保留A2最新3条，不重复计运输事实；仅项目记忆文档分支，未向执行端派发，不上传原始ZIP。",
+      "remaining_issues": "完成或中止即恢复默认不写入；原78项、17依赖、正式0/78、四窗READY false、62真实场景未验、STOP、7.5 NOT_ACCEPTED、8/9 NOT_RUN、预算及安全门禁不变。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
     }
   ],
   "undated_records": [
@@ -18263,6 +18479,11 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-001",
+    "A1-TL-20261208-002",
+    "A1-TL-20261208-003",
+    "A1-TL-20261208-004",
+    "A1-TL-20261208-005",
     "A2-TL-20261208-001",
     "A2-TL-20261208-002",
     "A2-TL-20261208-003",
