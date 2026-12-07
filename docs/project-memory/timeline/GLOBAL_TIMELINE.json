@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T15:34:32Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-07T15:43:46Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 446,
-    "dated": 409,
+    "total": 450,
+    "dated": 413,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 292,
+    "registration_known": 296,
     "registration_unknown": 154,
-    "a1_increment": 219,
+    "a1_increment": 223,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -218,6 +218,13 @@
       "base_commit": "c376c692741956cd6b5f6c6f67dd964e69f68a8d",
       "source": "A2",
       "scope": "D11 reported verification and pending return receipt; one-time authorization"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md",
+      "commit": null,
+      "blob_sha": "03ae4220b80c71cbfdf9afe379a49b4675427364",
+      "base_commit": "e4a1857674a22ebb01f5eee6dd370a88c367a3d5",
+      "source": "A1"
     }
   ],
   "dated_records": [
@@ -14996,6 +15003,169 @@
       "duplicate_policy": "不新增正式任务或工程验收信用"
     },
     {
+      "recorded_utc": "2026-12-07T15:43:46Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T15:43:46Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-215",
+        "A1-TL-20261207-218"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-220",
+      "record_source": "A1",
+      "record_type": "AUTHOR_REPORT_OBSERVED_AND_RECOMMENDATION",
+      "role": "P1/P4",
+      "title": "P1原环境Worker导入预检通过及P0附件仍缺",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md",
+        "commit": null,
+        "blob_sha": "03ae4220b80c71cbfdf9afe379a49b4675427364",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L5-L9"
+      },
+      "status": "IMPORT_PREFLIGHT_REPORTED_PASS_FULL_REPLAY_NOT_RUN",
+      "task_ids": [
+        "D10",
+        "AUTH-03",
+        "AUTH-07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户直接报告、P1截图、A1协调建议及用户裁决；执行端原件未独立复验",
+      "result_summary": "P1截图报告在两个已知收件目录核对ZIP元数据仍未找到P0 9046B专项包；已进行原环境独立进程Worker导入预检，原生命令、双流、exit=0已报告保存，四外部运行依赖可加载，候选源码未变。导入能力与合法完整复跑资格分离；摘要冲突及授权范围未证，未启动产品复跑、无新增JUnit/Oracle/测试事件，边界拒绝保留、未重放被拒读取组。A1提供P0原ZIP精确路径及摘要，建议在原授权范围核验该路径；若跨区访问不允许则由P1指定合法收件目录、用户手动转交，不绕过边界。保留有效预检成果，其他研发并行。",
+      "remaining_issues": "P0附件实际接收、四原件合法身份与范围、完整复跑及P4独立复验待证；未独立核验预检日志。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T15:43:46Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T15:43:46Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-218"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-221",
+      "record_source": "A1",
+      "record_type": "USER_REPORTED_DELIVERY_ACCESSIBILITY_ISSUE",
+      "role": "P2",
+      "title": "P2交付弹窗不可复制且正文未列路径",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md",
+        "commit": null,
+        "blob_sha": "03ae4220b80c71cbfdf9afe379a49b4675427364",
+        "line_start": 11,
+        "line_end": 15,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L11-L15"
+      },
+      "status": "ARTIFACT_LOCATION_UNCONFIRMED_NOTIFICATION_FIX_RECOMMENDED",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户直接报告、P1截图、A1协调建议及用户裁决；执行端原件未独立复验",
+      "result_summary": "用户报告P2称任务已完成，但交付路径仅在不可复制弹窗中，正文没有精确地址，无法定位交付文件；未提供足够信息识别具体ZIP，不将其推定为D11回执或其他包。A1形成P2补报指令：正文独立可复制代码块列ZIP完整绝对路径、父目录、文件名、大小、成员数、SHA256、目标窗口及实存可读状态；仅修复交付定位，不重封、不修改冻结ZIP、不重复研发。",
+      "remaining_issues": "具体交付物身份、实际路径、用户下载/转交及通知整改执行待证。A2-019所记D11后到核验保留，不因本报告推定该包即D11。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T15:43:46Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T15:43:46Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-221",
+        "A1-TL-20261207-217"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-222",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "五窗统一交付规范：浏览器优先、原生链接第二、可复制路径强制保底",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md",
+        "commit": null,
+        "blob_sha": "03ae4220b80c71cbfdf9afe379a49b4675427364",
+        "line_start": 17,
+        "line_end": 21,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L17-L21"
+      },
+      "status": "DELIVERY_PRIORITY_USER_CONFIRMED_POLICY_ACTIVE_IMPLEMENTATION_UNVERIFIED",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户直接报告、P1截图、A1协调建议及用户裁决；执行端原件未独立复验",
+      "result_summary": "用户明确调整交付方式顺序：1普通浏览器直接下载（首选），核验Downloads实际落盘、大小及SHA256；2客户端支持的蓝色原生可点击文件链接，通过三点菜单在Windows文件资源管理器定位；3正文独立可复制代码块提供完整绝对路径及父目录，任何情况下强制保底。可行时同时提供三种。中文实际弹窗保留为提醒/决策，禁止作为唯一地址渠道；正文同步实际下载状态、原生链接（支持时）、路径、文件名、大小、成员数、SHA256及目标窗口。浏览器失败切换原生链接并保留路径；不得伪造链接/宣称仅启动下载即成功，不因通知失败重封或覆盖原ZIP，不绕过安全访问限制或公开敏感材料。适用P0–P4所有阶段、周期、增量/最终及跨窗交付；A1已形成修订版统一指令，用户无需记忆或手抄路径。",
+      "remaining_issues": "各窗实际接收和落实新规范待证；不单独要求报告或ZIP，不新增正式研发轮次、不减任务量、不改安全验收。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T15:43:46Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T15:43:46Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-219",
+        "A2-TL-20261207-019"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-223",
+      "record_source": "A1",
+      "record_type": "USER_DECISION",
+      "role": "ALL",
+      "title": "用户授权本次交付规范及后到进展同步",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md",
+        "commit": null,
+        "blob_sha": "03ae4220b80c71cbfdf9afe379a49b4675427364",
+        "line_start": 23,
+        "line_end": 27,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L23-L27"
+      },
+      "status": "ONE_TIME_LEDGER_SYNC_AUTHORIZED_DEFAULT_NO_WRITE_AFTER",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "用户直接报告、P1截图、A1协调建议及用户裁决；执行端原件未独立复验",
+      "result_summary": "用户明确授权本次向云端总账同步信息。A1按最新446条基线增量登记P1预检、P2交付定位问题及统一交付顺序；保留A2-019 D11核验记录，不重复同步历史。仅项目记忆文档，无工程、执行端或后台授权。",
+      "remaining_issues": "完成或中止恢复默认不写入；原78任务、17依赖、正式0/78、四窗READY false、62真实场景未验、STOP/7.5 NOT_ACCEPTED/8/9 NOT_RUN及安全预算轮次门禁不变。",
+      "change_reason": "用户本次一次性同步授权",
+      "duplicate_policy": "不新增正式任务或工程验收信用"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -17954,6 +18124,10 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-220",
+    "A1-TL-20261207-221",
+    "A1-TL-20261207-222",
+    "A1-TL-20261207-223",
     "A2-TL-20261207-019",
     "A1-TL-20261207-210",
     "A1-TL-20261207-211",

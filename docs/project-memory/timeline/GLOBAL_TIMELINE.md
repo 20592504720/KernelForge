@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 446 条来源索引记录（409 条有事件日期或原章节日期、37 条日期不确定）。原445条及原字段保留，本次A2单次授权增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 450 条来源索引记录（413 条有事件日期或原章节日期、37 条日期不确定）。原446条及原字段保留，本次A1单次授权增量4条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -520,6 +520,10 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-07（DATE） | A1 · P3/ALL | [A1-TL-20261207-217](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L47-L51) P3触发100模型轮限制及五窗统一不再compact恢复规则 | 2026-12-07T15:29:06Z |
 | 2026-12-07（DATE） | A1 · P4/P1/P3 | [A1-TL-20261207-218](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L53-L57) P4 D10闭包阻塞及P1 P0附件缺失双路径协调 | 2026-12-07T15:29:06Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-219](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L59-L63) 用户授权本次后到证据、会话恢复规则及协调事项同步 | 2026-12-07T15:29:06Z |
+| 2026-12-07（DATE） | A1 · P1/P4 | [A1-TL-20261207-220](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L5-L9) P1原环境Worker导入预检通过及P0附件仍缺 | 2026-12-07T15:43:46Z |
+| 2026-12-07（DATE） | A1 · P2 | [A1-TL-20261207-221](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L11-L15) P2交付弹窗不可复制且正文未列路径 | 2026-12-07T15:43:46Z |
+| 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-222](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L17-L21) 五窗统一交付规范：浏览器优先、原生链接第二、可复制路径强制保底 | 2026-12-07T15:43:46Z |
+| 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-223](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/DELIVERY_ACCESSIBILITY_AND_P1_PREFLIGHT_ZH.md#L23-L27) 用户授权本次交付规范及后到进展同步 | 2026-12-07T15:43:46Z |
 | 2026-12-07（日期） | A2 · P0 | [A2-H-017](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227) UCI G0基线及母子包差异 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-025](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331) 会话恢复与附件准入 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-026](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344) UCI 14项与本地28项 | 2026-12-07T11:02:52Z |
