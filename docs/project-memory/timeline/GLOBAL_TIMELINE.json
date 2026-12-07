@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T11:59:19Z",
+  "generated_utc": "2026-12-07T12:07:42Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 392,
-    "dated": 355,
+    "total": 393,
+    "dated": 356,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 238,
+    "registration_known": 239,
     "registration_unknown": 154,
     "a1_increment": 173,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 10
+    "a2_post_timeline_increment": 11
   },
   "source_manifest": [
     {
@@ -75,6 +75,13 @@
       "commit": null,
       "blob_sha": "b48ac100a48c7f5aa5d365c9a4f429e7d97f7fda",
       "base_commit": "a2548cc70a134fddc2c910565565058f1ecae15e",
+      "source": "A2"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md",
+      "commit": null,
+      "blob_sha": "143f45c903fcfe3e9aa8936f04c072c309dc18e5",
+      "base_commit": "769fb4998f4d288bb9ae82b6c215f46503a35b39",
       "source": "A2"
     }
   ],
@@ -12803,6 +12810,51 @@
       "remaining_issues": "补丁错误详情、实际修改目标及现时文件摘要、原ZIP及服务状态、实际交付结果均待核。",
       "change_reason": "用户本次单独授权历史查询与异常同步",
       "duplicate_policy": "可能同一持续故障，不重复计独立事故或验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T12:07:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T12:07:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261207-011",
+        "A2-TL-20261207-007",
+        "A2-H-025",
+        "A2-H-049",
+        "A2-TL-20261207-010"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-012",
+      "record_source": "A2",
+      "record_type": "USER_DECISION",
+      "role": "P1",
+      "title": "用户裁决：五窗统一研发结束后P1必须定位并尝试修复重复补丁失败",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_INSTRUCTION",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md",
+        "commit": null,
+        "blob_sha": "143f45c903fcfe3e9aa8936f04c072c309dc18e5",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9"
+      },
+      "status": "MANDATORY_DEFERRED_REMEDIATION_NOT_DISPATCHED",
+      "task_ids": [
+        "KF-UCI-01",
+        "P1_PATCH_FAILURE_POST_CYCLE"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户本次直接裁决；A2-TL-20261207-011历史证据入口",
+      "result_summary": "用户明确要求等待五窗口本轮统一研发结束，必须由第2号会话窗口P1定位连续补丁失败问题所在并尝试修复。本次仅登记后置必办事项，不提前打断或新增本轮研发任务，不认定问题已解决。启动条件为本轮五窗口统一研发实际收尾、管理端核对状态后安排P1执行；不要求所有正式验收先通过才启动故障定位。后续执行应保留既有失败回执、实际工具错误及目标文件身份、版本与合法脱敏上下文；对照archive_common.py读取后的连续补丁失败、较早同一交付故障，区分补丁内容/上下文/编码换行/路径权限/安全守卫/工具调用及Provider传输等可能层级，先在P1获准隔离范围进行可重复最小复现、定位证据、针对根因尝试最小修复，再执行正负测试、回归及实际适用的补丁调用验证；不得将猜测当根因，不能将P4历史空补丁自动归并。若属于共享工具、外部Provider或需扩大权限，则先形成证据及最小方案，提交用户授权，不绕过守卫、不擅改共享服务或其他窗口。修复成功需可复核证据；未成功则如实报告已尝试路线、剩余原因与责任方，不以报告代替实际尝试。保留原冻结ZIP及现有任务、预算、轮次、安全门禁。上述实施与验收建议为A2拟定方向，具体执行合同后续根据实际收尾证据制定，不表示已派发。",
+      "remaining_issues": "五窗本轮实际收尾、P1原始错误回执、根因复现、修复尝试与复验均待后续实际执行。",
+      "change_reason": "用户本次明确授权登记后置必办整改",
+      "duplicate_policy": "关联原故障，不重复计事故或正式验收信用"
     }
   ],
   "undated_records": [
@@ -14100,6 +14152,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261207-012",
     "A2-TL-20261207-011",
     "A2-TL-20261207-002",
     "A2-TL-20261207-003",
@@ -14341,5 +14394,5 @@
   ],
   "a1_increment_base_commit": "8a6d7ddf5f702f2c48a5eb0613a88df8bbc5664b",
   "a1_coverage_base_commit": "3296c525bdd0e2927c160f4ac0c7bad57d9605da",
-  "a2_post_timeline_base_commit": "a2548cc70a134fddc2c910565565058f1ecae15e"
+  "a2_post_timeline_base_commit": "769fb4998f4d288bb9ae82b6c215f46503a35b39"
 }

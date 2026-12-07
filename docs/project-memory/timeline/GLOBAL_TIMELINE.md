@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 392 条来源索引记录（355 条有事件日期或原章节日期、37 条日期不确定）。原391条保留，本次A2增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 393 条来源索引记录（356 条有事件日期或原章节日期、37 条日期不确定）。原392条保留，本次A2增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -19,6 +19,10 @@ A2本次授权同步 2026-12-07T11:53:11Z：[后到事实与管理限制](../a2/
 
 
 A2本次授权补录 2026-12-07T11:59:19Z：[P1连续补丁失败及历史对账](../a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md)。完成后恢复只读。
+
+
+
+A2本次授权补录 2026-12-07T12:07:42Z：[P1后置必办整改](../a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md)。完成后恢复只读。
 
 
 ## 2026-11-20
@@ -482,6 +486,7 @@ A2本次授权补录 2026-12-07T11:59:19Z：[P1连续补丁失败及历史对账
 | 2026-12-07（日期） | A2 · P0 | [A2-TL-20261207-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L61-L67) P0最终包三类证据问题及待澄清来源 | 2026-12-07T11:53:11Z |
 | 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/POST_TIMELINE_SYNC_01_ZH.md#L69-L75) 五窗口完成率不足与后续管理纠偏建议 | 2026-12-07T11:53:11Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_FAILURE_FOLLOWUP_ZH.md#L5-L9) P1综合报告交付期间连续补丁失败及历史对账 | 2026-12-07T11:59:19Z |
+| 2026-12-07（日期） | A2 · P1 | [A2-TL-20261207-012](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/P1_PATCH_REMEDIATION_PENDING_ZH.md#L5-L9) 用户裁决：五窗统一研发结束后P1必须定位并尝试修复重复补丁失败 | 2026-12-07T12:07:42Z |
 
 ## 日期未确定的历史索引
 
