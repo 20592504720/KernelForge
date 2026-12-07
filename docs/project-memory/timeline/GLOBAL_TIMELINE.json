@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T13:23:38Z",
+  "generated_utc": "2026-12-07T13:32:02Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 409,
-    "dated": 372,
+    "total": 410,
+    "dated": 373,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 255,
+    "registration_known": 256,
     "registration_unknown": 154,
-    "a1_increment": 188,
+    "a1_increment": 189,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -131,6 +131,13 @@
       "commit": null,
       "blob_sha": "4393799c8cf7f96ee24965b510623c50be8c452a",
       "base_commit": "c254e58039acd40840a905d08f0c150d4c5e6f8c",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261207/P0_P3_AUTH_REQUESTS_AND_P2_TRANSFER_ZH.md",
+      "commit": null,
+      "blob_sha": "428d46b826c26b81e27a5f71a5fa208f9180c114",
+      "base_commit": "dfb89d50748cd394348254445318b265f33fc43c",
       "source": "A1"
     }
   ],
@@ -12744,6 +12751,54 @@
       "duplicate_policy": "不增加正式任务或工程信用，不覆盖A2记录"
     },
     {
+      "recorded_utc": "2026-12-07T13:32:02Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T13:32:02Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-188",
+        "A1-TL-20261207-024",
+        "A1-TL-20261207-182",
+        "A1-TL-20261207-187"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261207-189",
+      "record_source": "A1",
+      "record_type": "USER_OBSERVATION_TRANSFER_REPORT_AND_RECOMMENDATION",
+      "role": "ALL",
+      "title": "P0/P3精确AUTH缺件弹窗及用户报告P2材料已转交P4",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261207/P0_P3_AUTH_REQUESTS_AND_P2_TRANSFER_ZH.md",
+        "commit": null,
+        "blob_sha": "428d46b826c26b81e27a5f71a5fa208f9180c114",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P0_P3_AUTH_REQUESTS_AND_P2_TRANSFER_ZH.md#L5-L7"
+      },
+      "status": "P2_TO_P4_TRANSFER_USER_REPORTED_IDENTITY_PENDING_P0_P3_AUTH_REQUESTS_OPEN",
+      "task_ids": [
+        "KF-UCI-01",
+        "D02",
+        "D03",
+        "D07",
+        "D12",
+        "D13"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户两张截图、用户转交报告、A1-024历史矩阵计数",
+      "result_summary": "用户上传P0与P3现场弹窗，并明确报告3号窗口任务已完成、附件已转交5号窗口。未提供该附件本体、文件名、SHA、CID或接收回执，不能直接认定其为D07或P2全部20项完成、真实采用或正式验收。若经核验为D07，另转交P0/P1/P3。P0缺P1十项AUTH回传义务的精确原ID；原A1-024实物历史统计为AUTH-01×3、03×1、04×1、05×2、08×1、09×1、11×1，共10，非10个自造字段；建议选项1稍后补原ID，独立接口与D03/D04/D05/D14继续，禁止补造。P3缺P0当前候选11文件的来源/许可/可发行范围批准闭包D03及P1要求P3回传的九项AUTH逐ID原申请D12前置；作者报告dr01退出0、RELEASED、旧产物保留原字节，现有捕获仅控制直接子进程，owned树回收需新增实现；建议选项1由A1协调，FLOW-01与独立离线研发继续。P1在安全点优先原D13四项申请，再在同一原始矩阵恢复工作内准备P0十项与P3九项精确请求，合计23项前置申请，可分接收方最小ZIP立即交付，不等待全23项或旧综合归档；不改变既有正式回传方向、原任务量、后置补丁整改时序或准入。P0优先核对P3十一文件合法来源与精确签发范围，真实owner缺失不得自签。原矩阵文件库定向检索未获得准确原件，仍需合法原件恢复。实际弹窗选择、D07身份、P4接收采用及其余材料转交待证。",
+      "remaining_issues": "P2附件身份和接收采用回执、P1精确原申请、P0十一文件合法签发、实际弹窗裁决待证",
+      "change_reason": "新依赖缺件与实际用户报告转交；协调同源原件恢复",
+      "duplicate_policy": "不把转交报告当实际正式验收或全部20项完成"
+    },
+    {
       "recorded_utc": "2026-12-07T11:02:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T11:19:06Z",
@@ -14911,6 +14966,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261207-189",
     "A1-TL-20261207-184",
     "A1-TL-20261207-185",
     "A1-TL-20261207-186",

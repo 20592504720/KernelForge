@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 409 条来源索引记录（372 条有事件日期或原章节日期、37 条日期不确定）。原404条保留，本次A1增量5条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 410 条来源索引记录（373 条有事件日期或原章节日期、37 条日期不确定）。原409条保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -485,6 +485,7 @@ A2本次授权补录 2026-12-07T12:23:45Z：[P1原冻结ZIP再次交付与新汇
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-186](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L25-L33) A1六份任务包实物复核及原五包路径兼容范围纠正 | 2026-12-07T13:23:38Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-187](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L35-L43) S0依赖D13方向澄清及P4 D10实际指令接收后到事实 | 2026-12-07T13:23:38Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-188](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L45-L53) A1专属总账完整性、历史源与时间精度自审 | 2026-12-07T13:23:38Z |
+| 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-189](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P0_P3_AUTH_REQUESTS_AND_P2_TRANSFER_ZH.md#L5-L7) P0/P3精确AUTH缺件弹窗及用户报告P2材料已转交P4 | 2026-12-07T13:32:02Z |
 | 2026-12-07（日期） | A2 · P0 | [A2-H-017](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227) UCI G0基线及母子包差异 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-025](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331) 会话恢复与附件准入 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-026](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344) UCI 14项与本地28项 | 2026-12-07T11:02:52Z |
