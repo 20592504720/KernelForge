@@ -47,8 +47,13 @@ A1于 2026-12-07T14:05:33Z 按用户仅本次授权补录4条，后续继续暂�
 
 A1于 2026-12-07T14:10:25Z 按用户本次授权补录4条，后续继续暂停逐次同步。
 
+A1于 2026-12-07T14:20:09Z 按用户本次授权全量对账，新增3条；原登记保留，完成后继续暂停远端写入。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T14:20:09Z | 无单独修订证据 | A1 | [A1-TL-20261207-202](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md#L5-L9) 用户确认P2与P4 D07双向交换完成 |
+| 2026-12-07T14:20:09Z | 无单独修订证据 | A1 | [A1-TL-20261207-203](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md#L11-L15) 五窗第二轮协同总账全量对账及已知缺口 |
+| 2026-12-07T14:20:09Z | 无单独修订证据 | A1 | [A1-TL-20261207-204](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md#L17-L21) 用户授权本次全量对账同步并保持后续暂停 |
 | 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-198](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L5-L9) 用户报告P3最新版D12回传已转交P1 |
 | 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-199](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L11-L15) P4 D07采用回执触发P2 SENSITIVE_PAYLOAD安全门禁 |
 | 2026-12-07T14:10:25Z | 无单独修订证据 | A1 | [A1-TL-20261207-200](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md#L17-L21) P4历史空补丁及零字节下载根因证据缺失 |

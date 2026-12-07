@@ -97,6 +97,10 @@
 
 [本次增量记录](project-memory/a1/20261207/D12_RETURN_D07_SECURITY_AND_P4_DIAGNOSTICS_ZH.md)：用户报告P3最新版D12已转交P1，待逐ID复审；P4 D07采用回执在P2触发SENSITIVE_PAYLOAD，13项未获P2采用，需合规脱敏重发，不绕过守卫；P4历史19次空补丁和旧浏览器0B下载根因仍UNKNOWN，需合法诊断原件及定向复现整改；D10作者报告已解决文件取用交付，四窗实际转交采用未确认。本次同步后继续暂停逐次写入。时间轴422条，A1 201条。原安全门禁、任务量及A2记录不变。
 
+### A1五窗第二轮全量对账及D07双向交换（2026-12-07T14:20:09Z）
+
+[本次对账与补录](project-memory/a1/20261207/SECOND_ROUND_FULL_LEDGER_RECONCILIATION_ZH.md)：P2/P4 D07双向交换由用户确认完成；安全复扫、实际采用及真实验证仍待证，不解除既有门禁。复查A1-180至201共22条已入JSON及两视图，新增202–204三条，时间轴425条、A1 204条；无法观察五窗实时完整流水，不将未知交付补造为已完成。D10四窗转交、D12逐ID复审、D13正式回传仍待证。用户仅授权本次同步，后续继续暂停写入，原A2档案、任务量、预算、轮次及安全门禁不变。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md
