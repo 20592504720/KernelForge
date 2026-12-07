@@ -54,8 +54,20 @@ A1于 2026-12-07T14:30:13Z 按用户本次授权增量登记5条S0/D10/D07 V2/D1
 
 A2于 2026-12-07T14:41:34Z 经单次授权登记5条自审及补录；原67条的字段增补统一由016记录，原登记及修订时间不改，随后恢复只读。
 
+A1于 2026-12-07T15:29:06Z 按用户本次授权登记10条后到证据、会话恢复及协调记录；原435条保留，完成后恢复默认不写入。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-210](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L5-L9) D10入件92成员核验及D07旧脱敏包回执范围纠正 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-211](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L11-L15) D07扫描器最小独立闭包用户确认已转交P4 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-212](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L17-L21) D10定义闭包增量与D11采用回执两个新包 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-213](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L23-L27) P4六wheel获取失败及用户选择沿用离线协调方案 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-214](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L29-L33) P1新版综合审计ZIP实收复核及五窗既有综合材料5/5 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-215](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L35-L39) P0 AUTH03/AUTH07专项实收及两项摘要冲突 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-216](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L41-L45) P3 S0元数据核验、五Gap历史行动映射及190项局部测试 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-217](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L47-L51) P3触发100模型轮限制及五窗统一不再compact恢复规则 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-218](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L53-L57) P4 D10闭包阻塞及P1 P0附件缺失双路径协调 |
+| 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-219](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L59-L63) 用户授权本次后到证据、会话恢复规则及协调事项同步 |
 | 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L11) P1静置状态及五窗启动顺序的A2补录 |
 | 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L13-L19) P3 D03与D12补件弹窗及独立研发继续建议 |
 | 2026-12-07T14:41:34Z | 无单独修订证据 | A2 | [A2-TL-20261207-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L21-L27) A2原67条来源、时间轴及结构字段复核 |
