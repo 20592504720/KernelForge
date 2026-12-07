@@ -8,7 +8,7 @@
 2. [公共治理与历史](GOVERNANCE_HISTORY.md)、[P0](P0_HISTORY.md)、[P1](P1_HISTORY.md)、[P2](P2_HISTORY.md)、[P3](P3_HISTORY.md)、[P4](P4_HISTORY.md)。
 3. [全部补录事件机器索引](RECORD_INDEX.json)（54条），[实际ZIP身份索引](EVIDENCE_INDEX.json)（46份本次重新计算SHA及CRC通过，另有缺件）。
 4. [UCI原ID及当前范围](UCI_TASK_INDEX.json)（88个任务标题，78执行端+10管理端；62联合引用单列），[缺件及协调说明](MISSING_AND_COORDINATION_ZH.md) / [机器索引](MISSING_AND_COORDINATION.json)（20类）。
-5. 原 [PROJECT_HANDOFF.md](../../PROJECT_HANDOFF.md) 历史§1–17.46及仓库报告；重要执行前再读最新实际候选和合法原始材料。
+5. 原 [PROJECT_HANDOFF.md](../../../PROJECT_HANDOFF.md) 历史§1–17.46及仓库报告；重要执行前再读最新实际候选和合法原始材料。
 
 ## 当前裁定
 
