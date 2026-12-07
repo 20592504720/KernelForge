@@ -31,8 +31,15 @@ A1于 2026-12-07T13:12:18Z 登记首批三项S0依赖交付优先调度1条；�
 
 A1于 2026-12-07T13:17:03Z 登记P0/P4依赖弹窗及协调建议1条；实际裁决待证。
 
+A1于 2026-12-07T13:23:38Z 登记A1专属自审及5条补录/纠偏；原404条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-184](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L5-L13) A1五窗综合审查与研发低效根因分析补录 |
+| 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-185](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L15-L23) 依赖驱动分层并行方案及用户批准前后关系补录 |
+| 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-186](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L25-L33) A1六份任务包实物复核及原五包路径兼容范围纠正 |
+| 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-187](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L35-L43) S0依赖D13方向澄清及P4 D10实际指令接收后到事实 |
+| 2026-12-07T13:23:38Z | 无单独修订证据 | A1 | [A1-TL-20261207-188](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/A1_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L45-L53) A1专属总账完整性、历史源与时间精度自审 |
 | 2026-12-07T13:17:03Z | 无单独修订证据 | A1 | [A1-TL-20261207-183](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/P0_P4_DEPENDENCY_POPUPS_ZH.md#L5-L7) P0与P4依赖弹窗及独立研发优先协调建议 |
 | 2026-12-07T13:12:18Z | 无单独修订证据 | A1 | [A1-TL-20261207-182](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md#L5-L7) S0首批三项跨窗口依赖交付优先调度 |
 | 2026-12-07T13:07:12Z | 无单独修订证据 | A1 | [A1-TL-20261207-181](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/FIVE_WINDOW_INTAKE_POPUPS_ZH.md#L5-L7) 五窗任务包接收弹窗及P1 ASCII路径合规重新发行 |
