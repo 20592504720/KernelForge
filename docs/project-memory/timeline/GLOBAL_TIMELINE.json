@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-07T15:29:06Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-07T15:34:32Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 445,
-    "dated": 408,
+    "total": 446,
+    "dated": 409,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 291,
+    "registration_known": 292,
     "registration_unknown": 154,
     "a1_increment": 219,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 17
+    "a2_post_timeline_increment": 18
   },
   "source_manifest": [
     {
@@ -210,6 +210,14 @@
       "blob_sha": "1fa185c09a7bf340ed09c7cd33580a5957324303",
       "base_commit": "3e83468039bf8662f6b7d661da324ffd1e23cf57",
       "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a2/20261207/D11_P2_P1_METADATA_VERIFICATION_ZH.md",
+      "commit": null,
+      "blob_sha": "824050a0184ccc4a602e034e12ccef6757162bd3",
+      "base_commit": "c376c692741956cd6b5f6c6f67dd964e69f68a8d",
+      "source": "A2",
+      "scope": "D11 reported verification and pending return receipt; one-time authorization"
     }
   ],
   "dated_records": [
@@ -16606,6 +16614,49 @@
       "remaining_issues": "新综合4/5，P1待证，真实候选、权威、采用及复扫尚缺。",
       "change_reason": "用户本次单次授权A2自审与纠偏",
       "duplicate_policy": "管理补录与历史关联，不重复计工程信用"
+    },
+    {
+      "recorded_utc": "2026-12-07T15:34:32Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-07T15:34:32Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261207-195",
+        "A1-TL-20261207-208",
+        "A1-TL-20261207-212"
+      ],
+      "supersedes": null,
+      "id": "A2-TL-20261207-019",
+      "record_source": "A2",
+      "record_type": "REPORTED_DEPENDENCY_EVIDENCE_VERIFICATION",
+      "role": "P2/P1",
+      "title": "D11 P2核验P1三项安全元数据采用证据及回执待登记",
+      "event_date_text": "2026-12-07",
+      "event_start_date": "2026-12-07",
+      "event_end_date": "2026-12-07",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_USER_REPORT",
+      "source": {
+        "path": "docs/project-memory/a2/20261207/D11_P2_P1_METADATA_VERIFICATION_ZH.md",
+        "commit": null,
+        "blob_sha": "824050a0184ccc4a602e034e12ccef6757162bd3",
+        "line_start": 5,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/D11_P2_P1_METADATA_VERIFICATION_ZH.md#L5-L11"
+      },
+      "status": "P2_REPORTED_P1_METADATA_EVIDENCE_VERIFIED_RETURN_ACK_PENDING_FORMAL_BLOCKED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D11"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "KernelForge-P2-D11-P1-Metadata-Adoption-Verification-20261207.zip; 72778 bytes; 33 members; SHA256 021fcaab820edc75e351dd630a67c19a6decf6028a9b7d41c97d9c694d05106e",
+      "result_summary": "P2报告P1三项安全元数据接收、采用及消费证据已核验；22成员准入、13原成员一致、两个AUTH批次独立；8项合成门禁仅源码对照未重跑。回执含recover接口勘误；P2报告增量ZIP完整性通过，A2本次未独立重验。冻结包不变。",
+      "remaining_issues": "P2→P1回执实际转交、P1登记和勘误采用待确认；独立原生运行、产品回归、专业复审、SDK采用、真实业务消费及正式准入未通过或未验；原100轮累计事实、预算、UNKNOWN预留及可信slots未知，global_headroom=null；P2正式0/20 PARTIAL_BLOCKED。",
+      "change_reason": "用户本次单次授权同步D11后到事实，完成或中止恢复A2只读",
+      "duplicate_policy": "后续核验回执，关联原材料和采用反馈，不重复计工程信用"
     }
   ],
   "undated_records": [
@@ -17903,6 +17954,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261207-019",
     "A1-TL-20261207-210",
     "A1-TL-20261207-211",
     "A1-TL-20261207-212",

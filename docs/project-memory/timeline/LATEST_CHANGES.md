@@ -56,8 +56,11 @@ A2于 2026-12-07T14:41:34Z 经单次授权登记5条自审及补录；原67条�
 
 A1于 2026-12-07T15:29:06Z 按用户本次授权登记10条后到证据、会话恢复及协调记录；原435条保留，完成后恢复默认不写入。
 
+A2于 2026-12-07T15:34:32Z 经用户单次授权登记1条D11后到核验回执，原445条保留，完成或中止恢复只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T15:34:32Z | 无单独修订证据 | A2 | [A2-TL-20261207-019](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/D11_P2_P1_METADATA_VERIFICATION_ZH.md#L5-L11) D11 P2核验P1三项安全元数据采用证据及回执待登记 |
 | 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-210](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L5-L9) D10入件92成员核验及D07旧脱敏包回执范围纠正 |
 | 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-211](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L11-L15) D07扫描器最小独立闭包用户确认已转交P4 |
 | 2026-12-07T15:29:06Z | 无单独修订证据 | A1 | [A1-TL-20261207-212](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/SECOND_ROUND_LATE_EVIDENCE_AND_SESSION_RECOVERY_ZH.md#L17-L21) D10定义闭包增量与D11采用回执两个新包 |

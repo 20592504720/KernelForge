@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 445 条来源索引记录（408 条有事件日期或原章节日期、37 条日期不确定）。原435条及原字段保留，本次A1增量10条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 446 条来源索引记录（409 条有事件日期或原章节日期、37 条日期不确定）。原445条及原字段保留，本次A2单次授权增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -550,6 +550,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L21-L27) A2原67条来源、时间轴及结构字段复核 | 2026-12-07T14:41:34Z |
 | 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L29-L35) A2原46份归档实物重核及后到证据索引补齐 | 2026-12-07T14:41:34Z |
 | 2026-12-07（日期） | A2 · ALL | [A2-TL-20261207-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md#L37-L43) A2旧当前状态导航及后到依赖投影纠偏 | 2026-12-07T14:41:34Z |
+| 2026-12-07（DATE） | A2 · P2/P1 | [A2-TL-20261207-019](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261207/D11_P2_P1_METADATA_VERIFICATION_ZH.md#L5-L11) D11 P2核验P1三项安全元数据采用证据及回执待登记 | 2026-12-07T15:34:32Z |
 
 ## 日期未确定的历史索引
 
