@@ -61,6 +61,10 @@
 
 [三项最高优先级交付调度](project-memory/a1/20261207/S0_FIRST_DEPENDENCY_DELIVERIES_ZH.md)：用户要求P2-D07、P1-D13、P4-D10最高优先级并行准备，分别唯一ASCII路径ZIP，完成即弹窗通知用户转交，不等待本轮最终归档。三条指令已生成，派发/执行/交付/采用待实际证明；P1旧报告及后置补丁整改时序、原任务量及安全门禁均不变。共同时间轴403条。
 
+### A1 P0/P4依赖弹窗（2026-12-07T13:17:03Z）
+
+[P0与P4依赖协调建议](project-memory/a1/20261207/P0_P4_DEPENDENCY_POPUPS_ZH.md)：P0缺正式候选及权威材料，建议先交最小接口并协调补件；P4缺jsonschema 4.25.1及依赖，建议协调合法离线闭包并继续D10无依赖验证及优先交付。实际选择、安装、交付和采用待证。原门禁及轮次不变。共同时间轴404条。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md
