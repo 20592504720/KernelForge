@@ -43,8 +43,14 @@ A1于 2026-12-07T13:45:09Z 登记D07三窗转交及D03补件1条。
 
 A1于 2026-12-07T13:56:55Z 登记D12元数据补件及D10交付故障1条。
 
+A1于 2026-12-07T14:05:33Z 按用户仅本次授权补录4条，后续继续暂停逐次同步。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-194](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L5-L9) D10本地文件已定位及P1 D07静态回执路由 |
+| 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-195](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L11-L15) P2 D11三项原申请接收核验及预算与容量权威缺口 |
+| 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-196](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L17-L21) P4 D07本地TEST_ONLY采用回执与13项消费者验证 |
+| 2026-12-07T14:05:33Z | 无单独修订证据 | A1 | [A1-TL-20261207-197](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L23-L27) 用户暂停逐次总账同步及本次一次性同步授权 |
 | 2026-12-07T13:56:55Z | 无单独修订证据 | A1 | [A1-TL-20261207-193](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md#L5-L7) D12接收后精确元数据缺口与D10实际交付故障 |
 | 2026-12-07T13:45:09Z | 无单独修订证据 | A1 | [A1-TL-20261207-192](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D07_THREE_TRANSFERS_AND_D03_REQUEST_ZH.md#L5-L7) D07已转交三窗用户报告及P0 D03当前候选补件 |
 | 2026-12-07T13:40:36Z | 无单独修订证据 | A1 | [A1-TL-20261207-191](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D07_TRANSFER_CORRECTION_ZH.md#L5-L7) 用户纠正P4此前收到D13而非D07 |

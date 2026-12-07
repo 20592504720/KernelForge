@@ -89,6 +89,10 @@
 
 [最新依赖协调](project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md)：P3作者报告已收到D12九项原申请，AUTH-03四项依赖身份与AUTH-07五项Gap映射/签发证据仍缺，建议选项1协调并继续独立研发。D10作者报告构建完成但用户无法取得文件，实际交付受阻。时间轴414条。
 
+### A1一次性同步与最新交付状态（2026-12-07T14:05:33Z）
+
+[本次补录及同步暂停裁决](project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md)：D10本地位置已找到（用户报告），四窗转交/采用待证；P1 D07静态回执应回P2；P2 D11三原申请已定位、两项权威事实缺失；P4 D07作者报告13/13消费者验证通过，限定TEST_ONLY，REAL_VERIFIED=false，待转交P2及真实验证。用户仅授权本次同步，完成后继续暂停逐次远端写入。全局时间轴418条，A1 197条。原安全门禁、任务分母和A2记录不变。
+
 - 初版：2026-11-27（UTC+08:00）
 - 仓库：20592504720/KernelForge；主开发分支：stage1/initial-foundation；PR #1
 - 本文位置：独立文档分支 docs/project-memory 的 docs/PROJECT_HANDOFF.md

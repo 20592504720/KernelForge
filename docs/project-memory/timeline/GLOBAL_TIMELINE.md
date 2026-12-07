@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 414 条来源索引记录（377 条有事件日期或原章节日期、37 条日期不确定）。原413条保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 418 条来源索引记录（381 条有事件日期或原章节日期、37 条日期不确定）。原414条保留，本次A1增量4条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -490,6 +490,10 @@ A2本次授权补录 2026-12-07T12:23:45Z：[P1原冻结ZIP再次交付与新汇
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-191](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D07_TRANSFER_CORRECTION_ZH.md#L5-L7) 用户纠正P4此前收到D13而非D07 | 2026-12-07T13:40:36Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-192](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D07_THREE_TRANSFERS_AND_D03_REQUEST_ZH.md#L5-L7) D07已转交三窗用户报告及P0 D03当前候选补件 | 2026-12-07T13:45:09Z |
 | 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-193](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/D12_METADATA_AND_D10_DELIVERY_BLOCKER_ZH.md#L5-L7) D12接收后精确元数据缺口与D10实际交付故障 | 2026-12-07T13:56:55Z |
+| 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-194](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L5-L9) D10本地文件已定位及P1 D07静态回执路由 | 2026-12-07T14:05:33Z |
+| 2026-12-07（DATE） | A1 · P2 | [A1-TL-20261207-195](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L11-L15) P2 D11三项原申请接收核验及预算与容量权威缺口 | 2026-12-07T14:05:33Z |
+| 2026-12-07（DATE） | A1 · P4 | [A1-TL-20261207-196](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L17-L21) P4 D07本地TEST_ONLY采用回执与13项消费者验证 | 2026-12-07T14:05:33Z |
+| 2026-12-07（DATE） | A1 · ALL | [A1-TL-20261207-197](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261207/ONE_TIME_DELIVERY_SYNC_ZH.md#L23-L27) 用户暂停逐次总账同步及本次一次性同步授权 | 2026-12-07T14:05:33Z |
 | 2026-12-07（日期） | A2 · P0 | [A2-H-017](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L215-L227) UCI G0基线及母子包差异 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-025](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L319-L331) 会话恢复与附件准入 | 2026-12-07T11:02:52Z |
 | 2026-12-07（日期） | A2 · P1 | [A2-H-026](https://github.com/20592504720/KernelForge/blob/24b6a039c48518568af74c702b6cbd144725c48d/docs/project-memory/a2/20261207/RECORD_INDEX.json#L332-L344) UCI 14项与本地28项 | 2026-12-07T11:02:52Z |
