@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:57:50Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-08T14:07:20Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 514,
-    "dated": 477,
+    "total": 516,
+    "dated": 479,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 360,
+    "registration_known": 362,
     "registration_unknown": 154,
-    "a1_increment": 281,
+    "a1_increment": 283,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -375,6 +375,14 @@
       "base_commit": "0dfb7367b575c96df39cbd5dac1b296d67ec24d9",
       "source": "A2",
       "scope": "independent A2 intake and precise language integrity findings"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P0_D04_P3_RECEIPT_P1_SENSITIVE_BLOCK_ZH.md",
+      "commit": null,
+      "blob_sha": "b1a46662d5e0dad6a9831c9733703798a06b8e2c",
+      "base_commit": "b1c577b11b3fb3edb5af63b17e6b4e63c40799b0",
+      "source": "A1",
+      "scope": "D04 P3 receipt and P1 blocked admission"
     }
   ],
   "dated_records": [
@@ -17280,6 +17288,90 @@
       "duplicate_policy": "不新增正式任务或工程验收信用"
     },
     {
+      "id": "A1-TL-20261208-059",
+      "record_source": "A1",
+      "role": "P0/P3",
+      "record_type": "ARTIFACT_RECEIVER_READBACK",
+      "title": "P0→P3 D04实际接收及只读核验回执",
+      "event_date_text": "2026-12-08T13:52:00.664357Z",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": "2026-12-08T13:52:00.664357Z",
+      "event_at_range_utc": null,
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "EXPLICIT_RECEIPT_OBSERVATION_TIME_NOT_TRANSFER_TIME",
+      "recorded_utc": "2026-12-08T14:07:20Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T14:07:20Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P0_D04_P3_RECEIPT_P1_SENSITIVE_BLOCK_ZH.md",
+        "commit": null,
+        "blob_sha": "b1a46662d5e0dad6a9831c9733703798a06b8e2c",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_D04_P3_RECEIPT_P1_SENSITIVE_BLOCK_ZH.md#L5-L7"
+      },
+      "status": "RECEIVER_VERIFIED_READONLY_BUSINESS_RESPONSE_PENDING",
+      "task_ids": [
+        "D04",
+        "KF-R03-P0-W01-REQ-P3-W04-D04-20261208-001"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "JSON 2072B/7c5ff8abbe5f8dddb51bdba86345c7151ad48a427113aef72eb99a02804d85e7；原ZIP b7cebc56c190f3d996fd3e555821e7335cdd96d1f809c2a53bd1bb593cc48f6b",
+      "result_summary": "P3实际只读接收，归档身份与A1一致；业务响应未提供。",
+      "remaining_issues": "P3合法发行/接口/consumer/差异响应、P0接收、P2资源及执行准入待证。",
+      "change_reason": "补录P3两份实际接收回执",
+      "related_ids": [
+        "A1-TL-20261208-058",
+        "A2-TL-20261208-006"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "独立接收方不同状态，不重复计原制品或正式信用"
+    },
+    {
+      "id": "A1-TL-20261208-060",
+      "record_source": "A1",
+      "role": "P0/P1",
+      "record_type": "ARTIFACT_FAILURE_AND_IDENTITY_REVIEW",
+      "title": "P0→P1 D04内容准入失败及Manifest身份差异",
+      "event_date_text": "2026-12-08T13:58:22.532806Z",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": "2026-12-08T13:58:22.532806Z",
+      "event_at_range_utc": null,
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "EXPLICIT_RECEIPT_OBSERVATION_TIME_NOT_TRANSFER_TIME",
+      "recorded_utc": "2026-12-08T14:07:20Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T14:07:20Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P0_D04_P3_RECEIPT_P1_SENSITIVE_BLOCK_ZH.md",
+        "commit": null,
+        "blob_sha": "b1a46662d5e0dad6a9831c9733703798a06b8e2c",
+        "line_start": 9,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_D04_P3_RECEIPT_P1_SENSITIVE_BLOCK_ZH.md#L9-L11"
+      },
+      "status": "RECEIPT_REPORTED_CONTENT_ADMISSION_BLOCKED_MANIFEST_IDENTITY_MISMATCH",
+      "task_ids": [
+        "D04",
+        "exec_c12677fb6ec842bf913f0a82fc4c7547"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "failure.json 461B/db4af49cbcfd74616c3ef7816150ace3062ae968c5a7102c4a9efec0b943e19a；两同名manifest摘要差异",
+      "result_summary": "P1内容扫描阻塞，未计算原包摘要；A1发现上传manifest与原包同名成员非同字节，原因未知；未绕过扫描。",
+      "remaining_issues": "适用owner安全裁决、合法新包、P1新执行身份及正确清单绑定待证；不重试旧失败。",
+      "change_reason": "P1失败回执与上传manifest实物核对",
+      "related_ids": [
+        "A1-TL-20261208-058",
+        "A2-TL-20261208-006"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "独立接收方不同状态，不重复计原制品或正式信用"
+    },
+    {
       "recorded_utc": "2026-12-07T16:04:52Z",
       "last_updated_utc": null,
       "indexed_utc": "2026-12-07T16:04:52Z",
@@ -20969,6 +21061,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-059",
+    "A1-TL-20261208-060",
     "A2-TL-20261208-006",
     "A1-TL-20261208-058",
     "A1-TL-20261208-056",
