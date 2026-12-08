@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T10:15:38Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-08T10:31:42Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 495,
-    "dated": 458,
+    "total": 498,
+    "dated": 461,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 341,
+    "registration_known": 344,
     "registration_unknown": 154,
-    "a1_increment": 264,
+    "a1_increment": 267,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -283,6 +283,13 @@
       "base_commit": "18b4176c00a657f12f20b0273dd657e3751102e4",
       "source": "A2",
       "scope": "user standing A2 ledger authorization and A1 sync precedence; preserve A1 authorization and historical policy"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md",
+      "commit": null,
+      "blob_sha": "0e8a3bb0cb9ad64d6f532da3b72c4dd11811694d",
+      "base_commit": "a38e49a420ec8ac6f77254f523678e6c59447b8b",
+      "source": "A1"
     }
   ],
   "dated_records": [
@@ -18771,6 +18778,132 @@
       ],
       "supersedes": "此前A2逐次授权限制的现行效力及A1-041中A2权限不变的部分（历史不删）",
       "duplicate_policy": "授权政策变更，不增加工程任务或验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-08T10:31:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T10:31:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261208-026",
+        "A1-TL-20261208-028",
+        "A1-TL-20261208-030",
+        "A1-TL-20261208-040"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-042",
+      "record_source": "A1",
+      "record_type": "REPORT_CLOSEOUT_REVIEW",
+      "role": "P4",
+      "title": "P4最终定向补充实物复审及报告限定接受",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md",
+        "commit": null,
+        "blob_sha": "0e8a3bb0cb9ad64d6f532da3b72c4dd11811694d",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md#L5-L9"
+      },
+      "status": "ACCEPTED_WITH_DOCUMENTED_LIMITATIONS",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "本会话用户回执及实际ZIP只读核验",
+      "result_summary": "用户转交P4回执并上传KernelForge-P4-Round02-Targeted-P4-Supplement-20261208-0001.zip。P4报告Downloads与冻结副本一致、独立进程读回及扫描通过；A1本次实际读取ZIP：186928B、SHA256 6e144723683e778872ec76a5951c216dacb2c4d7c9a99e32e4956b37a0432e50、8成员、展开3755167B、CRC通过、6载荷manifest及7摘要精确匹配、8解压读回、5 JSON解析、无重复/大小写碰撞/非普通文件/加密或路径穿越。V2实物6234901B/2189成员/CRC通过，SHA256 cea45ef6a0ef0e16a29169f0825f75e32697639b86d72aee9632833dec132b53，与补充绑定一致；V1外层原件未独立取得，保持作者声明。FR-P4-01：五份损坏父成员摘要5/5一致，976个ASCII问号保留，准确原文未恢复、仅有受限来源检索与明确缺失裁决；补充中新写说明可读，01 JSON中问号为引用损坏原文，不是新增乱码。FR-P4-02：独立比对原行动147/147、任务88/88、义务159/159完整对象相同；333行动到任务边、70到义务边均与原行动ID集合一致，双向反查一致，覆盖86/88任务、25/159义务；147全部有历史任务/义务边，16项UCI直接绑定仍未证、UCI06五短标签别名未知；原8进行中139未开始与后到5静态未运行独立不累加。FR-P4-03：362原观察ID唯一且完整原对象362/362匹配，355 PASS/4 FAIL/3 BLOCKED；127断言、43 CID、170结束时间缺口的ID集合均与V2实物相同；38断言有静态来源裁决（34动态向量、2保存副本、2接收方断言），89未知（60原敏感源码未准入、29原精确源码缺），不升级为执行证据。14个测试证据路径/摘要匹配，3个同运行PLAN指纹按保留编码独立重算匹配但不是产品CID；170条worker完成时间与父证据匹配但不是case结束时间，43及170原空值不填。FR-P4-04：实读E00868为0字节非JSON，原身份保留。FR-P4-05：最新P0冻结c393及P4所引P0联合回执JSON摘要匹配，原801029B/423成员附件仍仅报告中的原件接收证据，未重传、未独立重开该附件本体、不提升权威/业务/正式信用。FR-P4-06：R26/R27仅回执JSON身份，外层ZIP未知。A1接受最终补充和报告，停止重复封包或搜索；未执行包内代码、未重跑产品。",
+      "remaining_issues": "五份原文恢复、UCI映射、89断言、43产品CID、170单例结束时间、R26/R27外层身份、真实消费者/独立测试/四环境/长稳及原质量门禁仍未关闭。P4正式0/16、P1正式0/14、READY_FOR_P2=false、H07=SECURITY_STOP。",
+      "change_reason": "A1常设授权下新增实质事件并接收A2后到裁决",
+      "duplicate_policy": "区分作者报告、实物核验、管理接受及工程信用，不重复历史运输"
+    },
+    {
+      "recorded_utc": "2026-12-08T10:31:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T10:31:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261208-028",
+        "A1-TL-20261208-037",
+        "A1-TL-20261208-039",
+        "A1-TL-20261208-036",
+        "A1-TL-20261208-042"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-043",
+      "record_source": "A1",
+      "record_type": "MANAGEMENT_CROSS_RECONCILIATION",
+      "role": "ALL",
+      "title": "五窗第二轮全量报告管理收尾完成",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md",
+        "commit": null,
+        "blob_sha": "0e8a3bb0cb9ad64d6f532da3b72c4dd11811694d",
+        "line_start": 11,
+        "line_end": 15,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md#L11-L15"
+      },
+      "status": "FIVE_OF_FIVE_REPORTS_ACCEPTED_WITH_LIMITATIONS_ROUND03_NOT_DISPATCHED",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "本会话用户回执及实际ZIP只读核验",
+      "result_summary": "五窗报告材料收集5/5、管理接受5/5（P0、P1、P2、P3、P4均限定接受），本轮报告整改结束，不再要求重复封包、重复转交或补报告。P1增量实物未取得、P3恢复检查点仅作者回执、P4五份原文UNKNOWN等限制继续保留，不计为工程完成。P3恢复RECOVERY_PARTIAL允许接收任务，执行仍需对应准入。原78任务报告覆盖，正式0/78、四供给窗READY false、真实自动指令0/20、附件0/20、联合62未验、构建STOP、7.5 NOT_ACCEPTED、8/9 NOT_RUN、L2未接受、L3禁用、资源/凭据/轮次/H07安全门禁不变；UNKNOWN不释放不重放。现具备A1集中制定第三轮任务书的资料基础；第三轮未派发、未启动。重点保留P0真实运行闭包、P1宿主/原860义务/AUTH/REPORT-PATCH-POSTCLOSEOUT、P2真实通信及终态、P3核心工作包24/36目标31及真实消费者、P4独立质量门禁/历史映射和P2/P4共同编码治理；原依赖及历史义务分母不缩减。",
+      "remaining_issues": "管理收尾100%不代表工程完成率；仍待第三轮明确任务书、权限和实际研发验证。",
+      "change_reason": "A1常设授权下新增实质事件并接收A2后到裁决",
+      "duplicate_policy": "区分作者报告、实物核验、管理接受及工程信用，不重复历史运输"
+    },
+    {
+      "recorded_utc": "2026-12-08T10:31:42Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T10:31:42Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A2-TL-20261208-004",
+        "A1-TL-20261208-041"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-044",
+      "record_source": "A1",
+      "record_type": "MANAGEMENT_POLICY_ACKNOWLEDGEMENT",
+      "role": "ALL",
+      "title": "A1接收A2持续授权及同步优先新规",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md",
+        "commit": null,
+        "blob_sha": "0e8a3bb0cb9ad64d6f532da3b72c4dd11811694d",
+        "line_start": 17,
+        "line_end": 21,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md#L17-L21"
+      },
+      "status": "A1_ACKNOWLEDGES_SHARED_STANDING_AUTHORIZATION_AND_PRIORITY",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "远端A2-TL-20261208-004及现行TIMELINE_POLICY.md",
+      "result_summary": "本次预检发现远端已由A1上次18b4176变更为A2提交a38e49a420ec8ac6f77254f523678e6c59447b8b；读取最新495条、A2-TL-20261208-004及现行最高优先级TIMELINE_POLICY。实际逐条对比原494记录均保留，新增A2一条。A1现确认接收远端所记录的用户最新裁决：A1/A2均长期自主维护项目记忆文档分支，职责平级；同步写入次序A1优先，A2有可信A1正在同步证据时让行，确认后以最新基线续办；历史授权状态不改写。A1以495最新基线新增本次P4及五窗收尾，保留A2政策原字节，不覆盖对端。",
+      "remaining_issues": "无法直接观察A2实时工作状态，未证实共享同步开始/结束标记；不把HEAD稳定当作对端空闲证明。继续同父HEAD非强制原子提交与实际读回；如并发变化停止，不强推、盲重试或后台等待。",
+      "change_reason": "A1常设授权下新增实质事件并接收A2后到裁决",
+      "duplicate_policy": "区分作者报告、实物核验、管理接受及工程信用，不重复历史运输"
     }
   ],
   "undated_records": [
@@ -20068,6 +20201,9 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-042",
+    "A1-TL-20261208-043",
+    "A1-TL-20261208-044",
     "A2-TL-20261208-004",
     "A1-TL-20261208-034",
     "A1-TL-20261208-035",

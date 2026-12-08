@@ -76,8 +76,13 @@ A1于 2026-12-08T10:13:50Z 按用户授权登记8条报告收尾、恢复及授�
 
 A2于 2026-12-08T10:15:38Z 登记用户最新持续授权及A1同步优先裁决；原494条保留，A2不再恢复为逐次授权模式。
 
+A1于 2026-12-08T10:31:42Z 按常设授权登记3条P4复审、五窗收尾及A2新规接收；原495条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T10:31:42Z | 无单独修订证据 | A1 | [A1-TL-20261208-042](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md#L5-L9) P4最终定向补充实物复审及报告限定接受 |
+| 2026-12-08T10:31:42Z | 无单独修订证据 | A1 | [A1-TL-20261208-043](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md#L11-L15) 五窗第二轮全量报告管理收尾完成 |
+| 2026-12-08T10:31:42Z | 无单独修订证据 | A1 | [A1-TL-20261208-044](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_FINAL_SUPPLEMENT_AND_FIVE_WINDOW_CLOSEOUT_ZH.md#L17-L21) A1接收A2持续授权及同步优先新规 |
 | 2026-12-08T10:15:38Z | 无单独修订证据 | A2 | [A2-TL-20261208-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md#L3-L9) 用户解除A2逐次写入授权限制并确立A1同步优先让行规则 |
 | 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-034](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L5-L9) P3会话达到回复轮次上限后的连续性恢复指令 |
 | 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-035](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L11-L15) P2七项定向补充复审及最终编码整改要求 |
