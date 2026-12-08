@@ -86,8 +86,12 @@ A1于 2026-12-08T11:04:31Z 登记2条第三轮最终规划审计及任务包生�
 
 A2于 2026-12-08T12:05:46Z 登记P0 G0弹窗用户选择1条；原503条保留，持续授权及A1优先保持。
 
+A1于 2026-12-08T13:19:22Z 增量登记P1补丁复审及后续五窗中文规范2条；原504条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T13:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261208-050](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md#L5-L7) 后续五窗中文输出及会话恢复持久化强制规范 |
+| 2026-12-08T13:19:22Z | 无单独修订证据 | A1 | [A1-TL-20261208-051](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md#L9-L13) P1第三轮连续性补丁实物复审及归档乱码、X04缺件 |
 | 2026-12-08T12:05:46Z | 无单独修订证据 | A2 | [A2-TL-20261208-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_G0_ADMISSION_OPTION2_ZH.md#L5-L9) P0第三轮G0准入弹窗选择保持只读等待 |
 | 2026-12-08T11:04:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-048](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md#L5-L10) 第三轮第三次最终研发规划与缺陷、职责及冲突审计 |
 | 2026-12-08T11:04:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-049](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md#L12-L22) 第三轮五窗口任务包V001实际生成及发行校验 |

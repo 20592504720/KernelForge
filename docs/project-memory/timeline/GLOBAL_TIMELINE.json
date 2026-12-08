@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T12:05:46Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-08T13:19:22Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 504,
-    "dated": 467,
+    "total": 506,
+    "dated": 469,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 350,
+    "registration_known": 352,
     "registration_unknown": 154,
-    "a1_increment": 272,
+    "a1_increment": 274,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -319,6 +319,14 @@
       "base_commit": "8248b3835e10b9f066cdd7f775fab864f6a1dbaf",
       "source": "A2",
       "scope": "P0 G0 user confirmed option 2"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md",
+      "commit": null,
+      "blob_sha": "507a5fe3d3a4a92c81a6dc8274c17e48acccd8e2",
+      "base_commit": "9c56379ce6051e5e1f0582fc5874e5c4c253e081",
+      "source": "A1",
+      "scope": "P1 R03 continuity and future language policy"
     }
   ],
   "dated_records": [
@@ -18769,6 +18777,95 @@
       "duplicate_policy": "原始报告/作者回执/独立复审/历史状态/管理接受/正式工程信用分别登记，不重复运输和验收信用"
     },
     {
+      "id": "A1-TL-20261208-050",
+      "record_source": "A1",
+      "role": "ALL",
+      "record_type": "USER_CONFIRMED_FUTURE_TASK_REQUIREMENT",
+      "title": "后续五窗中文输出及会话恢复持久化强制规范",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:19:22Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:19:22Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md",
+        "commit": null,
+        "blob_sha": "507a5fe3d3a4a92c81a6dc8274c17e48acccd8e2",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md#L5-L7"
+      },
+      "status": "FUTURE_SHARED_POLICY_USER_CONFIRMED",
+      "task_ids": [
+        "LANG-01",
+        "LANG-02",
+        "LANG-03",
+        "LANG-04",
+        "LANG-05",
+        "LANG-06",
+        "LANG-07",
+        "LANG-08"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户明确要求后续任务加入；P1活动检查点及恢复入口实物",
+      "result_summary": "后续P0至P4统一中文、压缩恢复持久化、归档语义检查；不改冻结证据、不增正式分母。",
+      "remaining_issues": "其他四窗落实及实际压缩恢复验证待证。",
+      "change_reason": "用户新增共同执行规范",
+      "related_ids": [
+        "A1-TL-20261208-049"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "独立后到事实，不重复验收信用"
+    },
+    {
+      "id": "A1-TL-20261208-051",
+      "record_source": "A1",
+      "role": "P1",
+      "record_type": "ARTIFACT_STATIC_REVIEW_AND_MANAGEMENT_DECISION",
+      "title": "P1第三轮连续性补丁实物复审及归档乱码、X04缺件",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:19:22Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:19:22Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md",
+        "commit": null,
+        "blob_sha": "507a5fe3d3a4a92c81a6dc8274c17e48acccd8e2",
+        "line_start": 9,
+        "line_end": 13,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_CONTINUITY_AND_LANGUAGE_POLICY_ZH.md#L9-L13"
+      },
+      "status": "LOCAL_STATIC_REVIEW_CONDITIONAL_ACCEPTANCE_FORMAL_CREDIT_ZERO",
+      "task_ids": [
+        "KF-UCI-01",
+        "X04",
+        "R03-W02-P1-CP-20261208-CONTINUITY-001"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "补丁SHA256 68057e98a0f8939f45b62dc87b7d06e95a206d26b6f4675bb299770408a32bb3；恢复入口及检查点实物",
+      "result_summary": "实际补丁静态审查；仅last-known-good恢复，历史摘要65字符差异保留；作者报告40局部通过，正式0/14；五份ZH归档乱码。",
+      "remaining_issues": "原源码、独立复跑、Git身份、冻结综合ZIP未核验；X04请求未发送；正式门禁不变。",
+      "change_reason": "P1三份实际附件及A1复审",
+      "related_ids": [
+        "A1-TL-20261208-037"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "独立后到事实，不重复验收信用"
+    },
+    {
       "id": "A2-TL-20261208-004",
       "record_source": "A2",
       "role": "ALL",
@@ -20475,6 +20572,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-050",
+    "A1-TL-20261208-051",
     "A2-TL-20261208-005",
     "A1-TL-20261208-048",
     "A1-TL-20261208-049",
