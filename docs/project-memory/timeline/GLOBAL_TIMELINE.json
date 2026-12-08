@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:49:47Z",
+  "generated_utc": "2026-12-08T13:54:18Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 512,
-    "dated": 475,
+    "total": 513,
+    "dated": 476,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 358,
+    "registration_known": 359,
     "registration_unknown": 154,
-    "a1_increment": 280,
+    "a1_increment": 281,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -359,6 +359,14 @@
       "base_commit": "af4a204f4b5a816b6b098f9693d9cafc001e3376",
       "source": "A1",
       "scope": "P1 actual X04 and consolidated receipt LKG static review"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P0_R03_FIVE_COORDINATION_ARCHIVES_RECEIPT_ZH.md",
+      "commit": null,
+      "blob_sha": "327979273e5c529beb3fa6c13e2a24576b78b550",
+      "base_commit": "0b93d2987eb5e220a5666542767daaeaba41e9bf",
+      "source": "A1",
+      "scope": "P0 five coordination archive actual receipt and route review"
     }
   ],
   "dated_records": [
@@ -19159,6 +19167,49 @@
       "duplicate_policy": "后到实物及新静态发现，不重复工程信用"
     },
     {
+      "id": "A1-TL-20261208-058",
+      "record_source": "A1",
+      "role": "P0",
+      "record_type": "ARTIFACT_RECEIPT_AND_ROUTING_REVIEW",
+      "title": "P0五份协调申请实物及索引复审、定向转交待确认",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:54:18Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:54:18Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P0_R03_FIVE_COORDINATION_ARCHIVES_RECEIPT_ZH.md",
+        "commit": null,
+        "blob_sha": "327979273e5c529beb3fa6c13e2a24576b78b550",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_R03_FIVE_COORDINATION_ARCHIVES_RECEIPT_ZH.md#L5-L7"
+      },
+      "status": "A1_RECEIVED_INTEGRITY_PASS_LANGUAGE_FAIL_TARGET_DELIVERY_UNVERIFIED",
+      "task_ids": [
+        "D04",
+        "D08",
+        "D14"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "五份实际ZIP及两索引；P2包SHA256 e06437e33c1232739fa7996bba466441268ad9e027ee55206901d4f405c4a09a",
+      "result_summary": "五包132成员、127摘要、122载荷、77JSON通过；G0管理包与055重复；新增四定向申请实物已由A1核验，中文语义仍损坏。",
+      "remaining_issues": "P1/P2/P3/P4及A2/owner实际接收、权威回执、候选及资源准入未证；编码勘误未收；保持原门禁。",
+      "change_reason": "用户实际转交五份协调ZIP及两索引",
+      "related_ids": [
+        "A1-TL-20261208-055",
+        "A1-TL-20261208-053"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "管理包重复收件不增独立交付或信用；其余实物及路由新增事实"
+    },
+    {
       "id": "A2-TL-20261208-004",
       "record_source": "A2",
       "role": "ALL",
@@ -20865,6 +20916,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-058",
     "A1-TL-20261208-056",
     "A1-TL-20261208-057",
     "A1-TL-20261208-055",
