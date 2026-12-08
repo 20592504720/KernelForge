@@ -68,8 +68,13 @@ A1于 2026-12-08T00:59:09Z 按单次授权登记10条后到运输、通信评估
 
 A1于 2026-12-08T03:37:35Z 按单次授权登记4条全量汇报、P4→P0转交及续接指令记录；原468条保留，完成后恢复默认只读。
 
+A1于 2026-12-08T04:50:31Z 按单次授权登记3条P4后到摘要和新会话接续记录；原472条保留，结束恢复默认不写入。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T04:50:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-020](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L5-L9) P4全量汇报二次退回及P0材料后到摘要 |
+| 2026-12-08T04:50:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-021](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L11-L15) P4向P1更正包后到摘要及收件待核 |
+| 2026-12-08T04:50:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-022](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L17-L21) A1新会话接续与用户单次总账同步授权 |
 | 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L5-L9) 五窗第二轮全量汇报及双向交付对账任务包 |
 | 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L11-L15) P4联合审查回执更新包转交P0确认 |
 | 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L17-L21) P0先处理P4新增回执再续接全量报告 |
