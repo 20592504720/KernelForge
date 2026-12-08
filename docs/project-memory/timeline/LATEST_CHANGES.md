@@ -92,8 +92,11 @@ A1于 2026-12-08T13:24:26Z 增量登记P3正式V002接收与LANG-09两条；原5
 
 A1于 2026-12-08T13:27:41Z 增量登记P4第三轮作者报告及待实物复审1条；原508条保留。
 
+A1于 2026-12-08T13:44:59Z 增量登记P0 G0申请实物及候选裁决1条；原509条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T13:44:59Z | 无单独修订证据 | A1 | [A1-TL-20261208-055](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md#L5-L9) P0第三轮G0准入申请实物复审与候选裁决 |
 | 2026-12-08T13:27:41Z | 无单独修订证据 | A1 | [A1-TL-20261208-054](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_R03_LOCAL_EXECUTION_REPORT_PENDING_ARCHIVE_ZH.md#L5-L7) P4第三轮本地执行作者报告及待实物复审 |
 | 2026-12-08T13:24:26Z | 无单独修订证据 | A1 | [A1-TL-20261208-052](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md#L5-L7) P3正式A1 V002裁决接收核验与身份更正闭环 |
 | 2026-12-08T13:24:26Z | 无单独修订证据 | A1 | [A1-TL-20261208-053](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md#L9-L11) 五窗中文报告语义与编码完整性规范LANG-09 |

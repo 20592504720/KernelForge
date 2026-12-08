@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## A1第三轮P0 G0管理准入申请实物及候选裁决（2026-12-08T13:44:59Z）
+
+[增量记录](project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md)。实读272535B/96510798…1f344c，27成员/26摘要/25manifest/16JSON通过，5成员问号乱码，LANG-09未通过。两历史候选不直接采用，主工程Git元数据作者报告27修改7未跟踪，优先评估合法来源基线，当前UNASSIGNED/UNKNOWN；不授权产品写入/测试。D04八操作、D08资源、D14验证及适用owner待证，A1已收管理包，其他四包转交未证。正式P0 0/14、全局0/78、READY false、H07 SECURITY_STOP、STOP及既有门禁不变。原509条加1为510。
+
 ## A1第三轮P4本地执行作者报告及待实物复审（2026-12-08T13:27:41Z）
 
 [增量记录](project-memory/a1/20261208/P4_R03_LOCAL_EXECUTION_REPORT_PENDING_ARCHIVE_ZH.md)。P4报告Python3.11/3.12各183/184通过、1跳过、0失败；归档63307B/f95cc806…a65486e，作者报告扫描及读回通过，原ZIP未收，A1未独立验包或复跑。待16原任务矩阵、覆盖率/变异/新增测试、跳过原因及六wheel等原义务核验；不将本地归档完结视为第三轮研发完成。P4正式0/16、全局0/78、READY false、H07 SECURITY_STOP、STOP及既有门禁不变。原508条加1为509。

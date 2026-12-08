@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:27:41Z",
+  "generated_utc": "2026-12-08T13:44:59Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 509,
-    "dated": 472,
+    "total": 510,
+    "dated": 473,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 355,
+    "registration_known": 356,
     "registration_unknown": 154,
-    "a1_increment": 277,
+    "a1_increment": 278,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -343,6 +343,14 @@
       "base_commit": "653657c88de60cadc7ee28d73c589c0867c0c779",
       "source": "A1",
       "scope": "P4 R03 author report pending archive"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "039946f35126f33164badfb117d92baba0809637",
+      "base_commit": "52888d2e5104d8f1de5cdd9d03652dd58692ae68",
+      "source": "A1",
+      "scope": "P0 G0 management admission actual archive review"
     }
   ],
   "dated_records": [
@@ -19008,6 +19016,50 @@
       "duplicate_policy": "同一归档及双环境重复测试不增正式信用"
     },
     {
+      "id": "A1-TL-20261208-055",
+      "record_source": "A1",
+      "role": "P0",
+      "record_type": "ARTIFACT_REVIEW_AND_MANAGEMENT_DECISION",
+      "title": "P0第三轮G0准入申请实物复审与候选裁决",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:44:59Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:44:59Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "039946f35126f33164badfb117d92baba0809637",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "ARCHIVE_INTEGRITY_PASS_LANGUAGE_INTEGRITY_FAIL_CANDIDATE_UNASSIGNED",
+      "task_ids": [
+        "KF-R03-P0-W01-REQ-G0-ADMISSION-20261208-001",
+        "D04",
+        "D08",
+        "D14"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "实际ZIP 272535B SHA256 96510798eb240184c69806dc111eca020e9948cf67cb672ec02a5cab0e1f344c",
+      "result_summary": "27成员、26摘要、25载荷、16JSON通过；5成员中文问号乱码。A1保留UNASSIGNED，优先评估现有主工程合法来源，非采用或执行许可。",
+      "remaining_issues": "来源和完整候选、八操作签发、P2资源、P4合同及安全/宿主权威待证；其余四包实际转交待证；正式0/14、G0 HOLD、H07 SECURITY_STOP、STOP不变。",
+      "change_reason": "用户实际上传P0管理协调申请ZIP，A1独立只读复审",
+      "related_ids": [
+        "A2-TL-20261208-005",
+        "A1-TL-20261208-053"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "实物接收与候选裁决增量，不重复历史索引或增信用"
+    },
+    {
       "id": "A2-TL-20261208-004",
       "record_source": "A2",
       "role": "ALL",
@@ -20714,6 +20766,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-055",
     "A1-TL-20261208-054",
     "A1-TL-20261208-052",
     "A1-TL-20261208-053",
