@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:19:22Z",
+  "generated_utc": "2026-12-08T13:24:26Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 506,
-    "dated": 469,
+    "total": 508,
+    "dated": 471,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 352,
+    "registration_known": 354,
     "registration_unknown": 154,
-    "a1_increment": 274,
+    "a1_increment": 276,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -327,6 +327,14 @@
       "base_commit": "9c56379ce6051e5e1f0582fc5874e5c4c253e081",
       "source": "A1",
       "scope": "P1 R03 continuity and future language policy"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md",
+      "commit": null,
+      "blob_sha": "1b4bbcae4b21e0e27a9e4cd902f6601b1a20f9da",
+      "base_commit": "d88c6fe9906b403d1bfee138f271da82d426d09a",
+      "source": "A1",
+      "scope": "P3 V002 receipt and LANG-09"
     }
   ],
   "dated_records": [
@@ -18866,6 +18874,91 @@
       "duplicate_policy": "独立后到事实，不重复验收信用"
     },
     {
+      "id": "A1-TL-20261208-052",
+      "record_source": "A1",
+      "role": "P3",
+      "record_type": "ARTIFACT_RECEIPT_AND_MANAGEMENT_DECISION",
+      "title": "P3正式A1 V002裁决接收核验与身份更正闭环",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:24:26Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:24:26Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md",
+        "commit": null,
+        "blob_sha": "1b4bbcae4b21e0e27a9e4cd902f6601b1a20f9da",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md#L5-L7"
+      },
+      "status": "A1_REVIEW_COMPLETE_CONDITIONAL_APPROVAL_NOT_ACTIVE",
+      "task_ids": [
+        "KF-R03-W04-P3-G0-ADMISSION-0001-A1-V002",
+        "UCI-P3-04",
+        "UCI-P3-05",
+        "UCI-P3-06",
+        "X07",
+        "X08"
+      ],
+      "candidate_cid": "6f909f19a6255a5da1cd13fdf69bd745f55726230ec959d3a7feedd8cda316d6",
+      "evidence_locator": "四实物及SHA256；P3检查点观察UTC 2026-12-08T12:49:11.151888Z",
+      "result_summary": "正式A1裁决接收闭环，4份实物/2摘要匹配，A1复核完成，条件批准未激活，A2独立审批未建立。",
+      "remaining_issues": "P2分配、owner权威、有效期、预算、可信轮数未证，G0 HOLD；36原合同缺失，15 Oracle未验，正式0/14。",
+      "change_reason": "用户报告实际接收及四实物核验",
+      "related_ids": [
+        "A1-TL-20261208-049"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "新增接收事实或独立质量约束，不增加研发信用"
+    },
+    {
+      "id": "A1-TL-20261208-053",
+      "record_source": "A1",
+      "role": "ALL",
+      "record_type": "MANAGEMENT_QUALITY_REQUIREMENT",
+      "title": "五窗中文报告语义与编码完整性规范LANG-09",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:24:26Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:24:26Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md",
+        "commit": null,
+        "blob_sha": "1b4bbcae4b21e0e27a9e4cd902f6601b1a20f9da",
+        "line_start": 9,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md#L9-L11"
+      },
+      "status": "FUTURE_COMMON_REPORT_QUALITY_REQUIREMENT",
+      "task_ids": [
+        "LANG-09"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "P1五份中文乱码及此前A1 LANG-01～08",
+      "result_summary": "后续中文报告语义及编码验收，不以严格UTF8替代可读性。",
+      "remaining_issues": "五窗实施及实际验收待证。",
+      "change_reason": "A1对P1乱码事实新增质量约束",
+      "related_ids": [
+        "A1-TL-20261208-050"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "新增接收事实或独立质量约束，不增加研发信用"
+    },
+    {
       "id": "A2-TL-20261208-004",
       "record_source": "A2",
       "role": "ALL",
@@ -20572,6 +20665,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-052",
+    "A1-TL-20261208-053",
     "A1-TL-20261208-050",
     "A1-TL-20261208-051",
     "A2-TL-20261208-005",
