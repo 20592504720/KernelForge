@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T10:47:00Z",
+  "generated_utc": "2026-12-08T11:04:31Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 501,
-    "dated": 464,
+    "total": 503,
+    "dated": 466,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 347,
+    "registration_known": 349,
     "registration_unknown": 154,
-    "a1_increment": 270,
+    "a1_increment": 272,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -303,6 +303,13 @@
       "commit": null,
       "blob_sha": "ae2b8dcb63a49e09776edb62d2762a429aefa770",
       "base_commit": "982a765ced793395e8d7cdb3f9ba42668561a9b7",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md",
+      "commit": null,
+      "blob_sha": "8722731b91a87e1158760bae62effc65060ec1ed",
+      "base_commit": "c4814221ea198f90af08b40e501f243927b55dc1",
       "source": "A1"
     }
   ],
@@ -19040,6 +19047,86 @@
       "remaining_issues": "以上为研究建议及待论证设计，不构成正式执行任务或工程验收。OpenCode当前公开文档可能比本机安装2.3.2.0更新；未实测用户环境，不宣称Form/事件/通知/插件/API已部署，未核实依赖完整拓扑或资源。外部研究依据：OpenCode官方Tools https://opencode.ai/docs/tools/ 、API https://opencode.ai/docs/build/api 、SDK https://opencode.ai/docs/build/sdk/ 、Server插件 https://opencode.ai/docs/build/plugins/server 、GUI https://opencode.ai/docs/build/plugins/gui/ 、Permissions https://opencode.ai/docs/permissions/ 、Compaction https://opencode.ai/docs/compaction/ ；AWS Outbox https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html ；Microsoft幂等消费 https://learn.microsoft.com/ga-ie/azure/architecture/patterns/idempotent-consumer ；SQLite https://www.sqlite.org/wal.html ；PowerShell编码 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_Character_Encoding 及OutputEncoding https://learn.microsoft.com/en-us/PowerShell/module/microsoft.powershell.core/about/about_preference_variables?view=powershell-5.1 ；Git https://git-scm.com/docs/git-apply ；Bazel 7.7外部依赖 https://bazel.build/versions/7.7.0/external/overview?authuser=9&hl=en （7.1.0指定页面无法访问，实际锁定版本须核验）；Python graphlib https://docs.python.org/3.12/library/graphlib.html 、zipfile https://docs.python.org/3.12/library/zipfile.html ；JSON Schema https://json-schema.org/understanding-json-schema/reference/object ；SLSA provenance https://slsa.dev/spec/v1.2/build-provenance 。仅参考设计原则，不引入新云服务、未执行测试或修改产品。原全部正式/安全/预算/轮次门禁保持。",
       "change_reason": "用户选择C并要求第二次深度研判，按现行长期授权记录",
       "duplicate_policy": "不新增工程任务、运行、运输及正式验收信用"
+    },
+    {
+      "recorded_utc": "2026-12-08T11:04:31Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T11:04:31Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261208-045",
+        "A1-TL-20261208-046",
+        "A1-TL-20261208-047",
+        "A1-TL-20261208-043"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-048",
+      "record_source": "A1",
+      "record_type": "FINAL_PLANNING_AUDIT",
+      "role": "ALL",
+      "title": "第三轮第三次最终研发规划与缺陷、职责及冲突审计",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md",
+        "commit": null,
+        "blob_sha": "8722731b91a87e1158760bae62effc65060ec1ed",
+        "line_start": 5,
+        "line_end": 10,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md#L5-L10"
+      },
+      "status": "OPTION_C_FINAL_PLAN_PREPARED_NO_EXECUTION",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "本次用户要求、远端前两轮研究与五窗归档实际只读、任务包生成与独立校验；仅脱敏摘要，不上传原始包",
+      "result_summary": "用户要求第三次研发规划，最终复核方案C，检查除人工转交/弹窗等强化要求外原计划合理性、遗漏、重叠、冲突及遗漏缺陷修复，并在完成后输出任务包，扩大搜索与思考范围。A1实际读取远端501条、两轮研究原文及P4收尾记录；重新读五窗冻结报告03/08/09/10/11、原17矩阵、P2原62引用及P4原场景路由/标题，9份源ZIP CRC通过；原78 UCI逐ID、527问题登记行（55/119/26/246/81）完整核对，不能计为独立527缺陷；287问题行无当前原UCI精确绑定（P1 111、P3 104、P4 72），保留历史namespace并交本窗分类，禁止补造关联。62场景实际恢复20路线源/目标、32故障和10业务标题，精确原断言仍缺。外部参考OpenCode API/ACP/Question/Permission/Compaction、AWS Outbox、SQLite WAL、Git apply、Bazel external、PowerShell编码、JSON Schema、Python zipfile/graphlib/subprocess、SLSA、Windows Job Objects、pytest exit codes。公开技术能力不等于本机已部署；未实测宿主或Provider。\n最终消除职责重复：P2唯一全局协调/事务账本/租约/fence/制品/问题队列，P1宿主事件/恢复/原生弹窗及本窗sink，P0主线及本窗sink，P3普通I/O/取消/owned树，P4共同质量协议、报告检查器与独立验证；A端及原owner签发合同/权限/阈值，P4不得自签，专业Reviewer另指派。D06/D07/D10合法最小接口先发，D17必须四供给窗正式READY后才发起；低风险双窗试验独立授权和信用，P2↔P4首选候选、P2↔P1备选，实际权限/资源未证不得运行。保留17原依赖及62原场景，40通道另计。P0补LOCAL01～06、LOCK01～05、四日志、35编码、合法11文件及Bazel五查询；P1补G07b/G09/G10/G13b/G14b/G16、178000→30%原配置范围、AUTH03/07、原环境方案2、REPORT-PATCH-POSTCLOSEOUT；P2补S10、原HTTP三失败、131 UNKNOWN/9760 Outbox、WAL恢复、外部Gmail仅测试及公平背压；P3补FLOW-01、PIPE-02、七工作包R07-A/B/C/D、R10-B/C/D、24/36至31/36目标；P4补原已选方案1六wheel、五精确义务、QP01～18及31、M03、R06、原19补丁、89断言/43CID/170时点。原P4语句≥95%、分支≥90%、有效变异≥80%、有效新增≥96，0.05/0.08及20k/10k等原阈值冲突由原owner裁决；P1 36900秒/P3 225分钟/P4 45600秒独立，不混同。新增软检查点建议70/80/90轮，原100硬限制/累计预算不变，可信轮数未知不猜。全局cap10非实时空闲，资源owner六维余量签发前不盲调度。人工转交明确P角色/数字/方向/标题、实际ASCII ZIP名称、完整路径/父目录/摘要/下载及接收状态、独立回执；弹窗唯一ID、自由补充、范围/授权/风险/推荐、失败正文回退；完整报告全程机器账、00～21及额外原要求、G01～08独立预审、UTF8源到归档验证、冻结后独立交付回执。",
+      "remaining_issues": "实际原合同、权限、运行拓扑、预算与Provider能力未完全恢复；不宣称所有历史缺陷根因已证或原分母全部精确重建。五窗报告5/5，正式0/78、四READY false、自动指令0/20、附件0/20、联合62未验、L2 NOT_ACCEPTED、L3禁用、H07 SECURITY_STOP、凭据事件未闭、构建STOP、7.5 NOT_ACCEPTED、8/9 NOT_RUN；不变更原安全/资源/轮次门禁。",
+      "change_reason": "用户要求最终复核及输出第三轮任务包；持续授权同步",
+      "duplicate_policy": "不重复原78分母、17依赖、62场景或527问题历史视图；不将编制等同派发、执行、验收"
+    },
+    {
+      "recorded_utc": "2026-12-08T11:04:31Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T11:04:31Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261208-048",
+        "A1-TL-20261208-047"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-049",
+      "record_source": "A1",
+      "record_type": "TASK_PACKAGE_PREPARATION",
+      "role": "ALL",
+      "title": "第三轮五窗口任务包V001实际生成及发行校验",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md",
+        "commit": null,
+        "blob_sha": "8722731b91a87e1158760bae62effc65060ec1ed",
+        "line_start": 12,
+        "line_end": 22,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND03_FINAL_PLANNING_AND_TASK_PACKS_V001_ZH.md#L12-L22"
+      },
+      "status": "TASK_PACKS_PREPARED_VERIFIED_NOT_DISPATCHED",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "本次用户要求、远端前两轮研究与五窗归档实际只读、任务包生成与独立校验；仅脱敏摘要，不上传原始包",
+      "result_summary": "A1实际生成统一母包 KernelForge-A1-Round03-Five-Window-Task-Pack-V001-20261208.zip，1703428B/24成员/22载荷/SHA256 b8c26fa607f87c5d120d1f89795ccbcea48a02c2bd609012a47da0ce88e1f7ac。五份角色独立ZIP各20成员/18载荷（用户逐窗转交，母包只供A端管理）：\nP0 1号 KF-R03-TO-W01-P0-V001-20261208.zip 372043B SHA256 107bb5aa198a27d6117988c1855a64bc6dd741529bd2613feea8a492177b1b11 原14任务+2定向专项（原任务子工作，0新增原分母），55问题行、3564历史索引行（交叠视图不求和）。\nP1 2号 KF-R03-TO-W02-P1-V001-20261208.zip 70494B SHA256 eb58790420320f6fb2923d2819aaaf3e51bfa60227f29f631c1ed984e170ef96 原14任务+2定向专项（原任务子工作，0新增原分母），119问题行、578历史索引行（交叠视图不求和）。\nP2 3号 KF-R03-TO-W03-P2-V001-20261208.zip 975427B SHA256 1e56aba639f59d769e9826ab3f23c3822cd44026c81e70e20f209a30f944daa6 原20任务+2定向专项（原任务子工作，0新增原分母），26问题行、10130历史索引行（交叠视图不求和）。\nP3 4号 KF-R03-TO-W04-P3-V001-20261208.zip 74530B SHA256 6983c4b64f37141d057da27452b65ea91912b2dc87c018c70da8729e5cde0761 原14任务+2定向专项（原任务子工作，0新增原分母），246问题行、353历史索引行（交叠视图不求和）。\nP4 5号 KF-R03-TO-W05-P4-V001-20261208.zip 221971B SHA256 72a27ca2213b4317a10b5de313d02b9a5d794cf3b0deeff210edf3a845f824b3 原16任务+2定向专项（原任务子工作，0新增原分母），81问题行、2431历史索引行（交叠视图不求和）。\n各包含共同执行合同、原ID续接任务卡、问题继承、专项、历史分母与可得ID索引、额外问题来源索引、17原依赖、62原场景及40通道、人工转交/弹窗、全链报告、原门禁、来源、公开研究依据、静态任务包检查器、manifest/SHA清单；母包含最终规划审计/78责任矩阵/10专项/5角色包索引。独立校验6/6 CRC、manifest、SHA及真实解压读回通过，UTF8/JSON/AST通过，母包5个嵌入角色ZIP与独立包字节摘要一致，独立二次复核78/78原UCI ID、527/527原问题ID及源文件摘要、角色隔离通过，3个篡改/缺件/错误ID负向归档被拒绝。9/9来源ZIP CRC通过。P1 860原逐ID仍0，不造占位ID；P0/P2/P3/P4原分母和未恢复原合同保留。任务包及校验JSON仅交用户当前会话，不上传原始附件或ZIP至公开远端。",
+      "remaining_issues": "状态PREPARED_NOT_DISPATCHED，用户实际转交未确认、五窗接收/执行未确认。实际操作须匹配原权威及门禁，不授新Provider、真实通信、试运行、正式构建、生产数据库、外部桥接、远端代码或扩大预算权限。检查器仅静态任务包完整性，不代替第三轮产品测试或正式报告质量验证；产品测试执行0、正式信用增量0。",
+      "change_reason": "用户要求最终复核及输出第三轮任务包；持续授权同步",
+      "duplicate_policy": "不重复原78分母、17依赖、62场景或527问题历史视图；不将编制等同派发、执行、验收"
     }
   ],
   "undated_records": [
@@ -20337,6 +20424,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-048",
+    "A1-TL-20261208-049",
     "A1-TL-20261208-046",
     "A1-TL-20261208-047",
     "A1-TL-20261208-045",
