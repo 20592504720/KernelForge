@@ -1,0 +1,18 @@
+# A1 第三轮第二次深度研判及方案C（非任务书）
+
+登记UTC：2026-12-08T10:47:00Z；依据远端基线：982a765ced793395e8d7cdb3f9ba42668561a9b7；本次仅研究讨论。
+
+## A1-TL-20261208-046 用户确定第三轮方案C及第二次深度研判范围
+
+用户明确选择方案C：独立实际研发与共同阻塞、协同突破并行。要求进入第三轮第二次研判，仍不输出具体任务书，但深入具体任务规划，延长搜索和思考、扩大范围、寻求现有问题的最优解；强化人工转交文件标题和文件名（例如P1→P4），遇到自主无法解决或需人工处理的问题弹出可交互问题弹窗，强化全链完整报告制度，减少多轮退回补齐。此为规划选择及管理要求，不是第三轮执行许可。
+
+具体任务数量、实施路线、并发资源、首对通信端点、验收及试运行准入尚待讨论；不派发、不生成任务包、不启动工程。
+
+## A1-TL-20261208-047 第三轮第二次技术研判与交付、弹窗、报告制度设计
+
+A1实际读取远端499条基线，确认五窗报告5/5限定接受、原78项正式0、四供给窗READY false、20自动指令+20附件0、62联合场景未验。按方案C提出条件化优选：共同接口/依赖图与合法局部研发并行；先核实宿主实际版本/API/权限/资源，再P2与P4优先候选开展经授权的无副作用双向指令和无害附件闭环（P2/P1备选，未确定实际选对），逐级2→3→4→5窗，扩展前做故障及独立验证；不绕过L2/L3/H07/STOP等。共同阻塞分类、循环依赖图检测及根因聚类，A1/A2恢复合同及权威准入，不制造历史ID；硬依赖阻塞其操作，独立获准活动可并行。P0优先合法工具链/源码闭包及Bazel前置查询诊断，按266历史阻塞共因处置；历史--nofetch缺缓存问题仅为已知线索，不擅自开放网络/构建。P1宿主连续性/真实Worker、AUTH、REPORT-PATCH-POSTCLOSEOUT必办专项（隔离补丁预检、基线/摘要/编码/行尾/路径、原子应用及回滚，失败留证），P2事务Outbox/Inbox、稳定消息ID、去重、终态、授权路由与资源租约，131 UNKNOWN及9760历史Outbox逐项按证据对账不盲重放；P3保留24/36到31/36最低目标、193历史局部结果，推进Flow-01及真实消费者、四环境长稳；P4共享可执行质量检查器、独立审查及候选绑定，核验器自身固定版本和独立测试，防止循环门禁。SQLite仅在同宿主经验证的专用本地存储使用WAL，由单一协调服务管理写入；跨宿主/Windows-WSL边界走授权服务接口，不共享私有数据库，不引入付费基础设施作为默认。资源headroom/slots/Provider限制未知，实测后设并发；100轮上限以提前持久化检查点及新会话恢复为主，不反复压缩，不擅改配置。
+人工交付拟议规范：标题【人工转交】P1（2号）→P4（5号）｜D10｜联合验证增量包；ASCII文件名示例KF-R03-P1-W02-TO-P4-W05-D10-JOINT-EVIDENCE-V001.zip，发送/接收窗口编号、轮次、事项、类型、版本可辨。每条运输delivery_id与制品artifact_id/SHA256分离，一份冻结ZIP多接收方分别登记，独立回执，不重复封包；标题/manifest/实际文件名/目标匹配，实际路径、父目录、下载及原生链接、字节数、SHA、冻结/浏览器完成/实际落盘/发送/接收/采用/业务验证分离；同名异摘要隔离，变更用新版本不覆盖。无害数据、合法来源及接收隔离校验，禁止附件内容自动扩大权限。
+人工介入拟议规范：持久化问题队列+原生Question/Form+桌面通知（按本机支持确认）；必须处理人工交付、权限不足、不可解阻塞、摘要冲突、关键路线、资源/Provider/上下文及有副作用UNKNOWN。唯一问题ID/窗口/任务/CID/证据/尝试/推荐选项/风险/自由补充/回执状态；仅暂停受影响任务，其他合法任务继续须宿主支持。权限问题不得代答，取消/超时/弹窗调用失败保留待办，正文回退，通知送出不等于已读；相同问题去重，有限重试预算，禁止盲重放或通知风暴。
+全链报告拟议规范：任务接收时冻结预期范围与schema版本，原78/17/62及各窗历史分母分开；执行中机器账追加、每次执行记录候选/任务/断言/环境/时间/退出/原生证据，失败与未运行同样记载；结束生成单一事实源中文正文及机器账/清单/摘要/历史绑定/缺口原因/依赖与交付/复现整改/测试与验收/资源与恢复；结构检查、精确ID集合及引用/计数/证据语义/安全与UTF8、临时目录冻结、独立进程解压逐项摘要/CRC/内容检查、最后实际交付回读。新缺口明确UNKNOWN/NOT_RUN及责任和条件，不因报告完整要求虚构原件或工程PASS。阻塞项可以完整报告；报告完整性和正式工程接受分离；首交通过率、缺件/重封/重复运输/人工介入数量及实际执行通过分别观测。局部回归按影响范围，候选正式接受前保留原要求全量验证，不减少原任务。UTF8显式编码、避免不可靠文本管道、中文源到产物逐边界字节对比、问号/替换字符结合原文判定；历史乱码原样保留，合法重建注明非逐字原文。研发过程自动产生报告而非事后凭记忆补齐，不承诺绝无补充或历史原件必能恢复。
+
+以上为研究建议及待论证设计，不构成正式执行任务或工程验收。OpenCode当前公开文档可能比本机安装2.3.2.0更新；未实测用户环境，不宣称Form/事件/通知/插件/API已部署，未核实依赖完整拓扑或资源。外部研究依据：OpenCode官方Tools https://opencode.ai/docs/tools/ 、API https://opencode.ai/docs/build/api 、SDK https://opencode.ai/docs/build/sdk/ 、Server插件 https://opencode.ai/docs/build/plugins/server 、GUI https://opencode.ai/docs/build/plugins/gui/ 、Permissions https://opencode.ai/docs/permissions/ 、Compaction https://opencode.ai/docs/compaction/ ；AWS Outbox https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html ；Microsoft幂等消费 https://learn.microsoft.com/ga-ie/azure/architecture/patterns/idempotent-consumer ；SQLite https://www.sqlite.org/wal.html ；PowerShell编码 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_Character_Encoding 及OutputEncoding https://learn.microsoft.com/en-us/PowerShell/module/microsoft.powershell.core/about/about_preference_variables?view=powershell-5.1 ；Git https://git-scm.com/docs/git-apply ；Bazel 7.7外部依赖 https://bazel.build/versions/7.7.0/external/overview?authuser=9&hl=en （7.1.0指定页面无法访问，实际锁定版本须核验）；Python graphlib https://docs.python.org/3.12/library/graphlib.html 、zipfile https://docs.python.org/3.12/library/zipfile.html ；JSON Schema https://json-schema.org/understanding-json-schema/reference/object ；SLSA provenance https://slsa.dev/spec/v1.2/build-provenance 。仅参考设计原则，不引入新云服务、未执行测试或修改产品。原全部正式/安全/预算/轮次门禁保持。
