@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 510 条来源索引记录（473 条有事件日期或原章节日期、37 条日期不确定）。原509条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 512 条来源索引记录（475 条有事件日期或原章节日期、37 条日期不确定）。原510条及原字段保留，本次A1增量2条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -618,6 +618,8 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-053](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P3_R03_A1_V002_RECEIPT_AND_LANGUAGE_INTEGRITY_ZH.md#L9-L11) 五窗中文报告语义与编码完整性规范LANG-09 | 2026-12-08T13:24:26Z |
 | 2026-12-08（DATE） | A1 · P4 | [A1-TL-20261208-054](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_R03_LOCAL_EXECUTION_REPORT_PENDING_ARCHIVE_ZH.md#L5-L7) P4第三轮本地执行作者报告及待实物复审 | 2026-12-08T13:27:41Z |
 | 2026-12-08（DATE） | A1 · P0 | [A1-TL-20261208-055](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md#L5-L9) P0第三轮G0准入申请实物复审与候选裁决 | 2026-12-08T13:44:59Z |
+| 2026-12-08（DATE） | A1 · P1 | [A1-TL-20261208-056](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md#L5-L7) P1综合证据与X04请求实际收件及历史来源协调 | 2026-12-08T13:49:47Z |
+| 2026-12-08（DATE） | A1 · P1 | [A1-TL-20261208-057](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md#L9-L11) P1 LKG安全静态复审及结构化中文乱码补正 | 2026-12-08T13:49:47Z |
 | 2026-12-08（DATE） | A2 · ALL | [A2-TL-20261208-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md#L3-L9) 用户解除A2逐次写入授权限制并确立A1同步优先让行规则 | 2026-12-08T10:15:38Z |
 | 2026-12-08（DATE） | A2 · P0 | [A2-TL-20261208-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_G0_ADMISSION_OPTION2_ZH.md#L5-L9) P0第三轮G0准入弹窗选择保持只读等待 | 2026-12-08T12:05:46Z |
 

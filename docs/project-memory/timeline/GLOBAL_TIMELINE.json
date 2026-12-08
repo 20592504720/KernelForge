@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:44:59Z",
+  "generated_utc": "2026-12-08T13:49:47Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 510,
-    "dated": 473,
+    "total": 512,
+    "dated": 475,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 356,
+    "registration_known": 358,
     "registration_unknown": 154,
-    "a1_increment": 278,
+    "a1_increment": 280,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -351,6 +351,14 @@
       "base_commit": "52888d2e5104d8f1de5cdd9d03652dd58692ae68",
       "source": "A1",
       "scope": "P0 G0 management admission actual archive review"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "8f68f9da780889e57425c31cf8a6df2699b7cfc1",
+      "base_commit": "af4a204f4b5a816b6b098f9693d9cafc001e3376",
+      "source": "A1",
+      "scope": "P1 actual X04 and consolidated receipt LKG static review"
     }
   ],
   "dated_records": [
@@ -19060,6 +19068,97 @@
       "duplicate_policy": "实物接收与候选裁决增量，不重复历史索引或增信用"
     },
     {
+      "id": "A1-TL-20261208-056",
+      "record_source": "A1",
+      "role": "P1",
+      "record_type": "ARTIFACT_RECEIPT_AND_HISTORICAL_COORDINATION",
+      "title": "P1综合证据与X04请求实际收件及历史来源协调",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:49:47Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:49:47Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "8f68f9da780889e57425c31cf8a6df2699b7cfc1",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md#L5-L7"
+      },
+      "status": "ACTUAL_A1_RECEIPT_INTEGRITY_PASS_X04_BLOCKED_UNKNOWN",
+      "task_ids": [
+        "X04",
+        "REPORT-PATCH-POSTCLOSEOUT",
+        "UCI-P1-14",
+        "Q-R03-W02-P1-X04-EVIDENCE-001"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "X04 SHA256 c1bc87846a28061bf45d54dd33aa8acce391ff34787311abc47a0c2e8f620180；综合ZIP 1c76c02094c8f9e18034df69cb8e77effef017b56404444092a1d1253bd3d64e",
+      "result_summary": "两ZIP实物完整性通过、X04嵌入6成员相符；A1实际接收，原事故原始证据尚缺，P1为优先追溯来源。",
+      "remaining_issues": "真实patch-tool owner、原始错误及调用/环境/目标摘要未证；不得以REPORT_PATCH_01替代；X04保持BLOCKED/UNKNOWN。",
+      "change_reason": "用户实际转交两份ZIP及A1历史对账",
+      "related_ids": [
+        "A2-TL-20261207-011",
+        "A2-TL-20261207-012",
+        "A1-TL-20261208-051"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "后到实物及新静态发现，不重复工程信用"
+    },
+    {
+      "id": "A1-TL-20261208-057",
+      "record_source": "A1",
+      "role": "P1",
+      "record_type": "STATIC_SOURCE_REVIEW_AND_MANAGEMENT_REMEDIATION",
+      "title": "P1 LKG安全静态复审及结构化中文乱码补正",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:49:47Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:49:47Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "8f68f9da780889e57425c31cf8a6df2699b7cfc1",
+        "line_start": 9,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md#L9-L11"
+      },
+      "status": "STATIC_RISK_CONFIRMED_REPRODUCTION_PENDING_FORMAL_CREDIT_ZERO",
+      "task_ids": [
+        "R03/P1",
+        "A1-P1-R03-F01",
+        "A1-P1-R03-F02",
+        "A1-P1-R03-F03",
+        "A1-P1-R03-F04",
+        "LANG-09"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "continuity.py SHA256 c682949c664b58ce1cbed96541f36be6d9e92aab38e52a91c39190c96579bbc1；两MD实际附件",
+      "result_summary": "LKG陈旧指针及STOP回退风险静态确认，未动态复现；40唯一局部案例回执与6源摘要绑定，14任务仍NOT_STARTED；另4 JSON乱码。",
+      "remaining_issues": "合成故障复现、合法最小修复、独立锚权威及宿主耐久性待证；结构化乱码补正、逐任务推进。",
+      "change_reason": "新源码与补充报告实物复审",
+      "related_ids": [
+        "A1-TL-20261208-051",
+        "A1-TL-20261208-053"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "后到实物及新静态发现，不重复工程信用"
+    },
+    {
       "id": "A2-TL-20261208-004",
       "record_source": "A2",
       "role": "ALL",
@@ -20766,6 +20865,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-056",
+    "A1-TL-20261208-057",
     "A1-TL-20261208-055",
     "A1-TL-20261208-054",
     "A1-TL-20261208-052",

@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## A1第三轮P1综合证据与X04收件、LKG安全复审（2026-12-08T13:49:47Z）
+
+[增量记录](project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md)。实际收到两ZIP（5146B/6成员、238291B/95成员）及两MD，完整性及X04内嵌6成员匹配，冻结NOT_SENT历史保留、A1收件已证。X04原错误未恢复，12月7日P1至少3次补丁失败为历史线索，P4归属未证。源码静态核验LKG陈旧及STOP回退风险，F01～04纳入整改，不增分母，未运行测试；包内40唯一局部通过、两回执源摘要匹配，14正式任务仍NOT_STARTED。五MD乱码补充非原文恢复，另4 JSON需补正。P1正式0/14、全局0/78、READY false、H07 SECURITY_STOP、STOP及预算等门禁不变。原510条加2为512。
+
 ## A1第三轮P0 G0管理准入申请实物及候选裁决（2026-12-08T13:44:59Z）
 
 [增量记录](project-memory/a1/20261208/P0_R03_G0_MANAGEMENT_ADMISSION_REVIEW_ZH.md)。实读272535B/96510798…1f344c，27成员/26摘要/25manifest/16JSON通过，5成员问号乱码，LANG-09未通过。两历史候选不直接采用，主工程Git元数据作者报告27修改7未跟踪，优先评估合法来源基线，当前UNASSIGNED/UNKNOWN；不授权产品写入/测试。D04八操作、D08资源、D14验证及适用owner待证，A1已收管理包，其他四包转交未证。正式P0 0/14、全局0/78、READY false、H07 SECURITY_STOP、STOP及既有门禁不变。原509条加1为510。
