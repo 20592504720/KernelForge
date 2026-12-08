@@ -66,8 +66,14 @@ A1于 2026-12-07T16:04:52Z 按用户单次授权登记5条后到协同、交付�
 
 A1于 2026-12-08T00:59:09Z 按单次授权登记10条后到运输、通信评估、实物核验及技术审查记录；原458条保留，完成后恢复默认不写入。
 
+A1于 2026-12-08T03:37:35Z 按单次授权登记4条全量汇报、P4→P0转交及续接指令记录；原468条保留，完成后恢复默认只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L5-L9) 五窗第二轮全量汇报及双向交付对账任务包 |
+| 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L11-L15) P4联合审查回执更新包转交P0确认 |
+| 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L17-L21) P0先处理P4新增回执再续接全量报告 |
+| 2026-12-08T03:37:35Z | 无单独修订证据 | A1 | [A1-TL-20261208-019](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L23-L27) 用户单次授权同步全量汇报安排及P4向P0转交 |
 | 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L5-L9) P3 D10接收对账包转交P4确认 |
 | 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L11-L15) P2 D07 V2及D10证据核验包转交P4确认 |
 | 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L17-L21) 五窗自动指令与文件流转能力只读评估 |

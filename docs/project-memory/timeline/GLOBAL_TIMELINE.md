@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 468 条来源索引记录（431 条有事件日期或原章节日期、37 条日期不确定）。原458条及原字段保留，本次A1单次授权增量10条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 472 条来源索引记录（435 条有事件日期或原章节日期、37 条日期不确定）。原468条及原字段保留，本次A1单次授权增量4条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -578,6 +578,10 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-08（DATE） | A1 · P1/ALL | [A1-TL-20261208-013](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L47-L51) P1联合证据增量包实物身份纠错与归档核验 | 2026-12-08T00:59:09Z |
 | 2026-12-08（DATE） | A1 · P0/P1/P3/P4 | [A1-TL-20261208-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L53-L57) 联合增量技术复审：P0入件、D10编码、P3测试与D13原名回传 | 2026-12-08T00:59:09Z |
 | 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L59-L63) 用户单次授权同步后到转交及联合证据审查 | 2026-12-08T00:59:09Z |
+| 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-016](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L5-L9) 五窗第二轮全量汇报及双向交付对账任务包 | 2026-12-08T03:37:35Z |
+| 2026-12-08（DATE） | A1 · P4/P0 | [A1-TL-20261208-017](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L11-L15) P4联合审查回执更新包转交P0确认 | 2026-12-08T03:37:35Z |
+| 2026-12-08（DATE） | A1 · P0 | [A1-TL-20261208-018](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L17-L21) P0先处理P4新增回执再续接全量报告 | 2026-12-08T03:37:35Z |
+| 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-019](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FULL_REPORTING_AND_P4_P0_RECEIPT_ZH.md#L23-L27) 用户单次授权同步全量汇报安排及P4向P0转交 | 2026-12-08T03:37:35Z |
 
 ## 日期未确定的历史索引
 
