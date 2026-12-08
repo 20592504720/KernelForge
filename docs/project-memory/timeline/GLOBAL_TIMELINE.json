@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T11:04:31Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-08T12:05:46Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 503,
-    "dated": 466,
+    "total": 504,
+    "dated": 467,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 349,
+    "registration_known": 350,
     "registration_unknown": 154,
     "a1_increment": 272,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 22
+    "a2_post_timeline_increment": 23
   },
   "source_manifest": [
     {
@@ -311,6 +311,14 @@
       "blob_sha": "8722731b91a87e1158760bae62effc65060ec1ed",
       "base_commit": "c4814221ea198f90af08b40e501f243927b55dc1",
       "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a2/20261208/P0_G0_ADMISSION_OPTION2_ZH.md",
+      "commit": null,
+      "blob_sha": "22fd064ffda3400ca44d53260959097de604d1dd",
+      "base_commit": "8248b3835e10b9f066cdd7f775fab864f6a1dbaf",
+      "source": "A2",
+      "scope": "P0 G0 user confirmed option 2"
     }
   ],
   "dated_records": [
@@ -19127,6 +19135,49 @@
       "remaining_issues": "状态PREPARED_NOT_DISPATCHED，用户实际转交未确认、五窗接收/执行未确认。实际操作须匹配原权威及门禁，不授新Provider、真实通信、试运行、正式构建、生产数据库、外部桥接、远端代码或扩大预算权限。检查器仅静态任务包完整性，不代替第三轮产品测试或正式报告质量验证；产品测试执行0、正式信用增量0。",
       "change_reason": "用户要求最终复核及输出第三轮任务包；持续授权同步",
       "duplicate_policy": "不重复原78分母、17依赖、62场景或527问题历史视图；不将编制等同派发、执行、验收"
+    },
+    {
+      "id": "A2-TL-20261208-005",
+      "record_source": "A2",
+      "role": "P0",
+      "record_type": "USER_CONFIRMED_POPUP_SELECTION",
+      "title": "P0第三轮G0准入弹窗选择保持只读等待",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_CONFIRMATION_DATE",
+      "recorded_utc": "2026-12-08T12:05:46Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T12:05:46Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261208/P0_G0_ADMISSION_OPTION2_ZH.md",
+        "commit": null,
+        "blob_sha": "22fd064ffda3400ca44d53260959097de604d1dd",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_G0_ADMISSION_OPTION2_ZH.md#L5-L9"
+      },
+      "status": "OPTION2_USER_CONFIRMED_FORMAL_ADMISSION_BLOCKED_READ_ONLY_COORDINATION_RECOMMENDED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D04",
+        "D08",
+        "D14"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户P0弹窗截图与明确选项2确认；A2补充指令建议",
+      "result_summary": "用户确认P0选择保持只读等待。正式候选、来源许可、精确命令/路径、Owner签发、P2资源预算及停止清理条件尚未证。A2建议继续合法只读G0专项协调、逐项列缺件及中文弹窗；原截图指令待发送，补充文字实际发送未确认。",
+      "remaining_issues": "P0接收及实际协调、候选CID、D04/D08/D14有效签发、资源及权限未证；不推定正式执行或五窗启动。原0/78、STOP及门禁不变。",
+      "change_reason": "用户确认选择并再次明确持续同步授权",
+      "related_ids": [
+        "A2-TL-20261208-004"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "独立后到弹窗选择，不重复既有规划或增验收信用"
     }
   ],
   "undated_records": [
@@ -20424,6 +20475,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261208-005",
     "A1-TL-20261208-048",
     "A1-TL-20261208-049",
     "A1-TL-20261208-046",
