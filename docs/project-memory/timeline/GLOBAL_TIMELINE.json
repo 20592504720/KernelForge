@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T10:31:42Z",
+  "generated_utc": "2026-12-08T10:37:15Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 498,
-    "dated": 461,
+    "total": 499,
+    "dated": 462,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 344,
+    "registration_known": 345,
     "registration_unknown": 154,
-    "a1_increment": 267,
+    "a1_increment": 268,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -289,6 +289,13 @@
       "commit": null,
       "blob_sha": "0e8a3bb0cb9ad64d6f532da3b72c4dd11811694d",
       "base_commit": "a38e49a420ec8ac6f77254f523678e6c59447b8b",
+      "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/ROUND03_PRELIMINARY_RESEARCH_DISCUSSION_ZH.md",
+      "commit": null,
+      "blob_sha": "78480b75ff9fa69db70649f61c197970fefc711d",
+      "base_commit": "f1c903977d0b152542456e1e0e8a3f91f2fc1d45",
       "source": "A1"
     }
   ],
@@ -18904,6 +18911,50 @@
       "remaining_issues": "无法直接观察A2实时工作状态，未证实共享同步开始/结束标记；不把HEAD稳定当作对端空闲证明。继续同父HEAD非强制原子提交与实际读回；如并发变化停止，不强推、盲重试或后台等待。",
       "change_reason": "A1常设授权下新增实质事件并接收A2后到裁决",
       "duplicate_policy": "区分作者报告、实物核验、管理接受及工程信用，不重复历史运输"
+    },
+    {
+      "recorded_utc": "2026-12-08T10:37:15Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T10:37:15Z",
+      "event_at_range_utc": null,
+      "related_ids": [
+        "A1-TL-20261208-032",
+        "A1-TL-20261208-036",
+        "A1-TL-20261208-037",
+        "A1-TL-20261208-039",
+        "A1-TL-20261208-042",
+        "A1-TL-20261208-043",
+        "A1-TL-20261208-044"
+      ],
+      "supersedes": null,
+      "id": "A1-TL-20261208-045",
+      "record_source": "A1",
+      "record_type": "PRELIMINARY_PLANNING_DISCUSSION",
+      "role": "ALL",
+      "title": "第三轮实际研发初步研判与讨论（不派发任务）",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": null,
+      "date_basis": "DATE_DIRECT_CONVERSATION",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/ROUND03_PRELIMINARY_RESEARCH_DISCUSSION_ZH.md",
+        "commit": null,
+        "blob_sha": "78480b75ff9fa69db70649f61c197970fefc711d",
+        "line_start": 5,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND03_PRELIMINARY_RESEARCH_DISCUSSION_ZH.md#L5-L11"
+      },
+      "status": "DISCUSSION_ONLY_NOT_TASK_AUTHORIZATION",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "用户本次范围决定及远端既有023～044管理记录；本轮未重跑研发证据",
+      "result_summary": "用户明确要求第三轮实际研发初步规划讨论，不输出任务、不派发、不执行。A1读取远端498条基线及023～044记录，确认第二轮报告收集与管理接受均5/5，P4最后补充已限定接受。正式0/78、四窗READY false、自动指令0/20、附件0/20、62联合场景未验；局部候选成果不作正式信用。研判主要问题为真实集成缺口、共同依赖阻塞（循环等待为待验证假设）、原合同/权威证据缺失、运行资源未知、会话100轮及压缩失败、重复补丁失败、交付身份/落盘/人工转交、编码损坏、报告负担。 初步建议而非正式任务：采用双线并行（各窗合法范围内实际研发+共同依赖和真实集成准备）、逐门禁推进（基线及依赖分类、真实低风险组件/双窗口闭环、多窗扩展、条件满足后联合试运行），优先选择一对可合法接入、低副作用窗口做真实双向指令与无害附件验证，候选P2/P4或P2/P1，实际选择待接口、身份和准入核查；失败不绕过安全门禁，不要求所有窗口等待一项全局阻塞。P0按266历史阻塞根因聚类推进真实构建闭包及局部整改；P1宿主连续性、AUTH与后置补丁专项；P2真实通信/持久化/终态与资源调度；P3保留24/36至31/36目标及193历史局部结果，推进真实消费者；P4独立可执行质量门禁、候选绑定与共同UTF8治理。历史分母保留但不重复计量；按实际实现、真实运行、独立验证、正式接受分层衡量，采用小型增量证据及按风险触发回归，最终关键候选全量验证。A1/A2承担原始合同、权限及跨窗依赖协调，不伪造旧ID或将新合同追溯为历史原件；仅提出讨论方向，实际阶段范围、目标数量、资源配额和验收路径未裁定。",
+      "remaining_issues": "本次只同步初步讨论和用户范围决定，不形成任务书/任务包、未批准第三轮启动或试运行、未修改产品代码、未执行测试、未改变安全/预算/轮次/READY/STOP/H07/L2/L3/Stage7.5/8/9等门禁。P1增量及P3检查点实物限制、P4原文UNKNOWN、旧合同缺口保持；实际可行性与依赖拓扑未验证。A1/A2持续同步授权及A1优先规则以最新共同规范为准，不修改规范。",
+      "change_reason": "用户要求第三轮初步讨论；按长期授权登记管理决策和建议",
+      "duplicate_policy": "不新增工程任务/运输/测试或正式验收信用"
     }
   ],
   "undated_records": [
@@ -20201,6 +20252,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-045",
     "A1-TL-20261208-042",
     "A1-TL-20261208-043",
     "A1-TL-20261208-044",
