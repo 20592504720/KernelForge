@@ -72,8 +72,18 @@ A1于 2026-12-08T04:50:31Z 按单次授权登记3条P4后到摘要和新会话�
 
 A1于 2026-12-08T07:56:44Z 按单次授权登记11条五窗全量报告、补充复审、收件及共同状态记录；原475条保留，结束恢复默认只读。
 
+A1于 2026-12-08T10:13:50Z 按用户授权登记8条报告收尾、恢复及授权变更；原486条完整保留。A1长期自主同步恢复，A2逐次授权不变。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-034](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L5-L9) P3会话达到回复轮次上限后的连续性恢复指令 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-035](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L11-L15) P2七项定向补充复审及最终编码整改要求 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-036](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L17-L21) P3恢复回执接受及重复上传去重 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-037](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L23-L27) P1定向收尾回执及全量报告限定接受 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-038](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L29-L33) P2最后编码修复作者回执及交付限制 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-039](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L35-L39) P2最后编码修复实物复审及全量报告最终接受 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-040](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L41-L45) 五窗口第二轮报告收尾状态更新 |
+| 2026-12-08T10:13:50Z | 无单独修订证据 | A1 | [A1-TL-20261208-041](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/ROUND02_CLOSEOUT_RECOVERY_AND_STANDING_AUTHORIZATION_ZH.md#L47-L51) 用户恢复A1长期自主总账同步授权及强制完整性门禁 |
 | 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-023](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L5-L9) P0第二轮V1全量报告实物接收及十项补充要求 |
 | 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-024](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L11-L15) P2补充V2审查及七项定向补充 |
 | 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-025](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L17-L21) P3全量报告限定管理接受及研发目标保留 |
