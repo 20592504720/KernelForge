@@ -64,8 +64,20 @@ A2于 2026-12-07T16:01:35Z 经用户单次授权增量登记3条后到转交及�
 
 A1于 2026-12-07T16:04:52Z 按用户单次授权登记5条后到协同、交付规范、对账包及暂缓记录；原453条保留，完成后恢复默认不写入。
 
+A1于 2026-12-08T00:59:09Z 按单次授权登记10条后到运输、通信评估、实物核验及技术审查记录；原458条保留，完成后恢复默认不写入。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L5-L9) P3 D10接收对账包转交P4确认 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L11-L15) P2 D07 V2及D10证据核验包转交P4确认 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L17-L21) 五窗自动指令与文件流转能力只读评估 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L23-L27) P1联合证据增量包三窗转交用户确认 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L29-L33) P4核验P2 D07 V2/D10入件及回执转交P2 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-011](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L35-L39) P4另份P3接收回执转交P3确认 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-012](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L41-L45) P0 D10增量包入件及原AUTH专项包仍存在 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-013](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L47-L51) P1联合证据增量包实物身份纠错与归档核验 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-014](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L53-L57) 联合增量技术复审：P0入件、D10编码、P3测试与D13原名回传 |
+| 2026-12-08T00:59:09Z | 无单独修订证据 | A1 | [A1-TL-20261208-015](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/JOINT_EVIDENCE_INCREMENT_AND_TRANSFER_RECONCILIATION_ZH.md#L59-L63) 用户单次授权同步后到转交及联合证据审查 |
 | 2026-12-07T16:04:52Z | 无单独修订证据 | A1 | [A1-TL-20261208-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L5-L9) A1读取共同450条基线并整合A2后到D11及历史审查 |
 | 2026-12-07T16:04:52Z | 无单独修订证据 | A1 | [A1-TL-20261208-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L11-L15) 后续任务包必须明确逐文件接收窗口及P编号 |
 | 2026-12-07T16:04:52Z | 无单独修订证据 | A1 | [A1-TL-20261208-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/DELIVERY_RECONCILIATION_DEFERRED_ZH.md#L17-L21) 用户报告可能误删下载副本及A1对账恢复V1.0母包形成 |
