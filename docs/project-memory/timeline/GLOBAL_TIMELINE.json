@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:54:18Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-08T13:57:50Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 513,
-    "dated": 476,
+    "total": 514,
+    "dated": 477,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 359,
+    "registration_known": 360,
     "registration_unknown": 154,
     "a1_increment": 281,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 23
+    "a2_post_timeline_increment": 24
   },
   "source_manifest": [
     {
@@ -367,6 +367,14 @@
       "base_commit": "0b93d2987eb5e220a5666542767daaeaba41e9bf",
       "source": "A1",
       "scope": "P0 five coordination archive actual receipt and route review"
+    },
+    {
+      "path": "docs/project-memory/a2/20261208/P0_R03_G0_A2_INDEPENDENT_INTAKE_ZH.md",
+      "commit": null,
+      "blob_sha": "9bcbf30608c71235d041e471def70a88b433c16c",
+      "base_commit": "0dfb7367b575c96df39cbd5dac1b296d67ec24d9",
+      "source": "A2",
+      "scope": "independent A2 intake and precise language integrity findings"
     }
   ],
   "dated_records": [
@@ -19619,6 +19627,51 @@
       ],
       "supersedes": null,
       "duplicate_policy": "独立后到弹窗选择，不重复既有规划或增验收信用"
+    },
+    {
+      "id": "A2-TL-20261208-006",
+      "record_source": "A2",
+      "role": "P0",
+      "record_type": "INDEPENDENT_MANAGEMENT_INTAKE_REVIEW",
+      "title": "P0第三轮G0管理申请A2独立收件及中文语义完整性复审",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_UPLOAD_DATE",
+      "recorded_utc": "2026-12-08T13:57:50Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:57:50Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261208/P0_R03_G0_A2_INDEPENDENT_INTAKE_ZH.md",
+        "commit": null,
+        "blob_sha": "9bcbf30608c71235d041e471def70a88b433c16c",
+        "line_start": 5,
+        "line_end": 10,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_R03_G0_A2_INDEPENDENT_INTAKE_ZH.md#L5-L10"
+      },
+      "status": "A2_RECEIPT_VERIFIED_ARCHIVE_PASS_LANGUAGE_FAIL_G0_BLOCKED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D04",
+        "D08",
+        "D14"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "实际ZIP 272535B/27成员 SHA256 96510798eb240184c69806dc111eca020e9948cf67cb672ec02a5cab0e1f344c；A1-055同身份",
+      "result_summary": "A2独立实收并内存读取27成员，CRC、25载荷、26摘要、16 JSON解析通过；五文件99组连续ASCII问号共738字符，LANG-09失败。认可A1候选UNASSIGNED/UNKNOWN裁决，八D04操作阻塞，D08/D14权威缺失。非新发行或正式准入；A2实际接收补齐A1-055/058未知状态。",
+      "remaining_issues": "中文勘误及原文/根因待证，实际来源权与候选、签发、P2资源及P4验证未闭；四定向目标及owner接收未证。P0 0/14，整体0/78，H07/STOP及其他门禁不变。",
+      "change_reason": "A2独立接收同一原件，补齐接收状态与精确编码统计",
+      "related_ids": [
+        "A1-TL-20261208-055",
+        "A1-TL-20261208-058",
+        "A2-TL-20261208-005"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "同一归档独立管理端收件核验，不重复发行、运输或工程信用"
     }
   ],
   "undated_records": [
@@ -20916,6 +20969,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261208-006",
     "A1-TL-20261208-058",
     "A1-TL-20261208-056",
     "A1-TL-20261208-057",

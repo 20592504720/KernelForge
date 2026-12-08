@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 513 条来源索引记录（476 条有事件日期或原章节日期、37 条日期不确定）。原512条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 514 条来源索引记录（477 条有事件日期或原章节日期、37 条日期不确定）。原513条及原字段保留，本次A2增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -623,6 +623,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-08（DATE） | A1 · P0 | [A1-TL-20261208-058](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_R03_FIVE_COORDINATION_ARCHIVES_RECEIPT_ZH.md#L5-L7) P0五份协调申请实物及索引复审、定向转交待确认 | 2026-12-08T13:54:18Z |
 | 2026-12-08（DATE） | A2 · ALL | [A2-TL-20261208-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md#L3-L9) 用户解除A2逐次写入授权限制并确立A1同步优先让行规则 | 2026-12-08T10:15:38Z |
 | 2026-12-08（DATE） | A2 · P0 | [A2-TL-20261208-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_G0_ADMISSION_OPTION2_ZH.md#L5-L9) P0第三轮G0准入弹窗选择保持只读等待 | 2026-12-08T12:05:46Z |
+| 2026-12-08（DATE） | A2 · P0 | [A2-TL-20261208-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_R03_G0_A2_INDEPENDENT_INTAKE_ZH.md#L5-L10) P0第三轮G0管理申请A2独立收件及中文语义完整性复审 | 2026-12-08T13:57:50Z |
 
 ## 日期未确定的历史索引
 

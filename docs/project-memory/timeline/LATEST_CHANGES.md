@@ -98,8 +98,11 @@ A1于 2026-12-08T13:49:47Z 增量登记P1两ZIP实际收件/X04协调及LKG复�
 
 A1于 2026-12-08T13:54:18Z 增量登记P0五包实物及路由复审1条；原512条保留。
 
+A2于 2026-12-08T13:57:50Z 登记P0 G0同身份归档独立收件及编码复核1条；原513条保留，不重复运输。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T13:57:50Z | 无单独修订证据 | A2 | [A2-TL-20261208-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261208/P0_R03_G0_A2_INDEPENDENT_INTAKE_ZH.md#L5-L10) P0第三轮G0管理申请A2独立收件及中文语义完整性复审 |
 | 2026-12-08T13:54:18Z | 无单独修订证据 | A1 | [A1-TL-20261208-058](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P0_R03_FIVE_COORDINATION_ARCHIVES_RECEIPT_ZH.md#L5-L7) P0五份协调申请实物及索引复审、定向转交待确认 |
 | 2026-12-08T13:49:47Z | 无单独修订证据 | A1 | [A1-TL-20261208-056](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md#L5-L7) P1综合证据与X04请求实际收件及历史来源协调 |
 | 2026-12-08T13:49:47Z | 无单独修订证据 | A1 | [A1-TL-20261208-057](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P1_R03_X04_RECEIPT_LKG_AND_REPORT_REVIEW_ZH.md#L9-L11) P1 LKG安全静态复审及结构化中文乱码补正 |
