@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T13:24:26Z",
+  "generated_utc": "2026-12-08T13:27:41Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 508,
-    "dated": 471,
+    "total": 509,
+    "dated": 472,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 354,
+    "registration_known": 355,
     "registration_unknown": 154,
-    "a1_increment": 276,
+    "a1_increment": 277,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -335,6 +335,14 @@
       "base_commit": "d88c6fe9906b403d1bfee138f271da82d426d09a",
       "source": "A1",
       "scope": "P3 V002 receipt and LANG-09"
+    },
+    {
+      "path": "docs/project-memory/a1/20261208/P4_R03_LOCAL_EXECUTION_REPORT_PENDING_ARCHIVE_ZH.md",
+      "commit": null,
+      "blob_sha": "67b5b42019ece4956c6895359c9aa5ee2b7b2d36",
+      "base_commit": "653657c88de60cadc7ee28d73c589c0867c0c779",
+      "source": "A1",
+      "scope": "P4 R03 author report pending archive"
     }
   ],
   "dated_records": [
@@ -18959,6 +18967,47 @@
       "duplicate_policy": "新增接收事实或独立质量约束，不增加研发信用"
     },
     {
+      "id": "A1-TL-20261208-054",
+      "record_source": "A1",
+      "role": "P4",
+      "record_type": "AUTHOR_REPORT_AND_PRELIMINARY_MANAGEMENT_REVIEW",
+      "title": "P4第三轮本地执行作者报告及待实物复审",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-08T13:27:41Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T13:27:41Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261208/P4_R03_LOCAL_EXECUTION_REPORT_PENDING_ARCHIVE_ZH.md",
+        "commit": null,
+        "blob_sha": "67b5b42019ece4956c6895359c9aa5ee2b7b2d36",
+        "line_start": 5,
+        "line_end": 7,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_R03_LOCAL_EXECUTION_REPORT_PENDING_ARCHIVE_ZH.md#L5-L7"
+      },
+      "status": "AUTHOR_REPORTED_LOCAL_EXECUTION_ARCHIVE_NOT_RECEIVED_FORMAL_CREDIT_ZERO",
+      "task_ids": [
+        "KF-UCI-01",
+        "R03/P4"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "KernelForge-P4-R03-Execution-20261208-0001.zip, 63307B, SHA256 f95cc806dbb678c314c4e582f923cec5282e1c7ab50062487bd9db519a65486e (作者报告，原件未收)",
+      "result_summary": "双Python版本各183/184通过、1跳过、0失败；作者报告已完成隔离登记、归档及扫描；A1初审不等于独立验收。",
+      "remaining_issues": "ZIP原件、16项任务矩阵、覆盖率/变异/新增测试证据、跳过原因、六wheel及其他原合同义务待核；凭据未闭，正式0/16，READY false，H07 SECURITY_STOP。",
+      "change_reason": "用户报告P4 R03本地隔离执行及归档",
+      "related_ids": [
+        "A1-TL-20261208-049"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "同一归档及双环境重复测试不增正式信用"
+    },
+    {
       "id": "A2-TL-20261208-004",
       "record_source": "A2",
       "role": "ALL",
@@ -20665,6 +20714,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261208-054",
     "A1-TL-20261208-052",
     "A1-TL-20261208-053",
     "A1-TL-20261208-050",
