@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-08T10:13:50Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-08T10:15:38Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 494,
-    "dated": 457,
+    "total": 495,
+    "dated": 458,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 340,
+    "registration_known": 341,
     "registration_unknown": 154,
     "a1_increment": 264,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 21
+    "a2_post_timeline_increment": 22
   },
   "source_manifest": [
     {
@@ -275,6 +275,14 @@
       "blob_sha": "84e7812b5a0ad3c3fdb0567d5db46711a1cd34e3",
       "base_commit": "1e7fe1ba839ebeeff15c7e4b21bb36f59b2e1b1d",
       "source": "A1"
+    },
+    {
+      "path": "docs/project-memory/timeline/TIMELINE_POLICY.md",
+      "commit": null,
+      "blob_sha": "4b098b16e28f9ec6381bacd410b99dafccd8d6f8",
+      "base_commit": "18b4176c00a657f12f20b0273dd657e3751102e4",
+      "source": "A2",
+      "scope": "user standing A2 ledger authorization and A1 sync precedence; preserve A1 authorization and historical policy"
     }
   ],
   "dated_records": [
@@ -18723,6 +18731,46 @@
       "remaining_issues": "后续每个实质新事件当次登记：先读远端HEAD/Blob/时间轴和对端更新，按身份、来源及旧ID去重，事件日期/实际登记/修订/索引分别保留；证据缺失标UNKNOWN或作者报告；同一非强制提交更新来源、JSON、两Markdown视图、主入口及必要规范；冲突/校验不通过立即停写，不静默重试、覆盖或宣称成功。成功须实际Commit读回核验原记录保留、ID唯一、计数/索引/来源/时间精度/排序及改动范围；失败与未同步项如实报告。无需正常同步前再请示，不代表保证永无错误或后台持续同步。",
       "change_reason": "用户本次明确授权同步并恢复A1常设权限",
       "duplicate_policy": "原始报告/作者回执/独立复审/历史状态/管理接受/正式工程信用分别登记，不重复运输和验收信用"
+    },
+    {
+      "id": "A2-TL-20261208-004",
+      "record_source": "A2",
+      "role": "ALL",
+      "record_type": "USER_DECISION",
+      "title": "用户解除A2逐次写入授权限制并确立A1同步优先让行规则",
+      "event_date_text": "2026-12-08",
+      "event_start_date": "2026-12-08",
+      "event_end_date": "2026-12-08",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_DECISION_DATE_EXACT_EVENT_TIME_NOT_RECORDED",
+      "recorded_utc": "2026-12-08T10:15:38Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-08T10:15:38Z",
+      "source": {
+        "path": "docs/project-memory/timeline/TIMELINE_POLICY.md",
+        "commit": null,
+        "blob_sha": "4b098b16e28f9ec6381bacd410b99dafccd8d6f8",
+        "line_start": 3,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/timeline/TIMELINE_POLICY.md#L3-L9"
+      },
+      "status": "A2_STANDING_LEDGER_WRITE_AUTHORIZED_A1_SYNC_PRIORITY_POLICY_ACTIVE_RUNTIME_COORDINATION_UNVERIFIED",
+      "task_ids": null,
+      "candidate_cid": null,
+      "evidence_locator": "当前用户明确裁决；TIMELINE_POLICY.md 现行最高优先级授权及同步让行规则",
+      "result_summary": "解除A2逐次授权限制，允许项目记忆文档分支持续自主增量同步；A1正在同步时A2主动让行，确认A1结束后重新读最新基线、查重并续办；等待期间不得主动提前结束任务对话。保留A1刚恢复的长期自主授权与强制完整性门禁；角色仍平级、仅写入次序A1优先。本次A2预检发现HEAD由1e7fe1b变化为18b4176，未写入旧基线，主动让行并核验A1已发布原子事务：6变更文件可读回、原486条完整、494唯一ID及340登记视图匹配；以新494条基线续办，不声称直接观察A1会话结束。",
+      "remaining_issues": "无共享实时开始/结束标记已部署证据，A2无法直接观察A1会话实时状态；须共同采用可靠状态机制，不能仅凭HEAD静止推断空闲。当前交互可执行范围内保持待办；硬性超时或不可观测须如实报告未完成，不能宣称后台等待或自动续行。A1实际接收新规范待证。",
+      "change_reason": "用户最新明确撤销A2逐次授权限制并指定A1同步优先及等待规则",
+      "related_ids": [
+        "A2-TL-20261207-002",
+        "A1-TL-20261207-204",
+        "A1-TL-20261208-041"
+      ],
+      "supersedes": "此前A2逐次授权限制的现行效力及A1-041中A2权限不变的部分（历史不删）",
+      "duplicate_policy": "授权政策变更，不增加工程任务或验收信用"
     }
   ],
   "undated_records": [
@@ -20020,6 +20068,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261208-004",
     "A1-TL-20261208-034",
     "A1-TL-20261208-035",
     "A1-TL-20261208-036",
