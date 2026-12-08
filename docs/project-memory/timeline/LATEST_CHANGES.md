@@ -70,8 +70,21 @@ A1于 2026-12-08T03:37:35Z 按单次授权登记4条全量汇报、P4→P0转交
 
 A1于 2026-12-08T04:50:31Z 按单次授权登记3条P4后到摘要和新会话接续记录；原472条保留，结束恢复默认不写入。
 
+A1于 2026-12-08T07:56:44Z 按单次授权登记11条五窗全量报告、补充复审、收件及共同状态记录；原475条保留，结束恢复默认只读。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-023](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L5-L9) P0第二轮V1全量报告实物接收及十项补充要求 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-024](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L11-L15) P2补充V2审查及七项定向补充 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-025](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L17-L21) P3全量报告限定管理接受及研发目标保留 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-026](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L23-L27) P4修订V2归档复审及六项定向补充 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-027](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L29-L33) P0定向补充包复审与历史缺口保留 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-028](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L35-L39) P0两个同名V1父包实物对账及最终管理裁决 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-029](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L41-L45) P1全量报告接收与六项定向收尾 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-030](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L47-L51) P4向P0回执身份与收件报告交叉对账 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-031](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L53-L57) P4向P1 D13更正包接收及两份更正实物核验 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-032](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L59-L63) 五窗全量报告交叉对账与协同阶段总体评估 |
+| 2026-12-08T07:56:44Z | 无单独修订证据 | A1 | [A1-TL-20261208-033](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L65-L69) 用户单次授权同步五窗全量报告审查与总体进度 |
 | 2026-12-08T04:50:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-020](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L5-L9) P4全量汇报二次退回及P0材料后到摘要 |
 | 2026-12-08T04:50:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-021](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L11-L15) P4向P1更正包后到摘要及收件待核 |
 | 2026-12-08T04:50:31Z | 无单独修订证据 | A1 | [A1-TL-20261208-022](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L17-L21) A1新会话接续与用户单次总账同步授权 |

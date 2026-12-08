@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 475 条来源索引记录（438 条有事件日期或原章节日期、37 条日期不确定）。原472条及原字段保留，本次A1单次授权增量3条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 486 条来源索引记录（449 条有事件日期或原章节日期、37 条日期不确定）。原475条及原字段保留，本次A1单次授权增量11条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -585,6 +585,17 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-08（DATE） | A1 · P4/P0 | [A1-TL-20261208-020](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L5-L9) P4全量汇报二次退回及P0材料后到摘要 | 2026-12-08T04:50:31Z |
 | 2026-12-08（DATE） | A1 · P4/P1 | [A1-TL-20261208-021](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L11-L15) P4向P1更正包后到摘要及收件待核 | 2026-12-08T04:50:31Z |
 | 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-022](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/P4_REPORT_FOLLOWUP_AND_A1_CONTINUATION_ZH.md#L17-L21) A1新会话接续与用户单次总账同步授权 | 2026-12-08T04:50:31Z |
+| 2026-12-08（DATE） | A1 · P0 | [A1-TL-20261208-023](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L5-L9) P0第二轮V1全量报告实物接收及十项补充要求 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P2 | [A1-TL-20261208-024](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L11-L15) P2补充V2审查及七项定向补充 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P3 | [A1-TL-20261208-025](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L17-L21) P3全量报告限定管理接受及研发目标保留 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P4 | [A1-TL-20261208-026](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L23-L27) P4修订V2归档复审及六项定向补充 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P0 | [A1-TL-20261208-027](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L29-L33) P0定向补充包复审与历史缺口保留 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P0 | [A1-TL-20261208-028](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L35-L39) P0两个同名V1父包实物对账及最终管理裁决 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P1 | [A1-TL-20261208-029](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L41-L45) P1全量报告接收与六项定向收尾 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P4/P0 | [A1-TL-20261208-030](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L47-L51) P4向P0回执身份与收件报告交叉对账 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · P4/P1 | [A1-TL-20261208-031](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L53-L57) P4向P1 D13更正包接收及两份更正实物核验 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-032](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L59-L63) 五窗全量报告交叉对账与协同阶段总体评估 | 2026-12-08T07:56:44Z |
+| 2026-12-08（DATE） | A1 · ALL | [A1-TL-20261208-033](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261208/FIVE_WINDOW_ROUND02_FULL_REPORT_RECONCILIATION_ZH.md#L65-L69) 用户单次授权同步五窗全量报告审查与总体进度 | 2026-12-08T07:56:44Z |
 
 ## 日期未确定的历史索引
 
