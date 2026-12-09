@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-09T14:41:38Z",
+  "generated_utc": "2026-12-09T15:29:12Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 522,
-    "dated": 485,
+    "total": 523,
+    "dated": 486,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 368,
+    "registration_known": 369,
     "registration_unknown": 154,
-    "a1_increment": 284,
+    "a1_increment": 285,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -415,6 +415,14 @@
       "base_commit": "ba41055e5be3640efbe33b57372bab41cac0acea",
       "source": "A1",
       "scope": "user mandatory universal evidence review discipline"
+    },
+    {
+      "path": "docs/project-memory/a1/20261209/MANDATORY_FRESH_LEDGER_CONTEXT_ZH.md",
+      "commit": null,
+      "blob_sha": "b76f9c0d82e9afcfd4f1bd62f91415d56178a08d",
+      "base_commit": "1a7dfc45d4a267633029df3610e612061f6c7fe0",
+      "source": "A1",
+      "scope": "mandatory fresh ledger context before every project response"
     }
   ],
   "dated_records": [
@@ -19834,6 +19842,44 @@
       "duplicate_policy": "管理制度一条，不计研发信用或重复材料接收"
     },
     {
+      "id": "A1-TL-20261209-002",
+      "record_source": "A1",
+      "role": "A1/A2/ALL",
+      "record_type": "USER_MANAGEMENT_POLICY_DECISION",
+      "title": "A1/A2每次项目回答强制同步最新总账事实",
+      "event_date_text": "2026-12-09",
+      "event_start_date": "2026-12-09",
+      "event_end_date": "2026-12-09",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_DECISION_DATE",
+      "recorded_utc": "2026-12-09T15:29:12Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T15:29:12Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261209/MANDATORY_FRESH_LEDGER_CONTEXT_ZH.md",
+        "commit": null,
+        "blob_sha": "b76f9c0d82e9afcfd4f1bd62f91415d56178a08d",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/MANDATORY_FRESH_LEDGER_CONTEXT_ZH.md#L5-L9"
+      },
+      "status": "MANDATORY_FRESH_LEDGER_READ_EFFECTIVE",
+      "task_ids": [],
+      "candidate_cid": null,
+      "evidence_locator": "用户明确要求；本次规范记录",
+      "result_summary": "用户明确要求：此后每次KernelForge相关回答，无论简短问答、截图研判、人工转交、证据复审、任务规划、执行协调或验收裁决，均必须先实际同步读取远端总账最新信息，再结合最新事实及当前用户提供的材料回答；不得只凭本地对话记忆、旧检查点或上一次读取结果回答，不因问题简短而跳过。A1与A2共同适用。回答前读取当前远端HEAD、PROJECT_HANDOFF.md、GLOBAL_TIMELINE.json、LATEST_CHANGES.md及与问题直接相关的最新原始记录/状态投影，区分事件时间与登记时间、历史与当前候选、作者报告与独立核验、建议与已执行事实；核对对端新增记录、未闭缺口、授权与实际门禁，发现矛盾按证据裁决，不以新登记时间自动覆盖旧事实。长时间研判或发现并发变化时，在最终答复及写入前复核HEAD与相关事实；如存在新增实质事实、审查发现、用户裁决或任务交接，在当次授权范围内增量同步并读回验证。无新增事实的问答仅同步读取，不重复造事件或空提交。保留既有历史、ID去重、非强制父HEAD校验及并发规则。",
+      "remaining_issues": "A2实际接收执行待证；此前未登记材料审查须另行基于实证对账。",
+      "change_reason": "避免时效性导致回答与项目最新情况不符",
+      "related_ids": [
+        "A1-TL-20261209-001"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "仅新增管理制度，不计研发信用；无新增事实问答不重复记账"
+    },
+    {
       "id": "A2-TL-20261209-001",
       "record_source": "A2",
       "role": "P0/P1/P4",
@@ -21335,6 +21381,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261209-002",
     "A1-TL-20261209-001",
     "A2-TL-20261209-005",
     "A2-TL-20261209-002",
