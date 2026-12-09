@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-09T15:29:12Z",
+  "generated_utc": "2026-12-09T15:39:12Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 523,
-    "dated": 486,
+    "total": 524,
+    "dated": 487,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 369,
+    "registration_known": 370,
     "registration_unknown": 154,
-    "a1_increment": 285,
+    "a1_increment": 286,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -423,6 +423,14 @@
       "base_commit": "1a7dfc45d4a267633029df3610e612061f6c7fe0",
       "source": "A1",
       "scope": "mandatory fresh ledger context before every project response"
+    },
+    {
+      "path": "docs/project-memory/a1/20261209/P1_SOURCE_REVIEW_RED_AND_HISTORICAL_EVIDENCE_OPTION_ZH.md",
+      "commit": null,
+      "blob_sha": "9042ebbd803f84f8f2bbbb44ed818bf6bff00461",
+      "base_commit": "e570118bae674efca0880a3670b73c6becf27cab",
+      "source": "A1",
+      "scope": "P1 screenshot reported RED and open historical evidence coordination"
     }
   ],
   "dated_records": [
@@ -19880,6 +19888,54 @@
       "duplicate_policy": "仅新增管理制度，不计研发信用；无新增事实问答不重复记账"
     },
     {
+      "id": "A1-TL-20261209-003",
+      "record_source": "A1",
+      "role": "P1/A1/A2",
+      "record_type": "SCREENSHOT_REPORTED_PROGRESS_AND_MANAGEMENT_RECOMMENDATION",
+      "title": "P1专项源码复审实际RED报告及15项历史补证协调弹窗",
+      "event_date_text": "2026-12-09",
+      "event_start_date": "2026-12-09",
+      "event_end_date": "2026-12-09",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_SCREENSHOT_DATE",
+      "recorded_utc": "2026-12-09T15:39:12Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T15:39:12Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261209/P1_SOURCE_REVIEW_RED_AND_HISTORICAL_EVIDENCE_OPTION_ZH.md",
+        "commit": null,
+        "blob_sha": "9042ebbd803f84f8f2bbbb44ed818bf6bff00461",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/P1_SOURCE_REVIEW_RED_AND_HISTORICAL_EVIDENCE_OPTION_ZH.md#L5-L9"
+      },
+      "status": "REPORTED_RED_HISTORICAL_GAPS_OPEN_OPTION1_RECOMMENDED",
+      "task_ids": [
+        "P1-SR-01",
+        "P1-SR-02",
+        "P1-SR-03",
+        "P1-SR-04",
+        "P1-SR-05",
+        "P1-SR-06"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户本次P1客户端截图；原始执行回执未收到",
+      "result_summary": "用户提供W02/P1客户端截图：执行端报告已取得实际RED，UNKNOWN/未追平状态下12组操作被原代码放行，补丁全量历史检查2组身份错配未被拒绝，严格JSON首轮失败，原始回执据报告已保存；4096/4097及STOP中断边界正在验证。15项历史缺口中历史输出、部分精确前版本、独立冻结时间、Git身份无法从已授权选单内补齐，新执行证据不能代替历史原件。A1建议选择第1项“登记A1/A2待补”，保留逐项开放缺口、责任方、原始证据及验收影响，协调合法补证；不选第2项（尚无明确新增授权路径）或第3项（永久不可恢复未证）。继续P1-SR-01至06现有整改，保留RED→根因→修复→GREEN→回归、原始日志及完整身份索引。A2历史来源缺口保持开放。用户实际选项、发送、执行、原始RED回执及后续结果均待证；本次仅截图报告及管理建议，不视为独立复现、授权扩大或缺陷闭环。",
+      "remaining_issues": "实际选择、原始RED及后续GREEN回归、历史15项补证、A2来源均待证；不解除任何门禁。",
+      "change_reason": "P1新报告及历史证据补充裁决请求",
+      "related_ids": [
+        "A1-TL-20261208-056",
+        "A1-TL-20261208-057",
+        "A1-TL-20261209-001",
+        "A1-TL-20261209-002"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "新截图进展及建议，不计正式信用，不推定已发送或执行"
+    },
+    {
       "id": "A2-TL-20261209-001",
       "record_source": "A2",
       "role": "P0/P1/P4",
@@ -21381,6 +21437,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261209-003",
     "A1-TL-20261209-002",
     "A1-TL-20261209-001",
     "A2-TL-20261209-005",
