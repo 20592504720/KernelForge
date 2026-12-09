@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-09T06:36:26Z",
+  "generated_utc": "2026-12-09T14:16:55Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 517,
-    "dated": 480,
+    "total": 520,
+    "dated": 483,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 363,
+    "registration_known": 366,
     "registration_unknown": 154,
     "a1_increment": 283,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 25
+    "a2_post_timeline_increment": 28
   },
   "source_manifest": [
     {
@@ -391,6 +391,14 @@
       "base_commit": "1b2b240a93adaea64926886851b5c8120a252553",
       "source": "A2",
       "scope": "P0 V002 authority blocker and advice; user selection pending"
+    },
+    {
+      "path": "docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md",
+      "commit": null,
+      "blob_sha": "b0c4d98321e257d4bfd8c081ff88d3e3ad121462",
+      "base_commit": "274129d6f03d0d7f96ceb3b2f4f8562e4a9c5a85",
+      "source": "A2",
+      "scope": "P2 reported D07 interface and candidate review packets, missing P3 requests and resource adapter progress"
     }
   ],
   "dated_records": [
@@ -19816,6 +19824,122 @@
       ],
       "supersedes": null,
       "duplicate_policy": "新弹窗及建议，非原收件或失败重复登记，不增加验收信用"
+    },
+    {
+      "id": "A2-TL-20261209-002",
+      "record_source": "A2",
+      "role": "P2/P0/P1/P3/P4",
+      "record_type": "AUTHOR_REPORTED_PROGRESS",
+      "title": "P2第三轮D07共同接口冻结包及下载核验报告",
+      "event_date_text": "2026-12-09",
+      "event_start_date": "2026-12-09",
+      "event_end_date": "2026-12-09",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-09T14:16:55Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T14:16:55Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md",
+        "commit": null,
+        "blob_sha": "b0c4d98321e257d4bfd8c081ff88d3e3ad121462",
+        "line_start": 5,
+        "line_end": 10,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md#L5-L10"
+      },
+      "status": "AUTHOR_REPORTED_FROZEN_DOWNLOADED_TRANSFER_ADOPTION_UNKNOWN",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户转述P2报告；D07接口V001 14966B/11成员 SHA256 a32dd481032c2d5965d16a3f1934e2c586969119f7a0e120c1558bb39370a83c",
+      "result_summary": "P2报告同一KF-R03-P2-W03-TO-W01-W02-W04-W05-D07-INTERFACE-V001.zip，14966B/11成员/SHA256 a32dd481032c2d5965d16a3f1934e2c586969119f7a0e120c1558bb39370a83c，含版本/CID、合同、消费者指南、接入边界、验证能力摘要、分层回执模板及清单。作者报告CRC、实际解压、逐成员SHA256、普通浏览器Downloads实际落盘及大小/SHA一致，原生入口展示。四目标P0/P1/P3/P4共用一份冻结包，不分封、不重传原RAR、不重跑既有D07测试。",
+      "remaining_issues": "四窗实际转交、接收、安全准入、采用及运行均未证/UNKNOWN；A2未获原ZIP，不独立验包。按原合法边界分发，不把下载当运输或正式验收。",
+      "change_reason": "P2第三轮后到报告，按持续授权同步",
+      "related_ids": [],
+      "supersedes": null,
+      "duplicate_policy": "新报告分层登记，不重复计历史测试或运输，不增正式信用"
+    },
+    {
+      "id": "A2-TL-20261209-003",
+      "record_source": "A2",
+      "role": "P2/A1",
+      "record_type": "AUTHOR_REPORTED_PROGRESS",
+      "title": "D07候选002人工复审材料准备及Reviewer权限待确认",
+      "event_date_text": "2026-12-09",
+      "event_start_date": "2026-12-09",
+      "event_end_date": "2026-12-09",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-09T14:16:55Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T14:16:55Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md",
+        "commit": null,
+        "blob_sha": "b0c4d98321e257d4bfd8c081ff88d3e3ad121462",
+        "line_start": 12,
+        "line_end": 17,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md#L12-L17"
+      },
+      "status": "REVIEW_PACKET_REPORTED_READY_REVIEWER_AND_ADMISSION_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户转述P2报告；候选002人工复审V001 408828B/113成员 SHA256 eea2cb9b728b4815d6fc3ca947d2dcabd39f126c0aa72043f9751844dc2cbbcf",
+      "result_summary": "P2报告KF-R03-D07-CANDIDATE-002-HUMAN-REVIEW-PACKET-V001.zip，408828B/113成员/SHA256 eea2cb9b728b4815d6fc3ca947d2dcabd39f126c0aa72043f9751844dc2cbbcf，含83文件候选选单及原字节、变更前快照、10项源码变更链、补丁、故障矩阵、Windows/WSL原生最终测试、JUnit与工具身份。普通浏览器实际落盘大小/SHA一致，两包下载服务关闭且端口不监听均为作者报告。目标A1复审协调，不是四窗通用接口包；未重跑既有D07测试或重传原RAR。",
+      "remaining_issues": "原包未交A2独立验核；A1接收、Reviewer身份/权限、合法审查范围及正式接受条件未证。含源码原字节，先确认合法接收及内容准入，严禁向未授权审查方分发，不上传远端原包。",
+      "change_reason": "P2第三轮后到报告，按持续授权同步",
+      "related_ids": [],
+      "supersedes": null,
+      "duplicate_policy": "新报告分层登记，不重复计历史测试或运输，不增正式信用"
+    },
+    {
+      "id": "A2-TL-20261209-004",
+      "record_source": "A2",
+      "role": "P2/P3",
+      "record_type": "AUTHOR_REPORTED_PROGRESS",
+      "title": "P3两份最小接口请求缺件及P2六维资源租约局部研发",
+      "event_date_text": "2026-12-09",
+      "event_start_date": "2026-12-09",
+      "event_end_date": "2026-12-09",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-09T14:16:55Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T14:16:55Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md",
+        "commit": null,
+        "blob_sha": "b0c4d98321e257d4bfd8c081ff88d3e3ad121462",
+        "line_start": 19,
+        "line_end": 24,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md#L19-L24"
+      },
+      "status": "LOCAL_ADAPTER_TESTS_REPORTED_PASS_RESOURCE_AUTHORITY_HOLD",
+      "task_ids": [
+        "KF-UCI-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户转述P2报告；P3_MISSING_REQUESTS_ZH.md路径及Windows/WSL局部测试计数，未收到实物",
+      "result_summary": "P2报告限定搜索未找到P2_MINIMUM_INTERFACE_REQUEST_ZH.md、P2_MINIMUM_INTERFACE_REQUEST.json，原件摘要未知，不用草案代替；预期由P3当前请求owner或授权宿主owner经A1合法转交，接收至resources/p3-intake。缺请求/签发权限、候选CID/合同版本、测试阈值、六维观测新鲜度、Provider覆盖/在途/可信余量、累计预算、租约epoch/fence/撤销/终态及分层回执。隔离新增六维资源观察及fail-closed租约校验，Windows与WSL各9 PASS/0 FAIL/0 SKIP，区分OS观察、配置上限和授权容量。",
+      "remaining_issues": "A2未独立读取源码/原生日志或复跑；真实owner、Provider全覆盖、可信余量、累计预算及最终写端fence未验，P0/P3 HOLD，未签发容量或派发。P2正式0/20、全局0/78、READY=false、H07 SECURITY_STOP、构建STOP。原20任务、历史义务、131 UNKNOWN及9760 Outbox、预算轮次保持，未重放/重分类/重置，最终全链ZIP未建。",
+      "change_reason": "P2第三轮后到报告，按持续授权同步",
+      "related_ids": [],
+      "supersedes": null,
+      "duplicate_policy": "新报告分层登记，不重复计历史测试或运输，不增正式信用"
     }
   ],
   "undated_records": [
@@ -21113,6 +21237,9 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261209-002",
+    "A2-TL-20261209-003",
+    "A2-TL-20261209-004",
     "A2-TL-20261209-001",
     "A1-TL-20261208-059",
     "A1-TL-20261208-060",
