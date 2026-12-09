@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## P3 D07 V001正向接收回执及限定拒绝调查（2026-12-09）
+
+[回执核验及追溯](project-memory/a1/20261209/P3_D07_V001_RECEIPT_AND_SCOPED_REJECTION_TRACE_ZH.md)：A1实读10466B/a163d320…38bbe，严格JSON通过；P3历史RECEIVED记录14966B/11成员/a32dd481…0a83c与P2发送登记一致，LOCAL_ONLY，未获原ZIP或独立来源认证。P3报告限定5份相关文件未发现ENV_ASSIGNMENT，不等于从未拒绝；D07-REJ-P3-01待补已有检索证据与合法扫描器身份/缺件说明，不重扫。其他接收窗、拒绝方、根因及真实资源/采用待证。正式0/78、H07/STOP及原门禁不变。原524条保留、新增1条至525。
+
 ## P1专项复审RED报告及历史补证协调（2026-12-09）
 
 [截图报告与管理建议](project-memory/a1/20261209/P1_SOURCE_REVIEW_RED_AND_HISTORICAL_EVIDENCE_OPTION_ZH.md)：P1报告UNKNOWN/未追平12组放行、2组补丁身份错配未拒绝、严格JSON首轮失败，4096/4097及STOP验证进行中；15项历史缺口无法全补，建议选1登记A1/A2待补，继续合法整改，实际选择及原始回执待证。正式0/14、全局0/78、H07/STOP及原门禁不变。原523条保留、新增1条至524。
