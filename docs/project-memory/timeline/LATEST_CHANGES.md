@@ -116,8 +116,11 @@ A1于 2026-12-09T15:39:12Z 登记P1专项RED报告及历史补证协调建议1�
 
 A1于 2026-12-09T15:44:26Z 登记P3 D07正向接收回执及限定拒绝追溯1条；原524条保留。
 
+A1于 2026-12-09T15:47:56Z 登记P4 D07接收及拒绝追溯作者报告1条；原525条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-09T15:47:56Z | 无单独修订证据 | A1 | [A1-TL-20261209-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/P4_D07_V001_REJECTION_TRACE_REPORTED_ZH.md#L5-L9) P4 D07 V001正向接收及限定拒绝追溯作者报告 |
 | 2026-12-09T15:44:26Z | 无单独修订证据 | A1 | [A1-TL-20261209-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/P3_D07_V001_RECEIPT_AND_SCOPED_REJECTION_TRACE_ZH.md#L5-L11) P3 D07 V001正向接收回执实物及限定拒绝记录追溯 |
 | 2026-12-09T15:39:12Z | 无单独修订证据 | A1 | [A1-TL-20261209-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/P1_SOURCE_REVIEW_RED_AND_HISTORICAL_EVIDENCE_OPTION_ZH.md#L5-L9) P1专项源码复审实际RED报告及15项历史补证协调弹窗 |
 | 2026-12-09T15:29:12Z | 无单独修订证据 | A1 | [A1-TL-20261209-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/MANDATORY_FRESH_LEDGER_CONTEXT_ZH.md#L5-L9) A1/A2每次项目回答强制同步最新总账事实 |
