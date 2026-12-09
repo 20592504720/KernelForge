@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-09T15:47:56Z",
+  "generated_utc": "2026-12-09T16:06:01Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 526,
-    "dated": 489,
+    "total": 527,
+    "dated": 490,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 372,
+    "registration_known": 373,
     "registration_unknown": 154,
-    "a1_increment": 288,
+    "a1_increment": 289,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -447,6 +447,14 @@
       "base_commit": "1b035cc91df33ba918f1a930e0c448af0a8ba3ae",
       "source": "A1",
       "scope": "P4 reported D07 positive intake and scoped negative rejection search; originals pending"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "c2ccb1e39fe836959e5d88c2cf8d786730c9828b",
+      "base_commit": "30e13515f173a98cdd5dda1c9ebb42e1a2b04158",
+      "source": "A1",
+      "scope": "P2 investigation archive actual integrity review and bounded sender rescan evidence"
     }
   ],
   "dated_records": [
@@ -20247,6 +20255,50 @@
       ],
       "supersedes": null,
       "duplicate_policy": "新拒绝事件，非原发送端完整性核验或旧D04拒绝重复登记"
+    },
+    {
+      "id": "A1-TL-20261210-001",
+      "record_source": "A1",
+      "role": "P2/P0/P1/P3/P4",
+      "record_type": "INDEPENDENT_ARCHIVE_INTEGRITY_REVIEW",
+      "title": "P2 ENV_ASSIGNMENT调查包实物复审及发送端扫描证据",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-09T16:06:01Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T16:06:01Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "c2ccb1e39fe836959e5d88c2cf8d786730c9828b",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "SENDER_EVIDENCE_ACCEPTED_LIMITED_RECEIVER_ROOT_CAUSE_BLOCKED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07"
+      ],
+      "candidate_cid": "sha256:fd04c13a05b3159bc3f1451daf2a0caaa24bc98b14408636a516f610857b0385",
+      "evidence_locator": "实际调查ZIP 86277B/31成员/84dce7045aeda66429e20ef10c4a8115f7a5b2ef9d20fd1c056743d6d444a121",
+      "result_summary": "A1实际读取调查ZIP 86277B/SHA256 84dce7045aeda66429e20ef10c4a8115f7a5b2ef9d20fd1c056743d6d444a121，31成员/397467B解压，CRC/安全路径/30摘要/29manifest/28索引引用/25严格JSON/31 UTF8通过。实际1278B复扫日志与回执内结果投影完全一致，历史下载源回执摘要匹配。记录原D07 V001 14966B/11成员/a32dd481032c2d5965d16a3f1934e2c586969119f7a0e120c1558bb39370a83c固定扫描11 PASS/0 findings/CRC/exit0，仅LOCAL_ONLY；日志为历史工具输出留存投影，扫描原始时间/stderr缺。入口脚本2fbfea65…af30d、核心fef6a32f…98ba1及规则3109e1e0…f651与P4作者报告对应，未取得扫描器原字节或原D07 ZIP，未独立执行。两平台最终RESULT/JUnit 301+301个逐案身份结果一致，Windows301 PASS、WSL294 PASS/7 skip，595通过计次不增正式信用；4份实际环境/JUnit摘要一致，83项前后及跨平台来源记录一致，合同摘要绑定通过。历史首轮失败摘要保留，39项PASS_WITH_EXPLICIT_LIMITS是包内验证报告，非管理端复跑。",
+      "remaining_issues": "D07-REJ-P2-01：机器索引member_count_before_integrity_files=30，实际排除两完整性文件为29（索引列28+自身），要求解释并增量勘误。02：复扫原时间/stderr缺、日志为投影，补已存原件或解释原因影响防复发；勿补造或复扫。03：Windows/WSL各stdout/stderr原件缺、WSL runner仅绑定，首轮RED原件不在此包；复用已批准候选包证据或列缺件，避免重跑/重复交付。04：扫描器核心和入口源码及规则身份仅来源记录，提供合法既存证据引用/限定投影及实际执行环境绑定，不扩大源码交付。05：本次调查ZIP封包后生成的最终读回/下载回执未随附，补已存原件或注明未生成。原拒绝方、被拒附件精确身份、命中规则及成员和根因仍UNKNOWN；P3已有正向回执，P4作者报告，P0/P1待反馈。继续BLOCKED_MISSING_RECEIVER_BOUND_REJECTION_EVIDENCE，不新建V002、不重交、不重扫。P2正式0/20、整体0/78、P0/P3 HOLD、H07 SECURITY_STOP、构建STOP、D04/D14 V002阻塞不变。",
+      "change_reason": "接收P2调查原件并独立核验，保留接收端拒绝阻塞",
+      "related_ids": [
+        "A1-TL-20261209-004",
+        "A1-TL-20261209-005",
+        "A2-TL-20261209-005",
+        "A2-TL-20261209-002"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "新增实物审查，不重复计历史测试或运输，不增正式信用"
     }
   ],
   "undated_records": [
@@ -21544,6 +21596,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-001",
     "A1-TL-20261209-005",
     "A1-TL-20261209-004",
     "A1-TL-20261209-003",

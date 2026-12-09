@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## P2 ENV_ASSIGNMENT调查包实物复审（2026-12-10）
+
+[实物复审及待补证](project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md)：86277B/31成员/84dce704…a121，30摘要/29manifest/28索引/25JSON通过，复扫日志与结果投影、历史下载回执匹配，发送端11 PASS/0发现/exit0仅记录核验；扫描器三身份与P4报告对应。602逐案与JUnit一致（595 PASS/7 skip），未复跑。D07-REJ-P2-01～05补索引计数、日志、历史测试/扫描器绑定和最终交付回执；原拒绝方及根因UNKNOWN、P0/P1待反馈、不建V002、不重扫。正式0/20、全局0/78、H07/STOP及原门禁不变。原526条保留、新增1条至527。
+
 ## P4 D07 V001正向接收及限定拒绝追溯报告（2026-12-09）
 
 [作者报告及待补证](project-memory/a1/20261209/P4_D07_V001_REJECTION_TRACE_REPORTED_ZH.md)：P4报告14966B/11成员/a32dd481…0a83c接收、固定安全扫描0 findings/CRC/独立递归扫描通过，限定检索未发现ENV_ASSIGNMENT；8份原件仅路径，D07-REJ-P4-01～05待补已有回执、检索和执行身份/缺件解释，不重扫或造空拒绝包。P3已有正向实物回执，P4作者报告，P0/P1待反馈，拒绝方及根因UNKNOWN。正式P4 0/16、全局0/78、H07/STOP及原门禁不变。原525条保留、新增1条至526。
