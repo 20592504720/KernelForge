@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-09T14:16:55Z",
+  "generated_utc": "2026-12-09T14:23:05Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 520,
-    "dated": 483,
+    "total": 521,
+    "dated": 484,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 366,
+    "registration_known": 367,
     "registration_unknown": 154,
     "a1_increment": 283,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 28
+    "a2_post_timeline_increment": 29
   },
   "source_manifest": [
     {
@@ -399,6 +399,14 @@
       "base_commit": "274129d6f03d0d7f96ceb3b2f4f8562e4a9c5a85",
       "source": "A2",
       "scope": "P2 reported D07 interface and candidate review packets, missing P3 requests and resource adapter progress"
+    },
+    {
+      "path": "docs/project-memory/a2/20261209/P2_INTERFACE_ENV_ASSIGNMENT_REJECTION_ZH.md",
+      "commit": null,
+      "blob_sha": "2ea0d0c4ea4daab1ac42fc70931e80916f4e7f3b",
+      "base_commit": "11a6c1b17021dfa36b28d88b21ad641c9ea4211e",
+      "source": "A2",
+      "scope": "receiver-reported ENV_ASSIGNMENT rejection; exact receiver and attachment identity unverified"
     }
   ],
   "dated_records": [
@@ -19940,6 +19948,52 @@
       "related_ids": [],
       "supersedes": null,
       "duplicate_policy": "新报告分层登记，不重复计历史测试或运输，不增正式信用"
+    },
+    {
+      "id": "A2-TL-20261209-005",
+      "record_source": "A2",
+      "role": "P2/RECEIVER_UNKNOWN",
+      "record_type": "REPORTED_SECURITY_ADMISSION_REJECTION",
+      "title": "P2接口附件ENV_ASSIGNMENT准入拒绝及整改建议",
+      "event_date_text": "2026-12-09",
+      "event_start_date": "2026-12-09",
+      "event_end_date": "2026-12-09",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-09T14:23:05Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-09T14:23:05Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261209/P2_INTERFACE_ENV_ASSIGNMENT_REJECTION_ZH.md",
+        "commit": null,
+        "blob_sha": "2ea0d0c4ea4daab1ac42fc70931e80916f4e7f3b",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_INTERFACE_ENV_ASSIGNMENT_REJECTION_ZH.md#L5-L9"
+      },
+      "status": "ENV_ASSIGNMENT_BLOCKED_REMEDIATION_RECOMMENDED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D04",
+        "D14"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "用户转述接收方拒绝报告；具体受拒附件SHA256、接收窗及日志未证",
+      "result_summary": "P2/W03接口附件被ENV_ASSIGNMENT拒绝，未解压、读成员、计算摘要或改动原件/报告；接口准入及资源许可缺失。A2建议P2合法整改、保留原件、必要时请安全Owner裁决，禁止规避门禁。",
+      "remaining_issues": "实际附件身份、接收窗口、触发原因、原始拒绝日志、新包及派发待证；不能推定四窗均拒绝。D04/D14 V002及资源HOLD、H07/STOP、正式0/78保持。",
+      "change_reason": "新增接收方准入拒绝报告及A2建议",
+      "related_ids": [
+        "A2-TL-20261209-002",
+        "A2-TL-20261209-004",
+        "A2-TL-20261209-001",
+        "A1-TL-20261208-060"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "新拒绝事件，非原发送端完整性核验或旧D04拒绝重复登记"
     }
   ],
   "undated_records": [
@@ -21237,6 +21291,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261209-005",
     "A2-TL-20261209-002",
     "A2-TL-20261209-003",
     "A2-TL-20261209-004",

@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 520 条来源索引记录（483 条有事件日期或原章节日期、37 条日期不确定）。原517条及原字段保留，本次A2增量3条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 521 条来源索引记录（484 条有事件日期或原章节日期、37 条日期不确定）。原520条及原字段保留，本次A2增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -635,6 +635,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-09（DATE） | A2 · P2/P0/P1/P3/P4 | [A2-TL-20261209-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md#L5-L10) P2第三轮D07共同接口冻结包及下载核验报告 | 2026-12-09T14:16:55Z |
 | 2026-12-09（DATE） | A2 · P2/A1 | [A2-TL-20261209-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md#L12-L17) D07候选002人工复审材料准备及Reviewer权限待确认 | 2026-12-09T14:16:55Z |
 | 2026-12-09（DATE） | A2 · P2/P3 | [A2-TL-20261209-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_R03_D07_INTERFACE_REVIEW_AND_RESOURCE_PROGRESS_ZH.md#L19-L24) P3两份最小接口请求缺件及P2六维资源租约局部研发 | 2026-12-09T14:16:55Z |
+| 2026-12-09（DATE） | A2 · P2/RECEIVER_UNKNOWN | [A2-TL-20261209-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261209/P2_INTERFACE_ENV_ASSIGNMENT_REJECTION_ZH.md#L5-L9) P2接口附件ENV_ASSIGNMENT准入拒绝及整改建议 | 2026-12-09T14:23:05Z |
 
 ## 日期未确定的历史索引
 
