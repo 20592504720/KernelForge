@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## 云电脑OpenCode扩展配置截图基线（2026-12-10，A2）
+
+用户提供四张扩展页面截图，确认当前云电脑项目扩展可见清单：全项目可用MCP context7、github-readonly均显示绿色且开关启用；插件页无可见条目（不外推磁盘无插件）；技能去重13项：Browser、kernelforge-build、kernelforge-documentation、kernelforge-environment、kernelforge-handoff、kernelforge-network-retrieval、kernelforge-performance、kernelforge-regression、kernelforge-release、kernelforge-root-cause、kernelforge-security、OpenCode、Report，其中10项KernelForge专属。此为用户现场截图配置基线，不证明实际工具调用、技能正文、版本、权限或运行时可用性；既有network retrieval专项记录中firecrawl/scrapling disabled不据此改写。A2建议后续任务按角色选用已有技能：P0 build/environment/regression/security；P1 environment/root-cause/handoff/security；P2 performance/environment/security/root-cause；P3 handoff/root-cause/regression/documentation；P4 regression/security/documentation/root-cause；MCP及通用技能按原权限调用。具体用途仅名称推断，先核合法SKILL.md范围，不因技能存在扩大执行授权。未安装、启用、修改配置或派发任务，R03有限只读授权及H07 SECURITY_STOP、READY=false、BUILD STOP、全局0/78保持。原559条保留，新增至560。
+
 ## P4第三轮下一阶段定向续接及质量复审安排（2026-12-10，A2）
 
 用户询问5号窗口下一步任务。A2实读558条总账，建议原R03继续，不开启第四周期。细化8项原任务子工作：P4-NEXT-01 FIXTURE01～03既有415身份/12候选/双环境变异及34合成合同与124索引闭包；02保全旧版366条assertion_rationale_zh并建立新旧身份映射，31/334/1及信用不变；03续接P4-EXT-PROV-01/02未闭历史执行身份、版本及接收摘要，不重复已完成的实物差异审查；04 P4-EXT-LANG-01/LANG-09静态诊断与合法整改方案，实际浏览器验证需对应授权，不以UTF8解析替代；05收到P3合法最小设计输入后静态核查FM15/PIPE02/FLOW01与COMP01～12，区分实际冲突、潜在风险、UNKNOWN及不适用，未收不得虚报，不预设实际消费者；06准备P2三类待审证据静态复审矩阵，待A端初审及明确复审委派后检查来源、时效、单位、额度、候选操作绑定、缺口、签发权限，不代Owner，不重复采集；07既有42原件缺口与124索引正常交付闭包；08完整保留16主任务/88研发/159审查及95/90/80/96目标，推进合法独立工作。前01/02/03/07/08可在既有范围推进，04按已有权限静态处理，05/06依赖材料和委派；不新增正式分母、不专项重包、不重跑历史、不扩大安全授权。项目负责人有限只读授权保持，禁止生产、Provider、新增测试、租约激活、凭据读取、H07解禁。P4正式0/16、P3 0/14、全局0/78、G0 HOLD、H07 SECURITY_STOP、READY=false、BUILD STOP，预算轮次历史不变。A2提供续接指令，尚未实际转交5号、未收到P3/P2新材料、未任命正式Reviewer或完成复审。原558条保留，新增至559。
