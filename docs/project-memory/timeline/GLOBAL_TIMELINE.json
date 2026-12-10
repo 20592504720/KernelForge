@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T07:40:10.741Z",
+  "generated_utc": "2026-12-10T07:55:09.519Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 542,
-    "dated": 505,
+    "total": 543,
+    "dated": 506,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 388,
+    "registration_known": 389,
     "registration_unknown": 154,
-    "a1_increment": 295,
+    "a1_increment": 296,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -575,6 +575,14 @@
       "base_commit": "5136e3d105cb2a533942b9e07c60438cdb49fae7",
       "source": "A1",
       "scope": "P0 D07-REJ-P0-05执行边界专项增量证据复审"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P3_STATIC_CONTINUATION_V002_POINTER_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "94b7d7b6a633b22864bb544797f7f16264d5702d",
+      "base_commit": "fb0219765da7eebc6f7c346abc60d2fd6c6eb6d1",
+      "source": "A1",
+      "scope": "P3 FM-15修订及双流容量终态设计恢复入口限定复审"
     }
   ],
   "dated_records": [
@@ -20694,6 +20702,53 @@
       "duplicate_policy": "不重复计原拒绝、旧资产、复用合成测试或正式信用"
     },
     {
+      "id": "A1-TL-20261210-008",
+      "record_source": "A1",
+      "role": "P3",
+      "record_type": "STATIC_CONTINUATION_POINTER_LIMITED_REVIEW",
+      "title": "P3 FM-15修订及双流容量终态设计恢复入口限定复审",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T07:55:09.519Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T07:55:09.519Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P3_STATIC_CONTINUATION_V002_POINTER_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "94b7d7b6a633b22864bb544797f7f16264d5702d",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_STATIC_CONTINUATION_V002_POINTER_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "POINTER_INTEGRITY_PASS_REVISED_DESIGN_UNVERIFIED_FM15_OPEN",
+      "task_ids": [
+        "FM-15",
+        "FM15-DES-01",
+        "FM15-DES-02",
+        "FM15-DES-03",
+        "FM15-DES-04",
+        "PIPE-02",
+        "FLOW-01"
+      ],
+      "candidate_cid": "6f909f19a6255a5da1cd13fdf69bd745f55726230ec959d3a7feedd8cda316d6",
+      "evidence_locator": "CURRENT_R03_STATIC_CONTINUATION_V002.json 10019B/a5214ecda4787d5aa29d7c32243845668576003a8af352899e23c4d42a9a8da1",
+      "result_summary": "A1实收1份CURRENT_R03_STATIC_CONTINUATION_V002.json，10019B/SHA256 a5214ecda4787d5aa29d7c32243845668576003a8af352899e23c4d42a9a8da1，严格UTF8/JSON、重复键、连续问号及U+FFFD检查通过。候选CID与A1前审一致；非Git工作区，Git HEAD/tree=null。16路径引用中15具字节/摘要，后置静态seal仅角色说明（避免自哈希），67份身份一致为作者报告、非A1实物验证。15 Oracle/29参数/17 Owner全null、14任务/7优先包/193静态定义、12 TOCTOU观察/6 FM15变体组/5容量组/4终态组为入口声明。FM15-DES-01～03、PIPE-02、FLOW-01已报告静态修订，DES-04索引/引用账有身份声明，非实现或原件验收。",
+      "remaining_issues": "FM15-DES-01～04保持OPEN，V002设计NOT_YET_REVIEWED。P3-STATIC-V002-01：67份声明未有原始读回/逐文件身份清单，核对67与25冻结文件、16入口的集合/去重/范围，不强行等同；正常综合交付纳入既存读回、seal实际身份、设计、15/29/17追踪、合法引用账、最终待纳入及原件，正反向闭包并记录无法合法交付原因，不单独封包或重传旧11件。P3-STATIC-V002-02：候选CID只与历史记录一致，非Git工作区不得宣称HEAD绑定，最终提供既存候选来源/执行身份映射或UNKNOWN；不得为补证重建现场。P3-STATIC-V002-03：入口不具seal摘要为防自循环设计，最终外部清单绑定seal并实读验证；不得宣称全闭包。Owner/消费者/Reviewer及真实原子栅栏、资源许可、Linux及回归仍待证，MR-03/09由管理端协调不重复搜索。保持24/36、目标31/36、P3 0/14、全局0/78、产品测试0（作者报告）、G0 HOLD、H07 SECURITY_STOP、READY_FOR_P2=false、构建STOP、预算/轮次/历史不变；无新任务周期、无授权、无重扫D07或重封。其他合法原第三轮静态研发继续。",
+      "change_reason": "P3后到静态恢复入口实物核验及原周期续接",
+      "related_ids": [
+        "A1-TL-20261210-006",
+        "A1-TL-20261210-004"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "不重复计原11件、历史测试、原Oracle或正式信用"
+    },
+    {
       "id": "A2-TL-20261210-001",
       "record_source": "A2",
       "role": "P4",
@@ -22428,6 +22483,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-008",
     "A1-TL-20261210-007",
     "A1-TL-20261210-006",
     "A1-TL-20261210-005",

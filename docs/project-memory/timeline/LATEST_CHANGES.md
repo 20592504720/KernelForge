@@ -146,8 +146,11 @@ A1于 2026-12-10T07:35:57.631Z 登记P3 FM-15静态设计及正常交付索引�
 
 A1于 2026-12-10T07:40:10.741Z 登记P0-05执行边界专项增量实物复审1条，原541条保留。
 
+A1于 2026-12-10T07:55:09.519Z 登记P3静态续接入口限定复审1条，原542条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T07:55:09.519Z | 无单独修订证据 | A1 | [A1-TL-20261210-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_STATIC_CONTINUATION_V002_POINTER_REVIEW_ZH.md#L5-L9) P3 FM-15修订及双流容量终态设计恢复入口限定复审 |
 | 2026-12-10T07:40:10.741Z | 无单独修订证据 | A1 | [A1-TL-20261210-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P0_D07_EXECUTION_BOUNDARY_FOLLOWUP_REVIEW_ZH.md#L5-L9) P0 D07-REJ-P0-05执行边界专项增量证据复审 |
 | 2026-12-10T07:35:57.631Z | 无单独修订证据 | A1 | [A1-TL-20261210-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_FM15_DESIGN_AND_NORMAL_DELIVERY_REVIEW_ZH.md#L5-L9) P3 FM-15兼容性拒绝设计及正常交付索引实物复审 |
 | 2026-12-10T07:25:59.847Z | 无单独修订证据 | A1 | [A1-TL-20261210-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_D07_DECISION_IMPLEMENTATION_AND_EXTRA_ATTACHMENT_REVIEW_ZH.md#L5-L9) P4 A2裁决落实、原周期续接及额外脚本交付边界复审 |
