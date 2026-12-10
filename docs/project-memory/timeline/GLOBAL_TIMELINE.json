@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T06:58:29.181Z",
+  "generated_utc": "2026-12-10T07:02:52.610Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 535,
-    "dated": 498,
+    "total": 536,
+    "dated": 499,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 381,
+    "registration_known": 382,
     "registration_unknown": 154,
     "a1_increment": 291,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 35
+    "a2_post_timeline_increment": 36
   },
   "source_manifest": [
     {
@@ -519,6 +519,14 @@
       "base_commit": "33cc28895fa58ff5cb49bad9f0afffe5926c0dfd",
       "source": "A2",
       "scope": "P4 D07-REJ五项原件实物复审及限定闭环"
+    },
+    {
+      "path": "docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_FINAL_EVENTS_PARTIAL_INTAKE_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "41793b824eb2dd54bcb05081028a9c9176ed1c1e",
+      "base_commit": "ddc2d1eea12e61b1442835873eb0c8b2887e2b96",
+      "source": "A2",
+      "scope": "P3最小请求V001事件、恢复索引及Owner映射实物复审"
     }
   ],
   "dated_records": [
@@ -20740,6 +20748,56 @@
       ],
       "supersedes": null,
       "duplicate_policy": "新原件复审，更新前报告待收状态，不重复计接收运输、扫描或正式信用"
+    },
+    {
+      "id": "A2-TL-20261210-007",
+      "record_source": "A2",
+      "role": "P3",
+      "record_type": "INDEPENDENT_ARCHIVE_AND_PARTIAL_SUBMISSION_REVIEW",
+      "title": "P3最小请求V001事件、恢复索引及Owner映射实物复审",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T07:02:52.610Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T07:02:52.610Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_FINAL_EVENTS_PARTIAL_INTAKE_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "41793b824eb2dd54bcb05081028a9c9176ed1c1e",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_FINAL_EVENTS_PARTIAL_INTAKE_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "FROZEN_ZIP_EVENTS_AND_RECOVERY_DIFF_VERIFIED_PARTIAL_DIRECTORY_RECEIPT",
+      "task_ids": [
+        "KF-UCI-01",
+        "MR-01",
+        "MR-02",
+        "MR-03",
+        "MR-04",
+        "MR-05",
+        "MR-06",
+        "MR-07",
+        "MR-08",
+        "MR-09"
+      ],
+      "candidate_cid": "sha256:6f909f19a6255a5da1cd13fdf69bd745f55726230ec959d3a7feedd8cda316d6",
+      "evidence_locator": "实际12附件500513B，冻结ZIP 259071B/3f30c4fc154f3a7ec6fd55c54c3c04ea65e3d7685b9aa108c37824aec6256c5b，原始JSONL、恢复索引及Owner映射",
+      "result_summary": "实际收12附件500513B；冻结ZIP 259071B/86成员/1026730B解压/3f30c4fc154f3a7ec6fd55c54c3c04ea65e3d7685b9aa108c37824aec6256c5b，CRC/路径/85摘要/84manifest/37严格JSON/86 UTF8及无连续问号和替换字符通过；86成员与305恢复索引逐路径摘要一致。原始JSONL 1000B/70f2bfa2f92feef697d476bcaf4ef7074e4fbc279b5ecf0b0eef8eec3ed18d6a，实际4事件prepare BEGIN/PASS、verify BEGIN/PASS、0 BLOCKED，UTC顺序一致；ZIP快照251B与第一行逐字节相同，接受快照时序解释；缺会话/PID/签署身份。305行及120行原索引摘要匹配，185行精确差集及185行号映射通过，三索引各自行唯一，不能证明全305引用实物。新目录24项中9直接收到、6由ZIP内同路径含义同身份原件复用、9未收到；23行清单与22身份行一致，14/23实物摘要匹配，18原件中9可核验，16历史索引映射摘要对应。Owner映射18197B/6e1045a041632cd8ddf8ecdf4bebe3cdb1aa697b338c1b047dcbb7645e54a9f4与本地读回记录匹配，17个唯一参数均null、Linux含UCI-P3-12，四来源2个可由ZIP字节匹配，2仅引用。",
+      "remaining_issues": "限定接收已到附件，不确认新目录完整ACK。只补9份未获实物：PREARCHIVE_SCAN、FROZEN_ARCHIVE_RECEIPT、INDEPENDENT_READBACK、BROWSER_DOWNLOAD_RECEIPT、CLOSE_RECEIPT、NATIVE_POPUP_RECEIPT六JSON、MESSAGE_ZH.txt通知、CURRENT_MINIMUM_REQUEST_PROVENANCE_POINTER.json及deliver_minimum_request_provenance_v001.py（仅合法可交时，否则身份投影及原因）。七操作文件为六机器回执+通知，接受分类勘误，不索要不存在第七机器回执。历史下载/PID16988/port57256终态仍属报告未独立读取原回执，当前不重启。Owner两未获来源OWNER_PARAMETER_PLACEHOLDERS、HISTORICAL_WORK_PACKAGE_CONTINUATION按合法范围引用既存原件或登记缺口；协调角色A1或A2，技术Owner权限不变。MR-03/09权威原定义和裁决待管理端提供，现有总账仅待证记载、原矩阵仅七项，禁止P3猜造；MR-01/06待P2/Owner，MR-02签署未证，MR-04/05/07限定，MR-08事件链/索引补证部分完成，历史首轮失败原始日志及身份缺件不补造。24/36、目标31/36、P3 0/14、全局0/78、G0 HOLD、H07 SECURITY_STOP、READY=false、STOP、D04/D14阻塞及预算轮次不变。不执行、不重封、不重跑137项、不重扫D07，其他合法独立任务继续。",
+      "change_reason": "P3后到实物复审及完整接收边界",
+      "related_ids": [
+        "A2-TL-20261210-002",
+        "A1-TL-20261209-004"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "实物复审增量，不重复计历史运输、测试或正式信用"
     }
   ],
   "undated_records": [
@@ -22037,6 +22095,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261210-007",
     "A2-TL-20261210-006",
     "A2-TL-20261210-005",
     "A2-TL-20261210-004",
