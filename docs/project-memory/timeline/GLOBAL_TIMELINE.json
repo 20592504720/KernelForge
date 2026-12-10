@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T01:38:21.410Z",
+  "generated_utc": "2026-12-10T05:57:15.491Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 532,
-    "dated": 495,
+    "total": 533,
+    "dated": 496,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 378,
+    "registration_known": 379,
     "registration_unknown": 154,
     "a1_increment": 291,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 32
+    "a2_post_timeline_increment": 33
   },
   "source_manifest": [
     {
@@ -495,6 +495,14 @@
       "base_commit": "97dda0db5e8fc306f8ff266bd3d3929cb8221778",
       "source": "A2",
       "scope": "P3 D07-REJ-P3-01限定追溯补证及路径勘误"
+    },
+    {
+      "path": "docs/project-memory/a2/20261210/P1_D07_LOCAL_REJECTION_ARTIFACT_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "b80b986942939f4a8995a699f377b04814d2c776",
+      "base_commit": "e2c28f7c31087c9a01d213b47329931969def5ba",
+      "source": "A2",
+      "scope": "P1 D07本地拒绝证据实物复审及规则归因边界"
     }
   ],
   "dated_records": [
@@ -20566,6 +20574,56 @@
       ],
       "supersedes": null,
       "duplicate_policy": "补证增量，不重复计运输、测试及正式验收"
+    },
+    {
+      "id": "A2-TL-20261210-004",
+      "record_source": "A2",
+      "role": "P1/P2/RECEIVER_UNKNOWN",
+      "record_type": "INDEPENDENT_ARCHIVE_INTEGRITY_REVIEW",
+      "title": "P1 D07本地拒绝证据实物复审及规则归因边界",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T05:57:15.491Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T05:57:15.491Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261210/P1_D07_LOCAL_REJECTION_ARTIFACT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "b80b986942939f4a8995a699f377b04814d2c776",
+        "line_start": 5,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P1_D07_LOCAL_REJECTION_ARTIFACT_REVIEW_ZH.md#L5-L11"
+      },
+      "status": "P1_LOCAL_REJECTION_RECORD_VERIFIED_SPECIFIC_RULE_UNKNOWN_LANG_GAPS",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D07-REJ-P1-01",
+        "D07-REJ-P1-02",
+        "D07-REJ-P1-03",
+        "D07-REJ-P1-04"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "实际P1证据ZIP 86185B/30成员/a29c57e60551a547df22d0a40c696a219bce373618dbb20aba3080a8de7f5d88及独立BOOTSTRAP_FAILURE.json",
+      "result_summary": "实际ZIP 86185B/30成员/645232B解压，SHA256 a29c57e60551a547df22d0a40c696a219bce373618dbb20aba3080a8de7f5d88；CRC/路径/29摘要/28manifest/22严格JSON/30 UTF8/18本地引用/8原摘要边/10调查项通过。三份原回执同exec_603a4bfd35ee4afcbe2c638dcac94d08，intent时间2026-12-09T14:35:13.138912+00:00非执行起止，container 11成员预检通过，failure BLOCKED/SENSITIVE_SCAN_BLOCKED；历史状态及原summary摘要对应。P1本地拒绝记录已证，具体ENV_ASSIGNMENT、原生拦截、原被拒字节/发送端SHA绑定及与此前报告同一事件仍UNKNOWN。",
+      "remaining_issues": "D07-REJ-P1-01：两份历史状态文件31组连续问号243字符（专项账本2组21字符、任务账本29组222字符），提供独立勘误及原字段来源，无法恢复标记；不覆盖历史。02：接收脚本原字节未交，当前静态定位仅报告，三依赖摘要匹配、boundary历史未绑定；保留合法投影，若有既存准入证据补充，否则记缺口，不扩大读取。03：封包后外部最终核验回执未随包，补已存原件；独立BOOTSTRAP_FAILURE.json为本地命令引号失败exit1、非产品测试或原D07拒绝，分开登记。04：保留九组历史缺件，未来合法执行改进安全诊断/持久化，不重扫、不补造、不建D07 V002。仅向P2交经批准最小事实，不转交内部原件。P1 0/14、全局0/78、READY=false、H07/STOP、D04/D14 V002及资源门禁不变。",
+      "change_reason": "P1本地拒绝原回执实物核验及限定归因裁决",
+      "related_ids": [
+        "A2-TL-20261209-005",
+        "A1-TL-20261210-001",
+        "A1-TL-20261210-002",
+        "A1-TL-20261210-003",
+        "A2-TL-20261210-003",
+        "A2-TL-20261210-001"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "新实物复审，具体规则及此前拒绝同一性未证，不重复计运输或正式信用"
     }
   ],
   "undated_records": [
@@ -21863,6 +21921,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261210-004",
     "A2-TL-20261210-001",
     "A2-TL-20261210-002",
     "A2-TL-20261210-003",

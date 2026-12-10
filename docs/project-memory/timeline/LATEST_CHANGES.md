@@ -126,8 +126,11 @@ A1于 2026-12-10T01:33:58.444Z 登记P2五项勘误实物复审1条；原528条�
 
 A2于 2026-12-10T01:38:21.410Z 登记P4及P3三条补证报告，原529条保留。
 
+A2于 2026-12-10T05:57:15.491Z 登记P1拒绝证据实物复审1条，原532条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T05:57:15.491Z | 无单独修订证据 | A2 | [A2-TL-20261210-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P1_D07_LOCAL_REJECTION_ARTIFACT_REVIEW_ZH.md#L5-L11) P1 D07本地拒绝证据实物复审及规则归因边界 |
 | 2026-12-10T01:38:21.410Z | 无单独修订证据 | A2 | [A2-TL-20261210-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P4_D07_REJECTION_RECONCILIATION_REPORTED_ZH.md#L5-L9) P4 D07-REJ-P4-01～05对账补证报告及限定接收 |
 | 2026-12-10T01:38:21.410Z | 无单独修订证据 | A2 | [A2-TL-20261210-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_PROVENANCE_EXTERNAL_RECEIPTS_REPORTED_ZH.md#L5-L9) P3最小请求来源V001包外事件及回执补证报告 |
 | 2026-12-10T01:38:21.410Z | 无单独修订证据 | A2 | [A2-TL-20261210-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_D07_REJECTION_TRACE_SUPPLEMENT_REPORTED_ZH.md#L5-L9) P3 D07-REJ-P3-01限定追溯补证及路径勘误 |
