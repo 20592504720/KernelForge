@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## D07拒绝历史检查点实物及LANG-09失败（2026-12-10）
+
+[实物复审及补证要求](project-memory/a1/20261210/D07_HISTORICAL_REJECTION_CHECKPOINT_REVIEW_ZH.md)：83876B/16成员/609603e0…1a9d，15摘要/14manifest/13索引/13JSON/8来源及父检查点绑定通过；P0 C03历史检查点实物记载目标文件名、ENV_ASSIGNMENT/BLOCKED_NOT_ACCEPTED及未开成员/算摘要/复制重包。记录保管在P0不等于拒绝方已证，实际附件/原生回执/规则/根因UNKNOWN。5文件96组连续问号1498字符，LANG-09 FAIL；D07-REJ-P0-01～04待独立勘误、来源追溯、缺件及包外回执。P1待反馈，不重扫不建V002，原正式0/78、H07/STOP及门禁不变。原527条保留、新增1条至528。
+
 ## P2 ENV_ASSIGNMENT调查包实物复审（2026-12-10）
 
 [实物复审及待补证](project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md)：86277B/31成员/84dce704…a121，30摘要/29manifest/28索引/25JSON通过，复扫日志与结果投影、历史下载回执匹配，发送端11 PASS/0发现/exit0仅记录核验；扫描器三身份与P4报告对应。602逐案与JUnit一致（595 PASS/7 skip），未复跑。D07-REJ-P2-01～05补索引计数、日志、历史测试/扫描器绑定和最终交付回执；原拒绝方及根因UNKNOWN、P0/P1待反馈、不建V002、不重扫。正式0/20、全局0/78、H07/STOP及原门禁不变。原526条保留、新增1条至527。

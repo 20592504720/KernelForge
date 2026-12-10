@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 527 条来源索引记录（490 条有事件日期或原章节日期、37 条日期不确定）。原526条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 528 条来源索引记录（491 条有事件日期或原章节日期、37 条日期不确定）。原527条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -647,6 +647,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 事件时间 | 来源 / 角色 | 记录 | 登记UTC |
 |---|---|---|---|
 | 2026-12-10（DATE） | A1 · P2/P0/P1/P3/P4 | [A1-TL-20261210-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md#L5-L9) P2 ENV_ASSIGNMENT调查包实物复审及发送端扫描证据 | 2026-12-09T16:06:01Z |
+| 2026-12-10（DATE） | A1 · P0/P2/RECEIVER_UNKNOWN | [A1-TL-20261210-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/D07_HISTORICAL_REJECTION_CHECKPOINT_REVIEW_ZH.md#L5-L9) D07拒绝历史检查点实物复审及LANG-09失败 | 2026-12-10T01:28:20Z |
 
 ## 日期未确定的历史索引
 

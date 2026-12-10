@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-09T16:06:01Z",
+  "generated_utc": "2026-12-10T01:28:20Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 527,
-    "dated": 490,
+    "total": 528,
+    "dated": 491,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 373,
+    "registration_known": 374,
     "registration_unknown": 154,
-    "a1_increment": 289,
+    "a1_increment": 290,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -455,6 +455,14 @@
       "base_commit": "30e13515f173a98cdd5dda1c9ebb42e1a2b04158",
       "source": "A1",
       "scope": "P2 investigation archive actual integrity review and bounded sender rescan evidence"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/D07_HISTORICAL_REJECTION_CHECKPOINT_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "fa3c4c4625565a75c8e81ca7389e601f6b554e8f",
+      "base_commit": "3b7d3a894980a451db1ea7cbd7c7ddd3d473611e",
+      "source": "A1",
+      "scope": "historical rejection checkpoint artifact review, uncertain receiver and language failure"
     }
   ],
   "dated_records": [
@@ -20299,6 +20307,50 @@
       ],
       "supersedes": null,
       "duplicate_policy": "新增实物审查，不重复计历史测试或运输，不增正式信用"
+    },
+    {
+      "id": "A1-TL-20261210-002",
+      "record_source": "A1",
+      "role": "P0/P2/RECEIVER_UNKNOWN",
+      "record_type": "INDEPENDENT_ARCHIVE_INTEGRITY_REVIEW",
+      "title": "D07拒绝历史检查点实物复审及LANG-09失败",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T01:28:20Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T01:28:20Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/D07_HISTORICAL_REJECTION_CHECKPOINT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "fa3c4c4625565a75c8e81ca7389e601f6b554e8f",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/D07_HISTORICAL_REJECTION_CHECKPOINT_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "HISTORICAL_REJECTION_RECORD_VERIFIED_RECEIVER_UNKNOWN_LANG09_FAIL",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "实际ZIP 83876B/16成员/609603e0f40b1e5d4c771f07f043d56a7f4cfffc0c79fefa12f7d749345c1a9d；历史检查点实际摘要905798134c08aecf9a8ef94699ace16aba5ce87510d5bd4f47ca9531bc3f3504",
+      "result_summary": "A1实际读取拒绝历史证据ZIP 83876B/16成员/81476B解压，SHA256 609603e0f40b1e5d4c771f07f043d56a7f4cfffc0c79fefa12f7d749345c1a9d，与报告一致。CRC、路径/普通文件、15/15摘要、14/14manifest（76891B载荷）、13/13机器索引、13严格JSON、16 UTF8、8/8历史来源引用匹配；旧BASELINE_INTEGRITY 18项中5项随包、5/5匹配，历史MACHINE_EVIDENCE_INDEX 15项中4项随包、4/4匹配。实际CYCLE3_BASELINE_CHECKPOINT.json 6999B/905798134c08aecf9a8ef94699ace16aba5ce87510d5bd4f47ca9531bc3f3504，后续0002父摘要匹配，02_EVIDENCE_FACTS与历史字段一致。检查点创建2026-12-09T14:49:15.215594Z（不是扫描发生时间），cross_window_delivery_state.P2_W03_attachment记录目标D07 V001文件名、ENV_ASSIGNMENT、BLOCKED_NOT_ACCEPTED、members_opened/archive_hash_computed/copy_or_repack均false。该记录保存在P0 C03研发上下文，关联A2此前拒绝报告（登记早于检查点），不能证明记录系独立原生扫描来源、同一次拒绝或实际接收方为P0；实际受拒附件字节、路径、SHA、规则及根因UNKNOWN。原生回执、目标ZIP、被拒生成器未随附，保持边界。另0002记录独立工作树本地候选18f930d9…0f79、原27修改7未跟踪状态据报保留、捕获时干净，正式候选UNKNOWN、产品UNASSIGNED，不替代工作树创建原件验收。",
+      "remaining_issues": "D07-REJ-P0-01：LANG-09 FAIL，5成员共96组连续问号1498字符（README 1组17；摘要52组806；缺件登记35组539；来源闭包7组114；机器索引1组22）；严格UTF8不等于语义完整。要求提交独立勘误、逐字段来源/无法恢复标记、非损坏字段对账及生成→落盘→打包读回语义门禁原因和回归；不覆盖冻结V001，不为补证重读被拒生成器。02：解释检查点记录来自直接扫描还是转述/管理输入，查已获准的现存生成来源、指令/事件引用和责任身份；P0是记录保管上下文非已证拒绝方，不追认发送端SHA。03：10项缺件责任/原因字段乱码，提供清晰逐项缺件和实际查找范围/索引，未存原生回执/日志不得补造。04：报告所称包外最终RECEIPT.json未随附，补实际原件及合法执行记录。P0上下文新增历史记录已核，P1待反馈，P3正向回执、P4正向作者报告、P2发送端调查受限，根因仍UNKNOWN；不重扫、不创建D07 V002、不重交，继续其他合法任务，原0/78、H07/STOP、READY、资源、D04/D14 V002及预算轮次保持。建议仅向P2传递经审查且获准的最小结构化事实，不转交完整P0内部证据包。",
+      "change_reason": "新增历史检查点原件核验及语言审查发现",
+      "related_ids": [
+        "A2-TL-20261209-005",
+        "A1-TL-20261209-004",
+        "A1-TL-20261209-005",
+        "A1-TL-20261210-001"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "拒绝事件后到证据而非新拒绝或正式信用，不合并D04其他拒绝"
     }
   ],
   "undated_records": [
@@ -21596,6 +21648,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-002",
     "A1-TL-20261210-001",
     "A1-TL-20261209-005",
     "A1-TL-20261209-004",
