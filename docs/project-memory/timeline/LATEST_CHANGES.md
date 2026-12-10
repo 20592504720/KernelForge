@@ -142,8 +142,11 @@ A1于 2026-12-10T07:21:04.659Z 登记P3十一份指定原件实物复审1条，�
 
 A1于 2026-12-10T07:25:59.847Z 登记P4裁决落实与额外附件范围复审1条，原539条保留。
 
+A1于 2026-12-10T07:35:57.631Z 登记P3 FM-15静态设计及正常交付索引实物复审1条，原540条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T07:35:57.631Z | 无单独修订证据 | A1 | [A1-TL-20261210-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_FM15_DESIGN_AND_NORMAL_DELIVERY_REVIEW_ZH.md#L5-L9) P3 FM-15兼容性拒绝设计及正常交付索引实物复审 |
 | 2026-12-10T07:25:59.847Z | 无单独修订证据 | A1 | [A1-TL-20261210-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_D07_DECISION_IMPLEMENTATION_AND_EXTRA_ATTACHMENT_REVIEW_ZH.md#L5-L9) P4 A2裁决落实、原周期续接及额外脚本交付边界复审 |
 | 2026-12-10T07:21:04.659Z | 无单独修订证据 | A1 | [A1-TL-20261210-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_MINIMUM_REQUEST_REMAINING_ORIGINALS_RECEIPT_REVIEW_ZH.md#L5-L9) P3最小请求九份缺件及两份Owner来源实物复审 |
 | 2026-12-10T07:11:55.771Z | 无单独修订证据 | A2 | [A2-TL-20261210-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P0_D07_PROVENANCE_CORRECTION_ARTIFACT_REVIEW_ZH.md#L5-L9) P0 D07增量勘误实物复审及执行偏差处置 |
