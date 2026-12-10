@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T01:33:58.444Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-10T01:38:21.410Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 529,
-    "dated": 492,
+    "total": 532,
+    "dated": 495,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 375,
+    "registration_known": 378,
     "registration_unknown": 154,
     "a1_increment": 291,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 29
+    "a2_post_timeline_increment": 32
   },
   "source_manifest": [
     {
@@ -471,6 +471,30 @@
       "base_commit": "bde83b124b74139e93f7df5775a068bb08e1a8a6",
       "source": "A1",
       "scope": "P2 addendum actual review and historical cross-reference verification"
+    },
+    {
+      "path": "docs/project-memory/a2/20261210/P4_D07_REJECTION_RECONCILIATION_REPORTED_ZH.md",
+      "commit": null,
+      "blob_sha": "ce455320e2371e65c59dc962c9f2fb8fd40e9097",
+      "base_commit": "97dda0db5e8fc306f8ff266bd3d3929cb8221778",
+      "source": "A2",
+      "scope": "P4 D07-REJ-P4-01～05对账补证报告及限定接收"
+    },
+    {
+      "path": "docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_PROVENANCE_EXTERNAL_RECEIPTS_REPORTED_ZH.md",
+      "commit": null,
+      "blob_sha": "ce9618c1b2c6fd1a90137cf495faa78cb44dacda",
+      "base_commit": "97dda0db5e8fc306f8ff266bd3d3929cb8221778",
+      "source": "A2",
+      "scope": "P3最小请求来源V001包外事件及回执补证报告"
+    },
+    {
+      "path": "docs/project-memory/a2/20261210/P3_D07_REJECTION_TRACE_SUPPLEMENT_REPORTED_ZH.md",
+      "commit": null,
+      "blob_sha": "22091df8dfeca7a7ba2abdf8d49577c30f57cc3d",
+      "base_commit": "97dda0db5e8fc306f8ff266bd3d3929cb8221778",
+      "source": "A2",
+      "scope": "P3 D07-REJ-P3-01限定追溯补证及路径勘误"
     }
   ],
   "dated_records": [
@@ -20402,6 +20426,146 @@
       ],
       "supersedes": null,
       "duplicate_policy": "补证增量，不重计历史运行或正式信用"
+    },
+    {
+      "id": "A2-TL-20261210-001",
+      "record_source": "A2",
+      "role": "P4",
+      "record_type": "REPORTED_EVIDENCE_RECONCILIATION",
+      "title": "P4 D07-REJ-P4-01～05对账补证报告及限定接收",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "USER_REPORT_DATE_NOT_HISTORICAL_EXECUTION",
+      "recorded_utc": "2026-12-10T01:38:21.410Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T01:38:21.410Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261210/P4_D07_REJECTION_RECONCILIATION_REPORTED_ZH.md",
+        "commit": null,
+        "blob_sha": "ce455320e2371e65c59dc962c9f2fb8fd40e9097",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P4_D07_REJECTION_RECONCILIATION_REPORTED_ZH.md#L5-L9"
+      },
+      "status": "LIMITED_REPORT_ACCEPTANCE_ORIGINAL_EVIDENCE_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D07-REJ-P4-01",
+        "D07-REJ-P4-02",
+        "D07-REJ-P4-03",
+        "D07-REJ-P4-04",
+        "D07-REJ-P4-05"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "EVIDENCE_INDEX.json 12e0140a3ba58e2e5d059d1cfc662e71ee22ae40b6ee2f781937991ba2f33536（作者报告）",
+      "result_summary": "五项有文字回应，七原件及检索/缺件说明待实读；两个定向目录及文件名模式无ENV_ASSIGNMENT匹配，根目录超时；递归扫描PASS、11载荷/30713B为报告；不重扫、不造空拒绝包。",
+      "remaining_issues": "原件及检索/缺件说明待核验，历史执行时扫描器绑定、时间、退出码、身份及独立日志未存；拒绝方、实际附件、根因UNKNOWN；P4正式0/16、全局0/78、READY=false、H07/STOP不变。",
+      "change_reason": "后到证据报告及A2限定复审",
+      "related_ids": [
+        "A1-TL-20261209-005",
+        "A1-TL-20261210-001",
+        "A1-TL-20261210-002"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "补证增量，不重复计运输、测试及正式验收"
+    },
+    {
+      "id": "A2-TL-20261210-002",
+      "record_source": "A2",
+      "role": "P3",
+      "record_type": "REPORTED_EVIDENCE_RECONCILIATION",
+      "title": "P3最小请求来源V001包外事件及回执补证报告",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "USER_REPORT_DATE_NOT_HISTORICAL_EXECUTION",
+      "recorded_utc": "2026-12-10T01:38:21.410Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T01:38:21.410Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_PROVENANCE_EXTERNAL_RECEIPTS_REPORTED_ZH.md",
+        "commit": null,
+        "blob_sha": "ce9618c1b2c6fd1a90137cf495faa78cb44dacda",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_PROVENANCE_EXTERNAL_RECEIPTS_REPORTED_ZH.md#L5-L9"
+      },
+      "status": "LIMITED_REPORT_ACCEPTANCE_ORIGINAL_EVIDENCE_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "MR-01",
+        "MR-02",
+        "MR-03",
+        "MR-04",
+        "MR-05",
+        "MR-06",
+        "MR-07",
+        "MR-09"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "V001据报259071B/86成员/3f30c4fc154f3a7ec6fd55c54c3c04ea65e3d7685b9aa108c37824aec6256c5b",
+      "result_summary": "包内prepare/BEGIN为封包时快照，包外日志据报4条BEGIN/PASS、无BLOCKED；七回执及305恢复索引据报一致，未修改或重封V001，未重跑历史测试。9个摘要格式合规，未独立重哈希。",
+      "remaining_issues": "现存JSONL、7项回执及恢复索引相应条目待实读；核查快照/追加链及身份、顺序、冻结ZIP、下载/关闭、弹窗状态；MR-01/06待P2及Owner，MR-02签署权威未证，MR-04/05/07限定，MR-03/09待证；P3 0/14、全局0/78、G0/H07/STOP不变。",
+      "change_reason": "后到证据报告及A2限定复审",
+      "related_ids": [
+        "A1-TL-20261209-004"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "补证增量，不重复计运输、测试及正式验收"
+    },
+    {
+      "id": "A2-TL-20261210-003",
+      "record_source": "A2",
+      "role": "P3",
+      "record_type": "REPORTED_EVIDENCE_RECONCILIATION",
+      "title": "P3 D07-REJ-P3-01限定追溯补证及路径勘误",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "USER_REPORT_DATE_NOT_HISTORICAL_EXECUTION",
+      "recorded_utc": "2026-12-10T01:38:21.410Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T01:38:21.410Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261210/P3_D07_REJECTION_TRACE_SUPPLEMENT_REPORTED_ZH.md",
+        "commit": null,
+        "blob_sha": "22091df8dfeca7a7ba2abdf8d49577c30f57cc3d",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_D07_REJECTION_TRACE_SUPPLEMENT_REPORTED_ZH.md#L5-L9"
+      },
+      "status": "LIMITED_REPORT_ACCEPTANCE_ORIGINAL_EVIDENCE_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07",
+        "D07-REJ-P3-01"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "P3报告五路径337556B；既有实物回执10466B/a163d320bfe2e049eb07dae0cbd261e9f89b0329bea34a21e9d9456c5d038bbe",
+      "result_summary": "5文件大小复算337556B一致、4种内容身份，回执及附件摘要与A1既有正向接收实物记录一致；其余文件未实读。广泛检索128MiB停止，定向≤2MiB文本检索据报exit0/无ENV_ASSIGNMENT，未搜附件；无独立检索日志。接收脚本身份投影非其他扫描器证明，缺件原因及防复发已说明。",
+      "remaining_issues": "第三行SOURCE_PROVENANCE_INDEX文件名含不可见字符、正文第四/第五项对应说明与表格第三/第四/第五项错位；要求精确路径及编号勘误，并按已获准范围提供现存索引/引用闭包及接收脚本限定身份投影，或明确不可交原因。历史检索日志缺失不能补造，防复发未实施验证；不重扫不新ZIP；拒绝方、实际附件、根因UNKNOWN；MR及正式0/78、G0/H07/STOP不变。",
+      "change_reason": "后到证据报告及A2限定复审",
+      "related_ids": [
+        "A1-TL-20261209-004",
+        "A1-TL-20261210-002",
+        "A1-TL-20261210-003"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "补证增量，不重复计运输、测试及正式验收"
     }
   ],
   "undated_records": [
@@ -21699,6 +21863,9 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261210-001",
+    "A2-TL-20261210-002",
+    "A2-TL-20261210-003",
     "A1-TL-20261210-003",
     "A1-TL-20261210-002",
     "A1-TL-20261210-001",
