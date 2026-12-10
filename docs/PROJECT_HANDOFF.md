@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## OpenCode扩展兼容性筛选及任务技能字段批准（2026-12-10，A2）
+
+用户明确准许前条建议：后续研发任务增加可调用技能与工具字段，明确用途、权限、证据；另要求检索与项目理念兼容的插件技能。A2实读560条基线及公开OpenCode官方skills/plugins/permissions文档、Trail of Bits技能原始资料和开源工具仓库。推荐优先适配sharp-edges、spec-to-code-compliance、differential-review、fp-check、dimensional-analysis、sarif-parsing的静态审查方法；不得原样导入子代理/自动执行/写入/全局hook，不继承额外权限，CC BY-SA 4.0署名许可保留；候选check-jsonschema、actionlint、zizmor离线、markdownlint-cli、ScanCode分别用于证据结构/CI/安全/报告结构/许可证，均为可选独立工具而非原生插件，实际安装/执行另审。优先补现有handoff/documentation/security/regression技能的证据闭包、交接及中文展示检查参考模块，避免重复技能；可评估本地通知插件mohak34/opencode-notifier，先核V1/V2 Desktop原生提醒是否已满足，禁止自动命令/外发/回执冒充；不引入DCP上下文剪枝、Superpowers/Oh My OpenCode全套编排、额外记忆/Provider/网络MCP，避免冲突及重复。实际读取本仓main五个现有SKILL.md路径均404，云端正文/实际插件API与版本未核，兼容性仅条件性筛选，不能宣称零冲突；建议先在非活动隔离环境静态比对现有13技能、配置/权限/依赖及固定版本哈希，后续单项批准验证、可回滚，不影响五窗当前R03。此次仅研究及总账登记，未安装/修改配置/执行新测试或扩大授权，2 MCP/0可见插件/13技能保持；H07 SECURITY_STOP、READY=false、BUILD STOP、全局0/78、有限只读授权不变。原560条保留，新增至561。
+
 ## 云电脑OpenCode扩展配置截图基线（2026-12-10，A2）
 
 用户提供四张扩展页面截图，确认当前云电脑项目扩展可见清单：全项目可用MCP context7、github-readonly均显示绿色且开关启用；插件页无可见条目（不外推磁盘无插件）；技能去重13项：Browser、kernelforge-build、kernelforge-documentation、kernelforge-environment、kernelforge-handoff、kernelforge-network-retrieval、kernelforge-performance、kernelforge-regression、kernelforge-release、kernelforge-root-cause、kernelforge-security、OpenCode、Report，其中10项KernelForge专属。此为用户现场截图配置基线，不证明实际工具调用、技能正文、版本、权限或运行时可用性；既有network retrieval专项记录中firecrawl/scrapling disabled不据此改写。A2建议后续任务按角色选用已有技能：P0 build/environment/regression/security；P1 environment/root-cause/handoff/security；P2 performance/environment/security/root-cause；P3 handoff/root-cause/regression/documentation；P4 regression/security/documentation/root-cause；MCP及通用技能按原权限调用。具体用途仅名称推断，先核合法SKILL.md范围，不因技能存在扩大执行授权。未安装、启用、修改配置或派发任务，R03有限只读授权及H07 SECURITY_STOP、READY=false、BUILD STOP、全局0/78保持。原559条保留，新增至560。
