@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 541 条来源索引记录（504 条有事件日期或原章节日期、37 条日期不确定）。原540条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 542 条来源索引记录（505 条有事件日期或原章节日期、37 条日期不确定）。原541条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -652,6 +652,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-10（DATE） | A1 · P3 | [A1-TL-20261210-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_MINIMUM_REQUEST_REMAINING_ORIGINALS_RECEIPT_REVIEW_ZH.md#L5-L9) P3最小请求九份缺件及两份Owner来源实物复审 | 2026-12-10T07:21:04.659Z |
 | 2026-12-10（DATE） | A1 · P4 | [A1-TL-20261210-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_D07_DECISION_IMPLEMENTATION_AND_EXTRA_ATTACHMENT_REVIEW_ZH.md#L5-L9) P4 A2裁决落实、原周期续接及额外脚本交付边界复审 | 2026-12-10T07:25:59.847Z |
 | 2026-12-10（DATE） | A1 · P3 | [A1-TL-20261210-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_FM15_DESIGN_AND_NORMAL_DELIVERY_REVIEW_ZH.md#L5-L9) P3 FM-15兼容性拒绝设计及正常交付索引实物复审 | 2026-12-10T07:35:57.631Z |
+| 2026-12-10（DATE） | A1 · P0 | [A1-TL-20261210-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P0_D07_EXECUTION_BOUNDARY_FOLLOWUP_REVIEW_ZH.md#L5-L9) P0 D07-REJ-P0-05执行边界专项增量证据复审 | 2026-12-10T07:40:10.741Z |
 | 2026-12-10（DATE） | A2 · P4 | [A2-TL-20261210-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P4_D07_REJECTION_RECONCILIATION_REPORTED_ZH.md#L5-L9) P4 D07-REJ-P4-01～05对账补证报告及限定接收 | 2026-12-10T01:38:21.410Z |
 | 2026-12-10（DATE） | A2 · P3 | [A2-TL-20261210-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_PROVENANCE_EXTERNAL_RECEIPTS_REPORTED_ZH.md#L5-L9) P3最小请求来源V001包外事件及回执补证报告 | 2026-12-10T01:38:21.410Z |
 | 2026-12-10（DATE） | A2 · P3 | [A2-TL-20261210-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_D07_REJECTION_TRACE_SUPPLEMENT_REPORTED_ZH.md#L5-L9) P3 D07-REJ-P3-01限定追溯补证及路径勘误 | 2026-12-10T01:38:21.410Z |

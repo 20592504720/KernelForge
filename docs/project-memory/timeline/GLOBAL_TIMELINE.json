@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T07:35:57.631Z",
+  "generated_utc": "2026-12-10T07:40:10.741Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 541,
-    "dated": 504,
+    "total": 542,
+    "dated": 505,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 387,
+    "registration_known": 388,
     "registration_unknown": 154,
-    "a1_increment": 294,
+    "a1_increment": 295,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -567,6 +567,14 @@
       "base_commit": "57b3deb377db18d393252ab45c84c663e654a3ac",
       "source": "A1",
       "scope": "P3 FM-15兼容性拒绝设计及正常交付索引实物复审"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P0_D07_EXECUTION_BOUNDARY_FOLLOWUP_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "1fad162a9104e732b4c8da7819719eeb1e0472e0",
+      "base_commit": "5136e3d105cb2a533942b9e07c60438cdb49fae7",
+      "source": "A1",
+      "scope": "P0 D07-REJ-P0-05执行边界专项增量证据复审"
     }
   ],
   "dated_records": [
@@ -20641,6 +20649,51 @@
       "duplicate_policy": "不重复计历史11件、原Oracle、历史测试或正式信用"
     },
     {
+      "id": "A1-TL-20261210-007",
+      "record_source": "A1",
+      "role": "P0",
+      "record_type": "EXECUTION_BOUNDARY_PARTIAL_EVIDENCE_REVIEW",
+      "title": "P0 D07-REJ-P0-05执行边界专项增量证据复审",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T07:40:10.741Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T07:40:10.741Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P0_D07_EXECUTION_BOUNDARY_FOLLOWUP_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "1fad162a9104e732b4c8da7819719eeb1e0472e0",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P0_D07_EXECUTION_BOUNDARY_FOLLOWUP_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "PARTIAL_EVIDENCE_ACCEPTED_SPECIAL_OPEN_NATIVE_GATES_UNVERIFIED",
+      "task_ids": [
+        "D07-REJ-P0-05",
+        "C03-SUP-07",
+        "P0-05-E01",
+        "P0-05-E02",
+        "P0-05-E03"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "4附件91824B；ZIP77731B/62899ae33191c86f19c7b1508060f5a21eea6cef49a5cff60154df7699d56326；17成员；29合成测试日志",
+      "result_summary": "A1实际收4附件91824B；ZIP 77731B/17成员/75395B展开/62899ae33191c86f19c7b1508060f5a21eea6cef49a5cff60154df7699d56326，CRC、路径唯一、16摘要、15 manifest、14机器索引、包内14及包外3严格JSON、UTF8通过；回执1254B、检查点5857B、最终核验6982B，最终核验3身份引用匹配。合成测试日志4626B/1c0b41a7695d6b4eb61eb66461221451da16b5d91857e8048c658629abf2dd40，29唯一用例PASS/0失败错误跳过，Windows Python3.12.10；未复跑，不计产品测试；两测试源码身份与局部实现记录匹配但原件未获。两次工具执行失败投影保留（Git定位、中文报告ENV_ASSIGNMENT），原失败回执字节未随包；复用同一测试记录不重复计数。包内外检查点仅后者新增交付身份，三处source_index一致；SAVED_TEST_LOG原false但实物摘要匹配，接受独立勘误为true，不改原冻结文件。14主任务及8补充任务ID完整、信用均0，新增C03-SUP-07；旧六资产身份记录与前审查一致，原件本轮未收，不能独立证明现场未变。",
+      "remaining_issues": "D07-REJ-P0-05限定接收增量实物，维持OPEN_PARTIAL_LOCAL_VERIFICATION；不等于原生工具拦截或安全事件关闭。原越界事件及UNKNOWN影响保留。原源码整改IMPLEMENTED_UNTESTED，本轮局部辅助工具不等于产品。四工具源码及综合中文报告被ENV_ASSIGNMENT拒绝，接受明确缺项，不绕过、不修改扫描规则或为通过而改写拒绝载荷；另verification工具源码未入包，独立源码审查未完成。后续正常研发按原六条件：合法原生read/search/shell/plugin预调用控制及恢复会话权限继承、实际平台链接/目录替换竞态（仅无害隔离夹具）、合法PowerShell文件编码链路、独立源码安全准入及管理复审；固定允许路径辅助工具不能冒称全局工具门禁。P0-05-E01：两次失败原回执目前为投影，正常最终交付时在合法范围引用原件或登记不可交原因；E02：四源文件和综合报告及验证器身份/执行绑定保留未验，不要求重交被拒内容；E03：固定路径清单及真实目录竞态防护、间接工具调用与恢复权限覆盖待证，不要求实际访问历史禁读对象或重放越界。原主任务14及原7补充任务保留，其他合法独立研发继续；无新产品测试、无正式信用、全局0/78、H07 SECURITY_STOP、READY=false、构建STOP、预算轮次不变。不得重扫D07、重封V001或创建V002；不因本次收件解除资源或安全门禁。",
+      "change_reason": "P0-05增量实物到达A1并完成限定复审",
+      "related_ids": [
+        "A2-TL-20261210-009",
+        "A1-TL-20261210-002"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "不重复计原拒绝、旧资产、复用合成测试或正式信用"
+    },
+    {
       "id": "A2-TL-20261210-001",
       "record_source": "A2",
       "role": "P4",
@@ -22375,6 +22428,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-007",
     "A1-TL-20261210-006",
     "A1-TL-20261210-005",
     "A1-TL-20261210-004",
