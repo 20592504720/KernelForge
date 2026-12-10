@@ -150,8 +150,11 @@ A1于 2026-12-10T07:55:09.519Z 登记P3静态续接入口限定复审1条，原5
 
 A1于 2026-12-10T10:30:14.742Z 登记P4前置归属修复及限定变异材料复审1条，原543条保留。
 
+A1于 2026-12-10T10:36:28.937Z 登记P2十九原件实物复审1条，原544条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T10:36:28.937Z | 无单独修订证据 | A1 | [A1-TL-20261210-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_REQUIRED_19_ORIGINALS_ARTIFACT_REVIEW_ZH.md#L5-L9) P2十九原件实物复审及03至05限定收件闭环 |
 | 2026-12-10T10:30:14.742Z | 无单独修订证据 | A1 | [A1-TL-20261210-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_FIXTURE_SCOPE_CONTINUATION_REVIEW_ZH.md#L5-L9) P4前置结果归属修复及限定变异复验材料实物审查 |
 | 2026-12-10T07:55:09.519Z | 无单独修订证据 | A1 | [A1-TL-20261210-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_STATIC_CONTINUATION_V002_POINTER_REVIEW_ZH.md#L5-L9) P3 FM-15修订及双流容量终态设计恢复入口限定复审 |
 | 2026-12-10T07:40:10.741Z | 无单独修订证据 | A1 | [A1-TL-20261210-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P0_D07_EXECUTION_BOUNDARY_FOLLOWUP_REVIEW_ZH.md#L5-L9) P0 D07-REJ-P0-05执行边界专项增量证据复审 |

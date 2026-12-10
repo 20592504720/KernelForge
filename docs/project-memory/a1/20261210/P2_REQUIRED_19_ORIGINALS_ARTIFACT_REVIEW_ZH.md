@@ -1,0 +1,9 @@
+# P2十九原件实物复审及03至05限定收件闭环
+
+记录：A1-TL-20261210-010；A1；登记UTC 2026-12-10T10:36:28.937Z；事件日2026-12-10。
+
+A1实收originals-19(1).rar 41656B/SHA256 48cbe4d54c9a0803eb161d22baf4891e0fcb9adb52f4ab091c3c8a77f37615ca；RAR5 19普通文件+8目录，19独立路径、216733B、17种摘要；19/19与本次O01～19清单字节及SHA256匹配，19/19 CRC、19 UTF8、7严格JSON、2 XML、2 Python AST通过；3空stderr为合法原件。Windows首轮stdout和JUnit各15组共45个ASCII问号为堆栈占位符语境，保留原件，无U+FFFD，不认作中文报告损坏。原20已核+本次19=39去重位置身份，03～05指定收件缺口关闭，非正式工程验收。首轮Windows候选001/301唯一用例/295PASS 6FAIL/exit1，六失败子进程ModuleNotFoundError；WSL候选002/0实际用例/exit1，pytest capture FileNotFoundError，非产品用例全失败。两首轮RESULT的8个日志引用实物摘要、环境字段及source_before/after声明一致，Windows JUnit统计一致；WSL RESULT外层PID12020与环境PID293不同，需保留宿主/子进程层级说明。最终stdout Windows301PASS/30.26s、WSL294PASS 7SKIP/152.83s，未重跑；各最终stderr空。O15/16实际脚本AST通过未执行；O17～19共同绑定原调查ZIP 86277B/31成员/84dce7045aeda66429e20ef10c4a8115f7a5b2ef9d20fd1c056743d6d444a121，O17 CRC/解压/摘要PASS为历史回执，O18实际下载字节匹配记录，O19 PID9192/port53078端口关闭验证true为原调查服务历史记录、peer UNKNOWN，不替代后续补充服务关闭或对端ACK。
+
+D07-REJ-P2-01原关闭保持，02防复发实际验证仍待，03～05限定原件收件及身份闭环，不重复交付，不等于扫描器运行时绑定、根因或正式验收。06向P2提供A1实收旧manifest schema kf.p2.full-report.package-manifest/1、batch P2_WINDOW3_FULL_REPORT_20261208_01、46载荷旧批次，与本地kernelforge.r03.report.manifest.v1不同；原件摘要本次无实物重核不编造，误选具体来源UNKNOWN，允许在已有合法证据内说明或保留缺口。07补充服务首次READY及两次独立形式化关闭证据缺，不能用O19替代，不重启。08作者报告463B错误索引已保留、历史PowerShell stderr缺、11隔离验证通过，未提交原件/控制证据，待正常综合交付；不重演。新增P2-ORIG-01：WSL外层PID与环境PID层级及两最终运行与既有RESULT/JUnit身份对账、Windows六失败修复与执行链保留，正常交付引用既有证据或登记UNKNOWN，不重复提交已核原件。P1反馈已由P2报告登记exec_603a4bfd35ee4afcbe2c638dcac94d08/SENSITIVE_SCAN_BLOCKED，实际登记原件待证；具体ENV_ASSIGNMENT/原生拒绝/同一事件/被拒字节绑定仍UNKNOWN，根状态BLOCKED_MISSING_RECEIVER_BOUND_REJECTION_EVIDENCE。容量Windows/WSL各11项作者报告，修正外层未重跑、独立复审未完成，不发资源许可。P2正式0/20、全局0/78、G0 HOLD、H07 SECURITY_STOP、READY=false、构建STOP、原预算/轮次不变，不重扫D07、不重封/建V002、不重启服务、不运行脚本；其他合法原R03研发继续。
+
+依据A2-TL-20261210-005及既有A1调查勘误审查。仅内存只读解析RAR，未将原件写入本地路径、执行脚本、复跑测试、上传附件或访问执行端。新RAR为本次用户运输载体，生成主体未知，不推断P2重封原冻结ZIP。
