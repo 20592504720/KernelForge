@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T07:21:04.659Z",
+  "generated_utc": "2026-12-10T07:25:59.847Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 539,
-    "dated": 502,
+    "total": 540,
+    "dated": 503,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 385,
+    "registration_known": 386,
     "registration_unknown": 154,
-    "a1_increment": 292,
+    "a1_increment": 293,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -551,6 +551,14 @@
       "base_commit": "68ac22076024ec0ee2c1e595609f2d45b22966ee",
       "source": "A1",
       "scope": "P3最小请求九份缺件及两份Owner来源实物复审"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P4_D07_DECISION_IMPLEMENTATION_AND_EXTRA_ATTACHMENT_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "8358fc13beee70dcee4a2baaa2a55357fdeb9f3b",
+      "base_commit": "b98b73e047807357132b6e25229c62d104dafe0c",
+      "source": "A1",
+      "scope": "P4 A2裁决落实、原周期续接及额外脚本交付边界复审"
     }
   ],
   "dated_records": [
@@ -20533,6 +20541,52 @@
       "duplicate_policy": "本次补件收件一次登记，不重复计原ZIP、历史测试或正式信用"
     },
     {
+      "id": "A1-TL-20261210-005",
+      "record_source": "A1",
+      "role": "P4",
+      "record_type": "MANAGEMENT_DECISION_IMPLEMENTATION_REVIEW",
+      "title": "P4 A2裁决落实、原周期续接及额外脚本交付边界复审",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T07:25:59.847Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T07:25:59.847Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P4_D07_DECISION_IMPLEMENTATION_AND_EXTRA_ATTACHMENT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "8358fc13beee70dcee4a2baaa2a55357fdeb9f3b",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_D07_DECISION_IMPLEMENTATION_AND_EXTRA_ATTACHMENT_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "DECISION_REGISTER_MATCH_LIMITED_INTAKE_EXTRA_ATTACHMENT_SCOPE_OPEN",
+      "task_ids": [
+        "D07-REJ-P4-01",
+        "D07-REJ-P4-02",
+        "D07-REJ-P4-03",
+        "D07-REJ-P4-04",
+        "D07-REJ-P4-05",
+        "D07-REJ-P4-06",
+        "D07-REJ-P4-07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "四JSON14571B；额外脚本9386B仅附件大小；原11文件31516B不重复计",
+      "result_summary": "A1实际收到5附件23957B；授权范围内4 JSON共14571B严格UTF8/JSON、无重复键/连续问号/U+FFFD；裁决1680B/7c8dba3ce7991c7f97a9e330f5ceba9ee51a1a5bc92d1d83258a594237657548、范围2025B/818d3f6bd08a412c0700f6374c34bcbd2dc70162026a17df7f97274ffed7cb07与报告摘要一致；检查点3933B/47477ca24457083f8525620a1f90880fc8c011a59c71cb2fb6ff0d1f245e3715、账本6933B/f3f9de26c74cb145bf39cde4ec40215d8f987a63d3bd9eb5ed5204d4a690b881。与A2-TL-20261210-006及四份管理记录一致：01～05 CLOSED_LIMITED、06 OPEN_NONBLOCKING_FOLLOW_UP，11文件31516B为原A2提交非本次计数；16个唯一任务、正式信用和为0，T09/检查点续接原第三轮、无新周期。354候选/61优先、13专项、33新本地用例及两Windows Python各33 PASS均为检查点报告，原验证回执未随本次，不能计新增测试或正式验收。",
+      "remaining_issues": "新增D07-REJ-P4-07：实际附件另含record_d07_v001.py，大小9386B，仅附件元数据核对，与历史索引大小相符；范围登记及裁决明确源码读取/交付授权false，不能从用户上传推断P4越界、实际同摘要或安全许可；A1未主动读取其字节、重哈希、执行、再传或上传源码，未作内容审查。由用户/实际转交方确认是否人工误选或另有授权依据，必要时P4在现有范围记录合法解释，不重复交付或读取脚本，不自动解除06，不影响01～05限定闭环，07暂OPEN_NONBLOCKING。保持原历史缺件及防复发待证；六wheel合法发行责任方/实际字节和许可、D14新合法申请、354候选A1适用性评审和原生测试证据仍待协调，未自动批准或派发；原16项及全部专项义务继续，P4 0/16、全局0/78、READY=false、H07 SECURITY_STOP、credential_closed=false、构建STOP、原预算及轮次不变。不重扫、不重封、不建新ZIP或D07 V002；未访问宿主、未复跑测试。",
+      "change_reason": "P4实际提交A2裁决落实记录及恢复账本，发现额外附件交付范围不一致",
+      "related_ids": [
+        "A2-TL-20261210-006"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "不重复计原11附件、测试或正式信用，额外附件未内容准入"
+    },
+    {
       "id": "A2-TL-20261210-001",
       "record_source": "A2",
       "role": "P4",
@@ -22267,6 +22321,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-005",
     "A1-TL-20261210-004",
     "A2-TL-20261210-009",
     "A2-TL-20261210-008",
