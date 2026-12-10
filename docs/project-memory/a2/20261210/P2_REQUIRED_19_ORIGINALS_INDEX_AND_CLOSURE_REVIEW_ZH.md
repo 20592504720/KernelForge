@@ -1,0 +1,9 @@
+# P2十九原件索引及06/07处置实物复审、P1反馈状态纠偏
+
+复审日期：2026-12-10（UTC+08:00，日精度）；登记UTC：2026-12-10T06:00:40.503Z；A2。
+
+A2实际收5 JSON共28209B，严格UTF8/JSON重复键/连续问号检查通过；索引18534B/6ec112ca9066269a244172545f26235dade6f0087259297dc195c24742d863ff、核验1857B/8ddd2b565ce865cb1f7910ab7899dfae0097f4b3717abb6a9fd811275ed1eb6f、处置6935B/31f5b77094f0fd7adddd147c742984b935f56337cd2e56176004b9c2d49860c7、READY 709B/03e63d18da9f6a6800856c4fc5f115dc55776737ae20c444ecdf7ffef742fdeb、CLOSED 174B/f9a27a4853272b09d10831a863bb4182f8292a7205c424fd7f2df0b14e58855d。19路径、216733B复算一致、17种内容摘要，O02/12/14空stderr合法，19项expected/actual声明一致；实际19原件0/19未收到，不确认接收。索引、处置、CLOSED摘要引用匹配；READY为重试非首次，PID13900/port55121一致，READY到CLOSED间隔约180.780秒；CLOSED记录LISTENER_CLOSED、server_writes空、peer_receipt UNKNOWN，非独立端口关闭验证。旧冻结ZIP及实际本地复制仅作者自核验。
+
+P2-01原关闭保持；02防复发待实际验证；03～05待实际19原件，复用20已核，不重跑/重封。06旧批次排除接受，A1实收旧清单schema kf.p2.full-report.package-manifest/1与P2所列旧本地manifest schema kernelforge.r03.report.manifest.v1不同，精确原件来源/误选步骤待解释或保留未证。07重试READY/CLOSED实物对应，人工收勘误JSON与HTTP peer UNKNOWN分离；初次READY未收、两次补充服务形式化关闭核验缺，O19系原调查ZIP服务，不能代替，不重启。新增P2-08：索引修复历史463B/688382a5…a448仅报告，补既存错误索引及错误捕获/修复控制证据或解释，勿重演。容量Windows/WSL各11 PASS及外层计数误判仅作者报告，FOLLOWUP_STATUS.json及原生结果未收、独立复审未做，不发资源租约。P1反馈PENDING是02:39Z历史快照；管理端随后实际核验P1/W02本地拒绝exec_603a4bfd35ee4afcbe2c638dcac94d08、SENSITIVE_SCAN_BLOCKED，具体ENV_ASSIGNMENT/原生拒绝/被拒字节绑定/同一事件仍UNKNOWN；建议向P2传最小获准事实，P2实际收到待证，不转内部原件。根状态仍BLOCKED_MISSING_RECEIVER_BOUND_REJECTION_EVIDENCE（具体规则/字节绑定未闭），P2正式0/20、全局0/78、H07/STOP、资源及原门禁不变。
+
+仅实际核验五份上传JSON，未访问云机目录、19原件、执行代码、重扫附件、重跑历史测试或重启服务。管理端P1证据详见A2-TL-20261210-004；不得将P1本地拒绝等同ENV_ASSIGNMENT原生事件。建议原件一次性人工上传给A1或A2，不新建ZIP、不创建V002、不重复既有20项，未实际派发。
