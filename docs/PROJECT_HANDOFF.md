@@ -1,5 +1,9 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## P2外部三项权威原件阻塞裁决收件复核（2026-12-10，A2）
+
+A2实收A1_R03_P2_EXT_BLOCK_01_20261210.json，3569B/SHA256 13cb13d143dd52cc045fcb22994ea5df57e6856be43995ce6a5c999046015a05，严格UTF8/JSON及重复键检查通过，U+FFFD=0，record_id A1-R03-P2-EXT-BLOCK-01，3条权威原件阻塞记录。证据类别为用户转交A1裁决本地接收记录，非独立重演、非Owner签发原件。A2认可其限定阻塞处置：P2_RESOURCE_ALLOCATION_AND_FENCE_EVIDENCE.json、P2_LIMITS_VALIDITY_BUDGET_TRUSTED_TURNS.json（D08），P2_H07_SECURITY_APPLICABILITY_EVIDENCE.json（H07），均BLOCKED_MISSING_AUTHORITY_EVIDENCE；A1/A2协调，实际资源/预算/安全技术Owner签发。D04与D08分别审查、D14不替代且不授P2/P3权限，P0/P1最终sink fencing义务保留。容量、预算、可信轮数及未确认授权UNKNOWN_NO_RESET，当前P3请求/候选/操作绑定PENDING_CONFIRMATION。P2不得自行搜索、索取或生成替代权威证据；依赖任务等待管理协调，其他合法独立工作可继续。恢复须确认Owner身份权限、取得真实合法可验证原件、绑定候选请求操作适用范围、独立复审和接收回执、对应管理裁决。未获得原件、未发资源许可、未完成P3转交或解除依赖，用户报告未重跑/封包；G0 HOLD、H07 SECURITY_STOP、READY_FOR_P2=false、BUILD STOP、P2正式0/20、全局0/78，轮次预算不变。原550条保留，新增至551。
+
 ## P0向P3外部依赖协助准备进展（2026-12-10，A2）
 
 用户转述P0本地报告：D03 CID更正为f6eab53f1f6b60f9ebbef94b51bb28e58c44f1fe7d3d464e89e2bd5216d67349；records/P0_TO_P3_EXT_ASSISTANCE_0001.md及.json已生成，摘要仅报告缩略23a9ded5…2853781b、e9731cd8…b778cb5；独立读回覆盖23输入/7责任行，未运行产品测试/构建，未建ZIP，PREPARED_NOT_SENT，目标4号P3。此次无实物，CID更正依据、完整摘要及矩阵内容待证，不认定P3依赖关闭。A2建议一次合法最小协助交付KF-R03-P0-W01-TO-P3-W04-EXT-ASSISTANCE-V001.zip，生产1号P0、目标4号P3，仅本次报告/矩阵、必要合法证据原件索引、CID更正依据与读回回执；封包前后身份/CRC/引用闭包/解压读回，禁止受限材料、历史重封重跑。尚未确认指令实际发送、ZIP生成或P3收件。P0正式0/14、全局0/78、H07 SECURITY_STOP、READY_FOR_P2=false、正式构建STOP、原轮次预算保持。重复展示的R03-P3-EXT-P4-INPUT-01弹窗与既有549条记录一致，不重复登记，不视为已点击。
