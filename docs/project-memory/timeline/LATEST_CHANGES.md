@@ -134,8 +134,11 @@ A2于 2026-12-10T06:58:29.181Z 登记P4原件实物复审1条，原534条保留�
 
 A2于 2026-12-10T07:02:52.610Z 登记P3最小请求实物复审1条，原535条保留。
 
+A2于 2026-12-10T07:07:48.867Z 登记P1整改报告1条，原536条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T07:07:48.867Z | 无单独修订证据 | A2 | [A2-TL-20261210-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P1_D07_SUPPLEMENT_AND_SOURCE_REMEDIATION_REPORTED_ZH.md#L5-L9) P1 D07四项补证及源码整改增量封包报告 |
 | 2026-12-10T07:02:52.610Z | 无单独修订证据 | A2 | [A2-TL-20261210-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_FINAL_EVENTS_PARTIAL_INTAKE_REVIEW_ZH.md#L5-L9) P3最小请求V001事件、恢复索引及Owner映射实物复审 |
 | 2026-12-10T06:58:29.181Z | 无单独修订证据 | A2 | [A2-TL-20261210-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P4_D07_REJECTION_TRACE_ORIGINALS_REVIEW_ZH.md#L5-L9) P4 D07-REJ五项原件实物复审及限定闭环 |
 | 2026-12-10T06:00:40.503Z | 无单独修订证据 | A2 | [A2-TL-20261210-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P2_REQUIRED_19_ORIGINALS_INDEX_AND_CLOSURE_REVIEW_ZH.md#L5-L9) P2十九原件索引及06/07处置实物复审、P1反馈状态纠偏 |

@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T07:02:52.610Z",
+  "generated_utc": "2026-12-10T07:07:48.867Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,22 +14,22 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 536,
-    "dated": 499,
+    "total": 537,
+    "dated": 500,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 382,
+    "registration_known": 383,
     "registration_unknown": 154,
     "a1_increment": 291,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
     "management_coverage_audits": 1,
-    "a2_post_timeline_increment": 36
+    "a2_post_timeline_increment": 37
   },
   "source_manifest": [
     {
@@ -527,6 +527,14 @@
       "base_commit": "ddc2d1eea12e61b1442835873eb0c8b2887e2b96",
       "source": "A2",
       "scope": "P3最小请求V001事件、恢复索引及Owner映射实物复审"
+    },
+    {
+      "path": "docs/project-memory/a2/20261210/P1_D07_SUPPLEMENT_AND_SOURCE_REMEDIATION_REPORTED_ZH.md",
+      "commit": null,
+      "blob_sha": "485410240ec81fb5a0b2951022523b1c2a4ac84f",
+      "base_commit": "4eb25b0fb6e062a201522699426955b6a1425989",
+      "source": "A2",
+      "scope": "P1 D07四项补证及源码整改增量封包报告"
     }
   ],
   "dated_records": [
@@ -20798,6 +20806,57 @@
       ],
       "supersedes": null,
       "duplicate_policy": "实物复审增量，不重复计历史运输、测试或正式信用"
+    },
+    {
+      "id": "A2-TL-20261210-008",
+      "record_source": "A2",
+      "role": "P1",
+      "record_type": "REPORTED_REMEDIATION_PROGRESS_AND_DUPLICATE_ARTIFACT_CHECK",
+      "title": "P1 D07四项补证及源码整改增量封包报告",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "USER_REPORT_DATE_NOT_HISTORICAL_EXECUTION",
+      "recorded_utc": "2026-12-10T07:07:48.867Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T07:07:48.867Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261210/P1_D07_SUPPLEMENT_AND_SOURCE_REMEDIATION_REPORTED_ZH.md",
+        "commit": null,
+        "blob_sha": "485410240ec81fb5a0b2951022523b1c2a4ac84f",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P1_D07_SUPPLEMENT_AND_SOURCE_REMEDIATION_REPORTED_ZH.md#L5-L9"
+      },
+      "status": "REPORTED_SUPPLEMENTS_READY_ORIGINALS_PENDING_DUPLICATE_BOOTSTRAP_CONFIRMED",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07-REJ-P1-01",
+        "D07-REJ-P1-02",
+        "D07-REJ-P1-03",
+        "D07-REJ-P1-04",
+        "P1-SR-01",
+        "P1-SR-02",
+        "P1-SR-03",
+        "P1-SR-04",
+        "P1-SR-05",
+        "P1-SR-06"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "报告增量ZIP 6275390B/4273成员/86b2f6818e98deaa2b08bf74310e2518cba86bc6c6da586eba898609df8f05ce；实际重复JSON 469B",
+      "result_summary": "P1报告D07-REJ-P1-01～04独立补充完成：31组243问号字段定位/来源及语义投影、历史扫描身份UNKNOWN、既有最终核验回执索引、防复发方案及9合成场景PASS_SCHEMA_SHAPE_ONLY；不重扫、不建D07 V002、不重封原D07冻结ZIP。源码整改增量ZIP据报6275390B/4273成员/86b2f6818e98deaa2b08bf74310e2518cba86bc6c6da586eba898609df8f05ce，修复封包工具后重跑封包、预启动不完整快照与完整执行分开、工具失败不计产品测试。实际仅收BOOTSTRAP_FAILURE(1).json 469B/2178a934da4a5dd610bd1d01aa944eb2e8c0fc68765a21c31071f15f951ae85d，JSON解析通过，与此前实际上传BOOTSTRAP_FAILURE.json逐字节一致，不重复计失败。",
+      "remaining_issues": "限定接收进展报告，D07补充目录及源码增量ZIP、包外最终核验回执未实际收到，P1-01～04不关闭；按现存合法范围一次提交两类证据及索引，区分原冻结D07与源码增量ZIP、既有失败与新执行，确认同名V001是否曾冻结及历史保全，不覆盖既有历史；不重复提交已核验BOOTSTRAP_FAILURE。P1-SR-01～06逐项RED/修复/GREEN/回归、实际测试计数、候选与执行身份绑定及15历史缺口待实物；9合成结构检查不等于生产接收器整改。具体ENV_ASSIGNMENT、原生拦截及被拒字节绑定仍UNKNOWN。P1 0/14、全局0/78、H07 SECURITY_STOP、READY=false、构建STOP、D04/D14及原资源/安全门禁保持。其他合法研发继续，不要求复扫或重跑历史。",
+      "change_reason": "P1后到整改进展与实际重复附件核验",
+      "related_ids": [
+        "A1-TL-20261209-003",
+        "A2-TL-20261210-004"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "重复文字报告登记一次，重复BOOTSTRAP不计新失败，不增正式信用"
     }
   ],
   "undated_records": [
@@ -22095,6 +22154,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261210-008",
     "A2-TL-20261210-007",
     "A2-TL-20261210-006",
     "A2-TL-20261210-005",
