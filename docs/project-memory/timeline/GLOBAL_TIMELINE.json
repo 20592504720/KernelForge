@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T07:11:55.771Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-10T07:21:04.659Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 538,
-    "dated": 501,
+    "total": 539,
+    "dated": 502,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 384,
+    "registration_known": 385,
     "registration_unknown": 154,
-    "a1_increment": 291,
+    "a1_increment": 292,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -543,6 +543,14 @@
       "base_commit": "55c06ba26e550110ef281c89d5bc9e700ad1ed9d",
       "source": "A2",
       "scope": "P0 D07增量勘误实物复审及执行偏差处置"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P3_MINIMUM_REQUEST_REMAINING_ORIGINALS_RECEIPT_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "9673c477e0355ec078f914e14d02d4a6418d2864",
+      "base_commit": "68ac22076024ec0ee2c1e595609f2d45b22966ee",
+      "source": "A1",
+      "scope": "P3最小请求九份缺件及两份Owner来源实物复审"
     }
   ],
   "dated_records": [
@@ -20476,6 +20484,55 @@
       "duplicate_policy": "补证增量，不重计历史运行或正式信用"
     },
     {
+      "id": "A1-TL-20261210-004",
+      "record_source": "A1",
+      "role": "P3",
+      "record_type": "INDEPENDENT_REMAINING_ORIGINALS_INTAKE_REVIEW",
+      "title": "P3最小请求九份缺件及两份Owner来源实物复审",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T07:21:04.659Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T07:21:04.659Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P3_MINIMUM_REQUEST_REMAINING_ORIGINALS_RECEIPT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "9673c477e0355ec078f914e14d02d4a6418d2864",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_MINIMUM_REQUEST_REMAINING_ORIGINALS_RECEIPT_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "ELEVEN_REQUESTED_ORIGINALS_RECEIVED_HASH_MATCH_LIMITED_ACK",
+      "task_ids": [
+        "MR-01",
+        "MR-02",
+        "MR-03",
+        "MR-04",
+        "MR-05",
+        "MR-06",
+        "MR-07",
+        "MR-08",
+        "MR-09",
+        "FM-15"
+      ],
+      "candidate_cid": "6f909f19a6255a5da1cd13fdf69bd745f55726230ec959d3a7feedd8cda316d6",
+      "evidence_locator": "11指定原件72269B及3辅助21630B；清单11925B/b8e293975f9abbd1460fffa28a4eb1dcaaa2481c8f53e43bf93698b47ac7c6c6",
+      "result_summary": "A1实际收14附件93899B，11指定原件72269B及3辅助21630B；11/11文件与原件/复制清单及检查点的字节和SHA256匹配，3辅助身份引用、当前指针读回及关闭回执摘要匹配。14 UTF8、12严格JSON、1 Python AST通过，无连续问号/U+FFFD。六回执/指针引用同冻结ZIP 259071B/86成员/3f30c4fc154f3a7ec6fd55c54c3c04ea65e3d7685b9aa108c37824aec6256c5b，与A2已核身份一致；扫描304B、下载1519B及关闭1943B原回执已收，记载PID16988/port57256关闭、Downloads同摘要、弹窗异步接受非用户已读。Owner来源4025B/6449d198d375647673d70f1406d463ba7dce2c3ce3e31b7d13426fe83cf31d00、历史续接42324B/ceeb884c16342cdd5aa72abd0bcc2b5e4ec366e43294aef960bf0e7e065883ef实读；17唯一参数全部null，14任务正式信用均0，36独立原合同缺件保留。",
+      "remaining_issues": "A1确认本次指定11份限定收件ACK，结合A2原15项覆盖，指定九份缺件及两Owner来源收件缺口关闭；未重新比对A2旧23行清单或验证P3现场，不能宣称独立验证全部24项落盘或305引用。旧ZIP本轮未收，不重封/重跑/重启；原下载进程与端口终态仅历史原回执记录，非实时独立检查。脚本只做AST，不执行。15 Oracle、29参数名与17槽映射仅检查点报告，37664B静态追踪实物未收；FM-15缺明确Oracle映射保持OPEN，正常研发终稿交原件与映射索引，不要求重复提交本11件。MR-03/09权威定义由A端协调，现有总账无原定义，不要求P3重复搜索；MR-01/06待P2/Owner，MR-02签署未证，MR-04/05/07限定，MR-08包外原件收齐但历史首轮日志及执行身份缺件不补造。24/36、目标31/36、P3 0/14、全局0/78、G0 HOLD、H07 SECURITY_STOP、READY=false、STOP及D04/D14、预算轮次历史不变。其他合法独立工作继续。",
+      "change_reason": "A2指定九缺件及两Owner来源实际送达A1",
+      "related_ids": [
+        "A2-TL-20261210-007"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "本次补件收件一次登记，不重复计原ZIP、历史测试或正式信用"
+    },
+    {
       "id": "A2-TL-20261210-001",
       "record_source": "A2",
       "role": "P4",
@@ -22210,6 +22267,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-004",
     "A2-TL-20261210-009",
     "A2-TL-20261210-008",
     "A2-TL-20261210-007",

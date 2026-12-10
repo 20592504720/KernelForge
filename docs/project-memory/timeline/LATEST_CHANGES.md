@@ -138,8 +138,11 @@ A2于 2026-12-10T07:07:48.867Z 登记P1整改报告1条，原536条保留。
 
 A2于 2026-12-10T07:11:55.771Z 登记P0增量勘误实物复审1条，原537条保留。
 
+A1于 2026-12-10T07:21:04.659Z 登记P3十一份指定原件实物复审1条，原538条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T07:21:04.659Z | 无单独修订证据 | A1 | [A1-TL-20261210-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_MINIMUM_REQUEST_REMAINING_ORIGINALS_RECEIPT_REVIEW_ZH.md#L5-L9) P3最小请求九份缺件及两份Owner来源实物复审 |
 | 2026-12-10T07:11:55.771Z | 无单独修订证据 | A2 | [A2-TL-20261210-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P0_D07_PROVENANCE_CORRECTION_ARTIFACT_REVIEW_ZH.md#L5-L9) P0 D07增量勘误实物复审及执行偏差处置 |
 | 2026-12-10T07:07:48.867Z | 无单独修订证据 | A2 | [A2-TL-20261210-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P1_D07_SUPPLEMENT_AND_SOURCE_REMEDIATION_REPORTED_ZH.md#L5-L9) P1 D07四项补证及源码整改增量封包报告 |
 | 2026-12-10T07:02:52.610Z | 无单独修订证据 | A2 | [A2-TL-20261210-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_FINAL_EVENTS_PARTIAL_INTAKE_REVIEW_ZH.md#L5-L9) P3最小请求V001事件、恢复索引及Owner映射实物复审 |
