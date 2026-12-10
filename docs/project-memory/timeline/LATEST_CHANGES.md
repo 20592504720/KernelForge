@@ -122,8 +122,11 @@ A1于 2026-12-09T16:06:01Z 登记P2调查包实物复审1条；原526条保留�
 
 A1于 2026-12-10T01:28:20Z 登记D07拒绝历史检查点实物复审及中文失败1条；原527条保留。
 
+A1于 2026-12-10T01:33:58.444Z 登记P2五项勘误实物复审1条；原528条保留。
+
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-10T01:33:58.444Z | 无单独修订证据 | A1 | [A1-TL-20261210-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_D07_REJECTION_CORRECTION_SUPPLEMENT_REVIEW_ZH.md#L5-L9) P2五项调查勘误实物复审及历史引用对账 |
 | 2026-12-10T01:28:20Z | 无单独修订证据 | A1 | [A1-TL-20261210-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/D07_HISTORICAL_REJECTION_CHECKPOINT_REVIEW_ZH.md#L5-L9) D07拒绝历史检查点实物复审及LANG-09失败 |
 | 2026-12-09T16:06:01Z | 无单独修订证据 | A1 | [A1-TL-20261210-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_ENV_ASSIGNMENT_INVESTIGATION_ARCHIVE_REVIEW_ZH.md#L5-L9) P2 ENV_ASSIGNMENT调查包实物复审及发送端扫描证据 |
 | 2026-12-09T15:47:56Z | 无单独修订证据 | A1 | [A1-TL-20261209-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261209/P4_D07_V001_REJECTION_TRACE_REPORTED_ZH.md#L5-L9) P4 D07 V001正向接收及限定拒绝追溯作者报告 |

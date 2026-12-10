@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T01:28:20Z",
+  "generated_utc": "2026-12-10T01:33:58.444Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 528,
-    "dated": 491,
+    "total": 529,
+    "dated": 492,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 374,
+    "registration_known": 375,
     "registration_unknown": 154,
-    "a1_increment": 290,
+    "a1_increment": 291,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -463,6 +463,14 @@
       "base_commit": "3b7d3a894980a451db1ea7cbd7c7ddd3d473611e",
       "source": "A1",
       "scope": "historical rejection checkpoint artifact review, uncertain receiver and language failure"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P2_D07_REJECTION_CORRECTION_SUPPLEMENT_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "497cf85aba87979015b87f4090d1e721fed64bb0",
+      "base_commit": "bde83b124b74139e93f7df5775a068bb08e1a8a6",
+      "source": "A1",
+      "scope": "P2 addendum actual review and historical cross-reference verification"
     }
   ],
   "dated_records": [
@@ -20351,6 +20359,49 @@
       ],
       "supersedes": null,
       "duplicate_policy": "拒绝事件后到证据而非新拒绝或正式信用，不合并D04其他拒绝"
+    },
+    {
+      "id": "A1-TL-20261210-003",
+      "record_source": "A1",
+      "role": "P2/A1/A2",
+      "record_type": "INDEPENDENT_ARTIFACT_REVIEW",
+      "title": "P2五项调查勘误实物复审及历史引用对账",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T01:33:58.444Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T01:33:58.444Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P2_D07_REJECTION_CORRECTION_SUPPLEMENT_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "497cf85aba87979015b87f4090d1e721fed64bb0",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_D07_REJECTION_CORRECTION_SUPPLEMENT_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "CORRECTION_01_CLOSED_02_TO_05_LIMITED_ACCEPTANCE_ORIGINALS_PENDING",
+      "task_ids": [
+        "KF-UCI-01",
+        "D07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "补充JSON 35661B/ac8bcf6ec382813171cfd3f8be6c0df86fbd5d5bf7aa4f881f7d9496e02017ba；核验JSON 1500B；实际两历史ZIP交叉对账",
+      "result_summary": "A1实际收到5文件。补充JSON 35661B/ac8bcf6ec382813171cfd3f8be6c0df86fbd5d5bf7aa4f881f7d9496e02017ba；核验JSON 1500B/78d82d0aee55c9ba894dcbc75e5a535d4d18dff83d9e70ca84f89e9bc75f7cdb，身份匹配。3 JSON严格解析、5 UTF8及无连续问号、serve_supplement.py 5876B静态AST通过，未执行。重新计算已收冻结调查ZIP 86277B/84dce7045aeda66429e20ef10c4a8115f7a5b2ef9d20fd1c056743d6d444a121和候选002 ZIP 408828B/eea2cb9b728b4815d6fc3ca947d2dcabd39f126c0aa72043f9751844dc2cbbcf，均匹配。补充45次引用，按证据位置去重39，20实际字节/摘要匹配、19未获原件（不等于不存在）。01计数勘误关闭：原索引28列项+自身=29非完整性成员+2=31，原字段30错误；生成公式原因作者说明未验生成器。02缺件原因影响接受、防复发仅建议未实施；03历史测试索引接受，8项与旧包匹配，15项未获（首轮两平台各5原件、最终两平台各stdout/stderr、WSL runner）；04扫描器核心safety.py实际字节与候选002源码摘要匹配，加6份旧包绑定记录，入口脚本原件未获；05三份既存包外核验/下载/关闭回执仅引用未获。补充自核验称冻结前后不变，A1仅能重算已收副本，不直接证明远端本地源当前状态。",
+      "remaining_issues": "D07-REJ-P2-02防复发采集门禁待后续合法研发实际验证，历史缺件不补造、不复扫；03/04/05仅补19项确有必要且合法的既存原件，复用20已匹配文件，若未获授权或不可取则按项说明，不重复交付冻结包。新增D07-REJ-P2-06：附带PACKAGE_MANIFEST.json schema kf.p2.full-report.package-manifest/1、batch P2_WINDOW3_FULL_REPORT_20261208_01、46成员与SHA256SUMS的46载荷声明及manifest摘要相符，但两份均不包含本补充及核验JSON，属于旧综合报告，不能当本次清单；实际由谁误选未知，请确认来源并仅补当前材料真实索引或说明本次为外部单JSON勘误无需包清单。新增07：浏览器跨机localhost下载失败为作者报告；实际A1已通过上传收到两JSON，勿重复启动下载服务；脚本不是实际运行回执，未取得此次监听器关闭记录，补已有关闭证据或明确未启动/未记录，不为补证重启。补充JSON的P0/P1均PENDING是创建时快照，当前P0历史拒绝检查点已核但主体未知，P1仍待反馈；P3原件已核、P4作者报告。不新建V002、不重扫、不重交、不解除任何门禁，P2 0/20、整体0/78、READY false、H07 SECURITY_STOP、正式构建STOP，根因仍BLOCKED_MISSING_RECEIVER_BOUND_REJECTION_EVIDENCE。",
+      "change_reason": "新增P2勘误实物接收、交叉核验及缺口审查",
+      "related_ids": [
+        "A1-TL-20261210-001",
+        "A1-TL-20261210-002",
+        "A1-TL-20261209-005"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "补证增量，不重计历史运行或正式信用"
     }
   ],
   "undated_records": [
@@ -21648,6 +21699,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-003",
     "A1-TL-20261210-002",
     "A1-TL-20261210-001",
     "A1-TL-20261209-005",
