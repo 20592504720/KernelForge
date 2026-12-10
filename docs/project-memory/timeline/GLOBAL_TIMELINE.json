@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-10T07:55:09.519Z",
+  "generated_utc": "2026-12-10T10:30:14.742Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 543,
-    "dated": 506,
+    "total": 544,
+    "dated": 507,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 389,
+    "registration_known": 390,
     "registration_unknown": 154,
-    "a1_increment": 296,
+    "a1_increment": 297,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -583,6 +583,14 @@
       "base_commit": "fb0219765da7eebc6f7c346abc60d2fd6c6eb6d1",
       "source": "A1",
       "scope": "P3 FM-15修订及双流容量终态设计恢复入口限定复审"
+    },
+    {
+      "path": "docs/project-memory/a1/20261210/P4_FIXTURE_SCOPE_CONTINUATION_REVIEW_ZH.md",
+      "commit": null,
+      "blob_sha": "edbba95dfec3df5df0a2b04a96f5183e4fb46ce7",
+      "base_commit": "cce61d944c0ee974dad5a6fa143953bd7e2cb26c",
+      "source": "A1",
+      "scope": "P4前置结果归属修复及限定变异复验材料实物审查"
     }
   ],
   "dated_records": [
@@ -20749,6 +20757,53 @@
       "duplicate_policy": "不重复计原11件、历史测试、原Oracle或正式信用"
     },
     {
+      "id": "A1-TL-20261210-009",
+      "record_source": "A1",
+      "role": "P4",
+      "record_type": "FIXTURE_SCOPE_REMEDIATION_ARTIFACT_REVIEW",
+      "title": "P4前置结果归属修复及限定变异复验材料实物审查",
+      "event_date_text": "2026-12-10",
+      "event_start_date": "2026-12-10",
+      "event_end_date": "2026-12-10",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-10T10:30:14.742Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-10T10:30:14.742Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261210/P4_FIXTURE_SCOPE_CONTINUATION_REVIEW_ZH.md",
+        "commit": null,
+        "blob_sha": "edbba95dfec3df5df0a2b04a96f5183e4fb46ce7",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_FIXTURE_SCOPE_CONTINUATION_REVIEW_ZH.md#L5-L9"
+      },
+      "status": "LIMITED_ARTIFACT_ACCEPTANCE_TEST_ORIGINALS_PENDING_REVIEW_HELPER_GAPS_OPEN",
+      "task_ids": [
+        "UCI-P4-05",
+        "UCI-P4-10",
+        "UCI-P4-12",
+        "P4-FIXTURE-01",
+        "P4-FIXTURE-02",
+        "P4-FIXTURE-03",
+        "D07-REJ-P4-07"
+      ],
+      "candidate_cid": null,
+      "evidence_locator": "5附件55085B；索引11839B/a9408286d88f9f5687b63ec8cee46b0e4439a238650213ad22b7458b0664a1ad；4/46实际匹配",
+      "result_summary": "A1实收5附件55085B，5严格UTF8、3严格JSON、1 Python AST通过，无重复键/连续问号/U+FFFD。索引11839B/a9408286d88f9f5687b63ec8cee46b0e4439a238650213ad22b7458b0664a1ad；46唯一路径538885B、40种摘要、7空stderr，路径/摘要格式有效；4/46实物身份匹配：复审脚本19342B/47e3fd820a72398983b08b262e8712459486b419a5634200a11f9142f0464a94，检查点5509B/4921aada29116554ced5d8dfd9eea3dc75c5a14872042bcfc3ffb61aa1cac644，报告8971B/1d808fcd7c78dff664c9ab8991d64f4455d4376c22e481188dfa20975b214dd1，结构化源9424B/2b93e6d4ea974dc5c525fb8d794849678eaa185e708f0cb1bc522c931403e9b9。9段报告由结构化源简单拼接复算逐字节相同；索引自排除合理。42/46索引项当前未实收，未执行脚本或测试。作者报告修复fixture前置错误跨类/模块污染，12候选RED→GREEN；Windows Python3.11.9/3.12.10各415发现、414 PASS/1 Hypothesis缺依赖SKIP/0 FAIL ERROR；同10变异首轮各7断言检出3 INVALID_TEST_ERROR，修正测试断言后各10检出；不重复累计，不计正式覆盖率或有效新增。403早期探针2失败后修正子进程源码根，原日志/精确身份缺；首轮变异测试/辅助脚本摘要缺，保留历史。Git HEAD/tree为作者报告，dirty保留，产品candidate UNASSIGNED。D07-07转交原因UNKNOWN，作者报告未重读/执行/扫描/提交该脚本，维持非阻塞。",
+      "remaining_issues": "P4-FIXTURE-01：当前复审脚本L94-108仅逐环境检查415唯一身份、414/1及旧354子集，未直接比较双环境完整身份与状态/跳过理由；L90-92未检旧表原始行数与历史摘要，L133-161仅检查12行不显式去重。正常研发中补齐精确双环境身份/状态差集、跳过绑定、旧表原身份及候选唯一性，合法差异单列，不要求强行相同。P4-FIXTURE-02：L109-117仅校验汇总10和rows[1:]谓词，未明确验证基线行、M01～M10逐项唯一及实际行数、断言身份/非断言失败、两环境变异身份一致；空切片可绕过该谓词逻辑。补严格回执结构、基线/逐项实际断言失败绑定和合成负例，保存原首轮与当前回执，不重跑冒充原始。P4-FIXTURE-03：42份索引原件、源码/测试、补丁、逐例日志、RED/GREEN、复验变异、任务账本/候选矩阵、原生身份等正常综合交付时合法纳入，既有同身份实物可复用，缺件单列，投影stdout/stderr不能冒称全量原始诊断。核对354旧候选和12新增适用性，F04/UCI-P4-05仅待审候选，P4-10/12为输入，未授正式绑定。保持16项、88任务/159义务及全部原合同、95/90/80/96目标，完整分母未验证，正式0/16、全局0/78、READY=false、H07 SECURITY_STOP、credential_closed=false、构建STOP；六wheel仍待项目负责人批准及合法发行身份，标准引擎测试0，D14及真实P2接口/peer receipt、资源、四环境待准入。D07-06/07不阻塞，01～05不重追溯，不读旧脚本，不重扫、不重封、不创建新ZIP或周期，不推送源码。其他原R03合法独立研发继续；本次不要求单独补交。",
+      "change_reason": "P4后到修复报告、复审工具与索引实际静态核验",
+      "related_ids": [
+        "A1-TL-20261210-005",
+        "A2-TL-20261210-006"
+      ],
+      "supersedes": null,
+      "duplicate_policy": "不重复计双环境、首轮/复验变异、12定向包含于415、原证据或正式信用"
+    },
+    {
       "id": "A2-TL-20261210-001",
       "record_source": "A2",
       "role": "P4",
@@ -22483,6 +22538,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261210-009",
     "A1-TL-20261210-008",
     "A1-TL-20261210-007",
     "A1-TL-20261210-006",
