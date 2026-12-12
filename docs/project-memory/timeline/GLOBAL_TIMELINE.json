@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-12T09:34:32.188Z",
+  "generated_utc": "2026-12-12T09:56:32.868Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 640,
-    "dated": 603,
+    "total": 641,
+    "dated": 604,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 411,
+    "registration_known": 412,
     "registration_unknown": 229,
     "a1_increment": 298,
     "document_maintenance_commit_records": 96,
@@ -35,7 +35,8 @@
     "recovered_handoff_A2": 43,
     "a1_recovered_current_management_records": 17,
     "a2_recovered_current_management_records": 2,
-    "a2_current_management_advice": 1
+    "a2_current_management_advice": 1,
+    "a2_current_taskpack_issuance": 1
   },
   "source_manifest": [
     {
@@ -636,6 +637,14 @@
       "base_commit": "77d492bda79bb69928d352d37305b410f11d9f37",
       "source": "A2",
       "scope": "用户报告与定向续接建议"
+    },
+    {
+      "path": "docs/project-memory/a2/20261212/R03_P2_P1_SCOPED_RESUME_TASKPACK_ISSUANCE_ZH.md",
+      "commit": null,
+      "blob_sha": "3ece93af7a85c3d4a700cf1e9aa248d473bad8fc",
+      "base_commit": "115f22c315725c28a99ab3ee9d603cea32c6fa9a",
+      "source": "A2",
+      "scope": "用户批准及两包发行独立验证"
     }
   ],
   "dated_records": [
@@ -25224,6 +25233,49 @@
       "supersedes": null,
       "change_reason": "用户报告五窗口等待并请求后续调度研判；建议非新授权",
       "duplicate_policy": "仅用户状态报告与本次研判，不增加验收信用"
+    },
+    {
+      "id": "A2-TL-20261212-004",
+      "role": "P2/P1/A2",
+      "title": "R03 P2/P1定向续接任务包生成与独立发行核验",
+      "status": "PACKS_GENERATED_INDEPENDENT_INTEGRITY_PASS_NOT_DISPATCHED",
+      "source_kind": "CURRENT_USER_APPROVAL_AND_ACTUAL_ARTIFACT_VERIFICATION",
+      "result_summary": "用户批准准备2/3号窗口R03定向续接任务包，并要求首次完整归档及无法自行解决的问题必须中文人工弹窗。A2仅以实际远端640条基线研判，未调用历史会话，完成两份独立任务ZIP：P2/W03 KF-R03-A2-TO-W03-P2-SCOPED-RESUME-V001-20261212.zip 63998B/45成员/161110B展开/SHA256 e7e0316d9620fe7ebfffc87c088fe77b951dbfc774840af1fcaccbdc81039f35，12卡(A11/B1)、56证据要求；P1/W02 KF-R03-A2-TO-W02-P1-SCOPED-RESUME-V001-20261212.zip 55722B/41成员/134962B展开/SHA256 4945196e17b55463b84d8284d0e0f4271c8b6b44e1dfff27a4752feb96c7c09b，10卡(A9/B1)、43证据要求。合计22子工作卡、86成员、99证据要求、19项公开技术参考；不增原78正式任务。独立本地发行核验进程PID567实际CRC86/86、严格UTF8 86/86、严格JSON46/46、manifest82/82、SHA清单84/84、解压后逐成员读回86/86、卡22/22、正反需求边99/99，6种路径和2种JSON负例拒绝；两包均通过。包外核验JSON KF-R03-A2-TASKPACK-ISSUANCE-VERIFICATION-V001.json 22438B/SHA256 680607d793f32e1b3b392558b11bcf1e399547783870b694216acd7d7b98cbb9。已提供用户实际文件入口，未验证其下载或OpenCode收件。P2优先V8 schema/结算/Fence/权威缺口/六设计/P3十项反馈/G08中断恢复规划，P1优先H01/H02准入诊断规划、宿主观测/STOP/Sink/持久锚及历史证据。P0/P3/P4继续条件等待；现有合同按实际合法接收状态复用，不重传或重封。",
+      "remaining_issues": "A段只在既有合法静态范围；B段仅计划及独立人工审批。无新测试、SQLite、迁移、Provider、宿主、租约、真实库、生产、构建、重扫拒件、重启中断核验或H07解除权限。未取得云机活动源码、原12/7卡全文、真实Owner或Reviewer，原义务需实际原卡映射，缺件不得造证。文献仅设计参考。源端用户显示/下载及接收端ACK未证，未自动派发。原预算/轮次不重置；G0 HOLD、H07 SECURITY_STOP、READY_FOR_P2=false、BUILD STOP、credential_closed=false、全局0/78、R04及P4 V004未启动。",
+      "record_source": "A2",
+      "record_type": "CURRENT_TASKPACK_ISSUANCE",
+      "event_date_text": "2026-12-12",
+      "event_start_date": "2026-12-12",
+      "event_end_date": "2026-12-12",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_APPROVAL_AND_ARTIFACT_ISSUANCE_DATE",
+      "recorded_utc": "2026-12-12T09:56:32.868Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-12T09:56:32.868Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261212/R03_P2_P1_SCOPED_RESUME_TASKPACK_ISSUANCE_ZH.md",
+        "commit": null,
+        "blob_sha": "3ece93af7a85c3d4a700cf1e9aa248d473bad8fc",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P2_P1_SCOPED_RESUME_TASKPACK_ISSUANCE_ZH.md#L5-L9"
+      },
+      "task_ids": [],
+      "candidate_cid": null,
+      "related_ids": [
+        "A2-TL-20261212-003",
+        "A1-TL-20261212-080",
+        "A1-TL-20261212-085",
+        "A1-TL-20261212-086",
+        "A1-TL-20261212-090",
+        "A2-TL-20261212-001"
+      ],
+      "supersedes": null,
+      "change_reason": "用户批准两份定向续接任务包及完整交付、人工弹窗要求；记录实际发行与独立校验",
+      "duplicate_policy": "仅新增任务包发行及用户决定，原任务不重置，不增加验收信用"
     }
   ],
   "undated_records": [
@@ -26521,6 +26573,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261212-004",
     "A2-TL-20261212-003",
     "A2-TL-20261212-002",
     "A2-TL-20261212-001",
