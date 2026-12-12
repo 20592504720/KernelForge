@@ -1,5 +1,73 @@
 # KernelForge 项目长期记忆、任务总账与交接记录
 
+## 总账暂停写入原因、自审及本次完整性恢复授权（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L103-L107)：此前A1发现主总账619、时间轴545，主动停写；用户要求说明原因且当时不立即同步，A1承认持续停写未主动对账的不足。后到A2第620主账记录使差额75。用户本次明确要求整理并同步，单次授权检索既往A1会话；已用限定回溯核对，返回部分记录实际为A2（如546/551），以远端署名为准，不重复登记。原545 JSON/全局545/最近391记录集合一致；620主账相对252db1fecb28567d4bad6af60c8ad72ac1e30e55旧主账正文后缀逐字相等，新增75章节（A1 32/A2 43）均已存在于主账但缺机器索引；逐提交原件对应尝试受工具调用数量上限，使用固定11aec6442f7fe654bbaad00a73ab6105b02778a3行范围与历史提交列表跨度，不猜首次精确登记时刻。新索引和本会话实质事实分别登记，保留旧历史。 未闭：回溯非穷尽历史私有会话，未独立取得的旧原件/作者事实保持原证据等级；本次不改变安全、预算、轮次或研发授权。 状态RECONCILIATION_PREPARED。原636条保留，新增至637。
+
+## P2与管理端双向通信阶段建议（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L97-L101)：第三轮研发全部正式验收不自动建立当前ChatGPT会话与OpenCode的双向通信。原503规划的低风险双窗试验独立准入、D17四供给窗READY、L2 NOT_ACCEPTED、原自动指令0/20及附件0/20。建议R03后期独立授权最小通信、R03综合验收后桥接联调、R04初期在L2与通道条件满足后受控试运行；仅建议，非新用户批准或实际连接。 未闭：A1/A2外部桥接、真实会话寻址、唤醒、ACK、Owner、授权未建立。 状态PROPOSAL_NOT_AUTHORIZED。原635条保留，新增至636。
+
+## OBSERVATION_REPAIR_V001实收限定接受与辅助专项结束（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L91-L95)：RAR87384B/20文件/3目录，0a16a153217c2f64a1ea759af34ead741faf6b31339f80067f407461ca95fcfa；AUDIT_HELPER_FAILURE_V001.json2030B/e1f4bb9888150eda6267cab955281e37e9f1ca61a2f5468db187b7e08e5d2392，重哈希一致。此前A1报告CRC20、JSON7、AST5、Manifest18、读回19、差异反向重建6；固定62阶段码/12异常类，既有无别名annotations精确识别，原BLOCKED/退出码2保留，诊断写入失败不自动重试。仅静态，不认行为等价；boundary.py仅摘要，START原件未全部实收。结束递归式辅助修复，P1条件等待，H01/H02 BLOCKED。 未闭：原始根因UNKNOWN，安全边界、真实运行行为及受控诊断权限待管理协调。 状态LIMITED_STATIC_ACCEPTANCE_H01_H02_BLOCKED。原634条保留，新增至635。
+
+## PowerShell独立核验长时阻塞及保全终止裁决（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L85-L89)：R03-P2-Q-P2-12-003续：截图显示约1h57m，A1要求限定只读进程排查；后续P2报告父PID12580、子18448，连续5秒采样CPU/I/O/解压文件数无变化、仅15文件、ARCHIVE_RECHECK_V001.json不存在、ZIP49026B未写入；截图另提子PID4600，归属须重新核验。A1建议第1项先保全再仅终止确认所属核验树，复核启动时间防PID复用、冻结ZIP不变；记录FAILED_INTERRUPTED需实际终止回执，当前未证执行。暂不重启，先提供明确超时与阶段日志恢复方案。 未闭：根因UNKNOWN，终止/退出/后续回执未实收，不认核验PASS。 状态TERMINATION_RECOMMENDED_NOT_OBSERVED。原633条保留，新增至634。
+
+## P4专项综合归档运输弹窗与A2后到接收关联（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L79-L83)：当时P4询问是否转交及ACK，A1建议第1项尚未转交（本会话未实收），要求完整ZIP及包外回执路径身份；后到远端620已由A2实收941791B/124成员/5eda2f75362e20dc7727fb465e3b69e49e8b5322cfa461ff107c7dd6237e5c19并限定接受A段6/6。本记录仅保存此前弹窗及后到关联，不重复A2验收，不要求再次运输。 未闭：A2源端包外最终核验未随附，实际B段仍阻塞；接收后状态以620为准。 状态A2_RECEIPT_RECORDED_SEPARATELY。原632条保留，新增至633。
+
+## H01/H02原准入失败、两条排查及仅观测修复授权（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L73-L77)：R03-P1-Q-SUPPLY-TECH-001：两次R08_STATIC_SUPPLY_OPERATION_FAILED，START保留、未生成ZIP；先选登记继续局部修复，随后两条合法排查未明根因（归档身份正常、辅助工具仅捕获固定码），A1选第2项仅观测修复，不重跑准入或读payload。新增R08_OBSERVATION_STATIC_REVIEW_FAILED及内联引号解析失败，A1选第1项仅修复既有__future__ annotations识别和调用引号，不扩白名单或改变拒绝；再出现无法解决辅助异常则停止等待管理。 未闭：不得放宽安全规则，不重扫/封包/运行产品。 状态BLOCKED_ROOT_CAUSE_UNKNOWN。原631条保留，新增至632。
+
+## P2包外回执错误与G08独立Reviewer缺口（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L67-L71)：R03-P2-Q-P2-12-003建议第1项：包外成员数0而后台31，误将同进程解压标独立；原冻结ZIP、原错误回执均保留；新增中文包外勘误及合法归档核验，独立进程和Reviewer分开，G08由管理协调。接受528静态推断纠偏，不认schema一致，不运行测试/SQLite/迁移/下载服务，不新封包。 未闭：ZIP/勘误新原件当时未实收，G08未通过。 状态CORRECTION_REQUIRED_BLOCKED。原630条保留，新增至631。
+
+## P1联合收敛综合V001实收、静态接受及H01/H02供给批准（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L61-L65)：KF-R03-P1-TO-A1-A2-JOINT-CONVERGENCE-REPORT-V001.zip 834886B/175成员/7251502B展开，0dd80d16f9db219cecd4cbd0749b2fe7bccd5529336b382558a58d7976bd5bdf；包外113777B/26a29e385fce0a297e919313fa4a539a9978cf53b222ddf68379e6bf0512fe98，本次重哈希/CRC一致。此前A1报告JSON117/AST31、Manifest173/SHA174、3138双向边、3866节点、3034 Pointer、2447摘要、248行范围、原119问题、19源/7变更后源码、11辅助脚本及反向差异匹配；607外部历史引用未全部取证。A段6/6限定静态接受，B段阻塞；57新增向量与历史57分开。r07_startup.py/r07_remote_question.py疑问在包内辅助范围关闭。批准最小H01 P1→P3 HOST-OBSERVATION-V001及H02 P1→P2 STOP-SINK-V001（ASCII名KF-R03-P1-TO-W04-P3-HOST-OBSERVATION-V001.zip及KF-R03-P1-TO-W03-P2-STOP-SINK-V001.zip）；不得发送整个管理包。 未闭：真实宿主观察、Owner/预算、共同合同未签发，实际供给随后阻塞。 状态LIMITED_ACCEPTANCE_H01_H02_PENDING。原629条保留，新增至630。
+
+## V8 schema组装风险、六项验收设计来源及后续纠偏（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L55-L59)：P2 R03-P2-Q-P2-01-002：此前按runtime.py:528未引号前缀推测_SCHEMA漏选，建议第1项；后续P2追溯该行遍历V7未引号定义，原推断依据不足，追加纠偏但Fresh/Upgrade一致性未证，P2-01/09/12保持BLOCKED。P4 R03-P4-Q-P4-04-001建议第1项：原42向量、前版5标签/3函数与后续6设计分开；P4未取得6逐ID原件，P2供给责任保留，不补造、不运行。 未闭：原P2-LOCAL-V8-UPGRADE-SCHEMA-QUOTE-01及新问题保留，6项原件待合法供给。 状态BLOCKED_STATIC_RISK_NOT_CONFIRMED。原628条保留，新增至629。
+
+## V8与D07候选源码身份差异裁决（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L49-L53)：R03-P2-Q-P2-02-CURRENT-SOURCE-IDENTITY-001建议第1项；V8 resource_contracts.py七STATUSES及TERMINAL_SCHEMA仅静态提案参考；D07未见该文件不等于正式删除，保留两套身份、manifest、SHA、来源与调用差异矩阵，不擅合并或采用。 未闭：当前权威源码与Owner未知，正式绑定BLOCKED。 状态STATIC_PROPOSAL_ONLY。原627条保留，新增至628。
+
+## 远端总账查询分支身份差异纠偏（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L43-L47)：P1 R03-P1-Q-H15-001、P4 R03-P4-Q-STARTUP-002均建议第2项；main afbef941168e24b8e5bd52db429d70f473f6c995为2026-11-24正常主线，管理分支docs/project-memory当时ac1438cd6d4b7f63c70b4dac360cd492f1abdee6，docs/PROJECT_HANDOFF.md blob 7822b94ce3a3003bbf47af7292333173371ea058。分支名非文件路径，不推定回滚，不扩大工具权限；P1 r07_remote_question.py修改范围补证。P4接收端差异范围关闭见后续原620记录。 未闭：P1独立复核状态以综合报告及实际接收记录为限。 状态SOURCE_REF_CLARIFIED_RECEIVER_RECHECK_REQUIRED。原626条保留，新增至627。
+
+## 三窗启动预算与权威缺口弹窗裁决（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L37-L41)：P1 R03-P1-Q-H01-001、P2 R03-P2-Q-STARTUP-BASELINE-AUTHORITY-001、P4 R03-P4-Q-STARTUP-001均建议第1项，允许原授权静态A段，B段等待，累计消耗/余额/可信轮数UNKNOWN；P1 36900秒、P4 45600秒及100轮原上限不重置，三权威0/3。P1 r07_startup.py修改范围要求补证，随后综合包限定核验。用户是否实际点击每个选项以执行端回执为准。 未闭：原预算Owner/共同Owner/实际权威及执行缺失。 状态STATIC_A_ALLOWED_DYNAMIC_BLOCKED。原625条保留，新增至626。
+
+## R03集中解阻与联合合同收敛三窗任务包生成及调度（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L31-L35)：用户批准2/3/5专项；1/4条件等待。A1生成三独立ZIP各19成员：P1 31835B SHA256 719439043ccfd68757240c2cb17f99b32771d06473352c020ce2ebd359965a09，7卡；P2 36076B d18e509c371b056b442977438062788fc74353c9a942ecdcbcfefeb998695c0c，12卡；P4 30776B cec9d88e4f8fd839c68af0a5736a4a95752007664d9970fa89c1fdbaeb36311c，7卡。文件名KF-R03-A1-TO-W02-P1 / W03-P2 / W05-P4-JOINT-CONVERGENCE-V001-20261212.zip；本次重哈希/CRC57成员均一致。原发行核验记录：Manifest51、SHA54、JSON39、UTF8及解压读回57、4归档负例拒绝、26唯一任务卡、A24/B2；19技术资料、15类风险为生成时记录。明确继承原78任务分母、中文原生弹窗、两条合法排查后升级、原生失败同ID正文回退、人工转交标题路径摘要及首次完整报告。后续三窗截图分别表明已收到/处理任务，非实际正式验收。 未闭：不启动R04/P4 V004，不重置预算，不新增测试、生产或安全权限。 状态PREPARED_THEN_RECEIPT_REPORTED。原624条保留，新增至625。
+
+## P2第四项反馈实际到达及安全准入继续阻塞（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L25-L29)：evidence(1).rar 16159B/14文件，1a881072d035e13c65d3cc998b868173c23eff19aadb2aab11f7dd8d6103b484，重哈希一致。此前A1报告8文件不变、5更新、1新增、0删除；P3_FOLLOWUP_FEEDBACK_RECONCILIATION_V001.json。顺序第四项为P3后续同一bc8c...包，3成员安全扫描阻塞，仅元数据；运输已到P2，非实质接收、采用或释放ACK。17索引关系，11目标实物、6缺，4字段46问号仍保留，P3十项0关闭。 未闭：不重传相同原包、不重扫受限正文。 状态TRANSPORT_CONFIRMED_ADMISSION_BLOCKED。原623条保留，新增至624。
+
+## P4关键依赖供给兼容性限定复审与索引覆盖缺口（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L19-L23)：ZIP103743B/26成员/406315B展开，9199aaa97df7fb4a155708eb087b7233498ff85f54b45d383c3dec3dbf976346；包外JSON21801B/2c24df44452f010251b5ad802f0e253d7561c1c90f14ed8c1d30d16ed0eb3402，重哈希一致。此前A1核135双向边一致、37目标、44引文仅36纳入索引；新增P4-R03-SUPPLY-INDEX-COVERAGE-01（8遗漏引文），SUPPLY-F01～06保留。C-IDENTITY提供七STATUSES静态摘录，p2_release仅释放前屏障，不等于最终ACK。与P3嵌套P2合同11/11匹配为此前审查记录。 未闭：静态摘录非活动权威，P4 V004不启动，八项纠偏待必要增量。 状态LIMITED_ACCEPTANCE_OPEN。原622条保留，新增至623。
+
+## P3后续资源终态及释放ACK反馈实收与限定转交（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L13-L17)：P3→P2反馈ZIP 295906B/61成员/1153225B展开，bc8c8d6157673ae2ac79e14dfd27b75fd38b362bef6aa2e43f95fd00ca11bdfc，本次重哈希CRC一致。此前A1复审Manifest60、SHA59、双向57、内嵌P2原合同11/11副本、15 Oracle/29参数/17 Owner槽均保留；两历史JSON含BOM，保留原件。P3-TUA-01～10开放，01 STATUSES声明缺与02动态迁移职责分配错误为既有静态复审确认，其余为待证合同缺口。批准原包人工转3号，非执行授权。 未闭：完整历史语义闭包、P2准入、Owner/释放ACK未证。 状态LIMITED_ACCEPTANCE_TRANSFER_RECOMMENDED。原621条保留，新增至622。
+
+## P2首次P1反馈登记与V8证据目录限定审查（2026-12-12，A1）
+
+[本次补录原始管理记录](project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L7-L11)：P2证据RAR 14530B、13文件，SHA256 9287304f85c9edc5ec3895ccfcde8b22c6600b04a2164ac0795aa3c886d0c5ea，本次重哈希一致；此前A1报告CRC13/13、JSON12/12、16索引关系仅10目标实物。P1原反馈273502B/76成员/c32191c1683b9c840ef842276df3bd3dc9192816ae50b21bfd8df9c299a7a3c7为P2登记，原包非本次实物；1成员安全阻塞。顺序P3/P0/P1；4个purpose字段46问号，6外部目标及候选源码缺失，六设计向量NOT_RUN。A1-P2-V8-01～05保持原裁决，不增加信用。 未闭：原包、安全准入、源码及外部6目标未证。 状态LIMITED_ACCEPTANCE_BLOCKED_INPUT_SECURITY_ADMISSION。原620条保留，新增至621。
+
 ## P4联合合同收敛综合V001实收及A段限定接受（2026-12-12，A2）
 
 A2实际只读读取用户上传KF-R03-P4-TO-A1-A2-JOINT-CONVERGENCE-REPORT-V001.zip，941791B/SHA256 5eda2f75362e20dc7727fb465e3b69e49e8b5322cfa461ff107c7dd6237e5c19，124成员/9603347B展开，CRC124/124、114不同摘要、无空件/大小写重复/穿越/链接/加密，124严格UTF8无BOM/NUL/U+FFFD、103严格JSON无重复键/非标准常量、5 Python AST通过未执行。Manifest121/121、Package Manifest122/122、SHA256SUMS123/123、显式选材124精确覆盖；正反3070节点/6385唯一边与两侧邻接集合相等，全部端点存在，3070成员定位及2946非空JSON Pointer可解析（不等逐语义正确）；150来源登记64包内成员字节SHA全匹配、86未随包，本次未重哈希五个外部源容器或独立获取外部原件。专项输入19所附原成员与intake记录字节SHA19/19一致，非独立源ZIP容器重哈希。实际核对原16任务、X09/X10、17依赖、62场景及七专项卡，81问题原记录81/81与包内ISSUE_CARRYOVER相等，16视图2431历史交叠投影2431/2431按原JSON Pointer与所附HISTORICAL_ID_INDEX相等，不相加为缺陷或执行数。A段P4-01至06六静态成果实收，P4-07 B段九项准入及复审计划实收，实际新P1/P2输入0；12依赖4 STATIC_PROPOSAL/7 BLOCKED/1 UNVERIFIED；三合同/22管理发现关联为静态验收设计，不认真实消费者兼容或签发。身份12/状态24/跨平台12共48新Oracle均NOT_RUN不增加原分母。P2 SOURCE_MANIFEST文件SHA bcfe831c42db938700f627c9e1d28b4ca5791deee7c3c5540887f74a5d36b1de，独立重算去自字段紧凑排序UTF8逻辑SHA bc2e6067c60a43ad44740a680b324241fdf67fc97571ec7b1254661a3a60e6c7一致且与617相符；7源码/设计本体未随本包全量提供，本次不独立重哈希七源文件；P2提案CID c4d5ec42…算法仍缺且未正式签发，P1 V004 b288868d…与V003 d3e350b6…区分。独立以原42的纠偏source_vector Pointer逐条核id/input/expected 42/42及delta42/42相等，40 UNCHANGED、ACK-02B/02C两IMPACTED仅作者限定静态差异归类（旧33d47→0f0cfc，实际源码差异未本次重建），下一版42 UNKNOWN；原5/19/18与执行0通过0不变，另5设计标签/3测试函数不冒充所需6原件，6来源缺口保持。P4-06独立重算旧正反135边、新143边双向相等且精确保留旧135，差集恰为8条指定引文；24处追加定位的目标成员字节SHA/Pointer实际核对，八source_citation值及纠偏行dependency_id匹配，限定关闭P4-R03-SUPPLY-INDEX-COVERAGE-01的结构及所附合法行身份，实际Sink/六维/Owner/消费者等不关闭。P4报告远端正确ref Blob与本次A2读取619一致，STARTUP-002只在分支路径差异范围关闭；累计消耗/余额/可信轮数UNKNOWN，原45600秒/100轮不重置，A1允许合法静态A段不扩至运行。V8 fresh列顺序静态改善、升级引号比较风险保留617，未执行SQLite、迁移或测试；三权威0/3、P2正确16义务、P3活动候选/路由及观察者、P0/P1真实Sink/持久锚和共同Owner仍缺。接受本次A段6/6及B段计划的限定交付，不认B执行、正式验收或R03结束。建议5号在无新合法材料时条件等待，不重封、不泛化V004、不重复已有复审、不要求其他窗等P4全审完；优先由管理协调P1/P2新合法最小增量H06及实际权威/预算原账/6原件，按接收方独立准入后仅恢复对应静态复审，实际传输、Owner及Reviewer未证；无需本报告再转其他窗。发送端包外FINAL_DELIVERY_VERIFICATION及Downloads/原生显示记录未随附，保留证据限制，不认源端操作已独立核验；接收端A2实际ZIP收件成立，不补改冻结07_TRANSFER_EDGES。未执行附件代码、产品测试、Provider、宿主、租约、生产、构建或采用候选，未改五窗授权。P4 0/16、P1 0/14、P2 0/20、全局0/78、G0 HOLD、H07 SECURITY_STOP、READY=false、BUILD STOP、credential_closed=false、P4 V004 NOT_STARTED、R04未启动及原预算保持。原619条保留，新增至620。

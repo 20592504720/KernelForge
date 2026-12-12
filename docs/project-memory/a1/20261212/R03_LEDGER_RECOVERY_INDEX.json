@@ -1,0 +1,1330 @@
+{
+  "schema": "kf.a1.ledger-recovery.v1",
+  "indexed_utc": "2026-12-12T08:37:42Z",
+  "base_commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+  "base_tree": "270fc6e460349bf93171aa255c1a34edd78fe35b",
+  "base_blobs": {
+    "docs/PROJECT_HANDOFF.md": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+    "docs/project-memory/timeline/GLOBAL_TIMELINE.json": "b44b07e88618ce29e3555e5256687bdd3151c29d",
+    "docs/project-memory/timeline/GLOBAL_TIMELINE.md": "2b579b15d767a54c931ee7d689a7408715adefb9",
+    "docs/project-memory/timeline/LATEST_CHANGES.md": "68d4f9427f5c57ca3238e834a107fdba9f76cb1c"
+  },
+  "old_main_records": 620,
+  "old_timeline_records": 545,
+  "historical_sections": [
+    {
+      "id": "A1-TL-20261212-001",
+      "sequence": 546,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 299,
+        "line_end": 301,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L299-L301"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-002",
+      "sequence": 547,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 295,
+        "line_end": 297,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L295-L297"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-003",
+      "sequence": 548,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 291,
+        "line_end": 293,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L291-L293"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-004",
+      "sequence": 549,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 287,
+        "line_end": 289,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L287-L289"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-005",
+      "sequence": 550,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 283,
+        "line_end": 285,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L283-L285"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-006",
+      "sequence": 551,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 279,
+        "line_end": 281,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L279-L281"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-007",
+      "sequence": 552,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 275,
+        "line_end": 277,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L275-L277"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-008",
+      "sequence": 553,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 271,
+        "line_end": 273,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L271-L273"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-009",
+      "sequence": 554,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 267,
+        "line_end": 269,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L267-L269"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-010",
+      "sequence": 555,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 263,
+        "line_end": 265,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L263-L265"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-011",
+      "sequence": 556,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 259,
+        "line_end": 261,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L259-L261"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-012",
+      "sequence": 557,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 255,
+        "line_end": 257,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L255-L257"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-013",
+      "sequence": 558,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 251,
+        "line_end": 253,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L251-L253"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-014",
+      "sequence": 559,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 247,
+        "line_end": 249,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L247-L249"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-015",
+      "sequence": 560,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 243,
+        "line_end": 245,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L243-L245"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-016",
+      "sequence": 561,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 239,
+        "line_end": 241,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L239-L241"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-017",
+      "sequence": 562,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 235,
+        "line_end": 237,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L235-L237"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-018",
+      "sequence": 563,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 231,
+        "line_end": 233,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L231-L233"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-019",
+      "sequence": 564,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 227,
+        "line_end": 229,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L227-L229"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-020",
+      "sequence": 565,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 223,
+        "line_end": 225,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L223-L225"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-021",
+      "sequence": 566,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 219,
+        "line_end": 221,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L219-L221"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-022",
+      "sequence": 567,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 215,
+        "line_end": 217,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L215-L217"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-023",
+      "sequence": 568,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 211,
+        "line_end": 213,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L211-L213"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-024",
+      "sequence": 569,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 207,
+        "line_end": 209,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L207-L209"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-025",
+      "sequence": 570,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 203,
+        "line_end": 205,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L203-L205"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-026",
+      "sequence": 571,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 199,
+        "line_end": 201,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L199-L201"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-027",
+      "sequence": 572,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 195,
+        "line_end": 197,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L195-L197"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-028",
+      "sequence": 573,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 191,
+        "line_end": 193,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L191-L193"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-029",
+      "sequence": 574,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 187,
+        "line_end": 189,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L187-L189"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-030",
+      "sequence": 575,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 183,
+        "line_end": 185,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L183-L185"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-031",
+      "sequence": 576,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 179,
+        "line_end": 181,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L179-L181"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-032",
+      "sequence": 577,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 175,
+        "line_end": 177,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L175-L177"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-033",
+      "sequence": 578,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 171,
+        "line_end": 173,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L171-L173"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-034",
+      "sequence": 579,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 167,
+        "line_end": 169,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L167-L169"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-035",
+      "sequence": 580,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 163,
+        "line_end": 165,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L163-L165"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-036",
+      "sequence": 581,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 159,
+        "line_end": 161,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L159-L161"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-037",
+      "sequence": 582,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 155,
+        "line_end": 157,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L155-L157"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-038",
+      "sequence": 583,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 151,
+        "line_end": 153,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L151-L153"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-039",
+      "sequence": 584,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 147,
+        "line_end": 149,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L147-L149"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-040",
+      "sequence": 585,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 143,
+        "line_end": 145,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L143-L145"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-041",
+      "sequence": 586,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 139,
+        "line_end": 141,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L139-L141"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-042",
+      "sequence": 587,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 135,
+        "line_end": 137,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L135-L137"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-043",
+      "sequence": 588,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 131,
+        "line_end": 133,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L131-L133"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-044",
+      "sequence": 589,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 127,
+        "line_end": 129,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L127-L129"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-045",
+      "sequence": 590,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 123,
+        "line_end": 125,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L123-L125"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-046",
+      "sequence": 591,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 119,
+        "line_end": 121,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L119-L121"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-047",
+      "sequence": 592,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 115,
+        "line_end": 117,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L115-L117"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-048",
+      "sequence": 593,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 111,
+        "line_end": 113,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L111-L113"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-049",
+      "sequence": 594,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 107,
+        "line_end": 109,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L107-L109"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-050",
+      "sequence": 595,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 103,
+        "line_end": 105,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L103-L105"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-051",
+      "sequence": 596,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 99,
+        "line_end": 101,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L99-L101"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-052",
+      "sequence": 597,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 95,
+        "line_end": 97,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L95-L97"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-053",
+      "sequence": 598,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 91,
+        "line_end": 93,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L91-L93"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-054",
+      "sequence": 599,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 87,
+        "line_end": 89,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L87-L89"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-055",
+      "sequence": 600,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 83,
+        "line_end": 85,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L83-L85"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-056",
+      "sequence": 601,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 79,
+        "line_end": 81,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L79-L81"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-057",
+      "sequence": 602,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 75,
+        "line_end": 77,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L75-L77"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-058",
+      "sequence": 603,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 71,
+        "line_end": 73,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L71-L73"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-059",
+      "sequence": 604,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 67,
+        "line_end": 69,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L67-L69"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-060",
+      "sequence": 605,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 63,
+        "line_end": 65,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L63-L65"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-061",
+      "sequence": 606,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 59,
+        "line_end": 61,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L59-L61"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-062",
+      "sequence": 607,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 55,
+        "line_end": 57,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L55-L57"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-063",
+      "sequence": 608,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 51,
+        "line_end": 53,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L51-L53"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-064",
+      "sequence": 609,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 47,
+        "line_end": 49,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L47-L49"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-065",
+      "sequence": 610,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 43,
+        "line_end": 45,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L43-L45"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-066",
+      "sequence": 611,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 39,
+        "line_end": 41,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L39-L41"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-067",
+      "sequence": 612,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 35,
+        "line_end": 37,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L35-L37"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-068",
+      "sequence": 613,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 31,
+        "line_end": 33,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L31-L33"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-069",
+      "sequence": 614,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 27,
+        "line_end": 29,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L27-L29"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-070",
+      "sequence": 615,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 23,
+        "line_end": 25,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L23-L25"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-071",
+      "sequence": 616,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 19,
+        "line_end": 21,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L19-L21"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-072",
+      "sequence": 617,
+      "author": "A1",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 15,
+        "line_end": 17,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L15-L17"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-073",
+      "sequence": 618,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 11,
+        "line_end": 13,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L11-L13"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-074",
+      "sequence": 619,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 7,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L7-L9"
+      },
+      "first_recorded_utc": null
+    },
+    {
+      "id": "A1-TL-20261212-075",
+      "sequence": 620,
+      "author": "A2",
+      "source": {
+        "path": "docs/PROJECT_HANDOFF.md",
+        "commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
+        "blob_sha": "c1d1bbc0bd163790e9c8a245aa5a5165c95e8063",
+        "line_start": 3,
+        "line_end": 5,
+        "url": "https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L3-L5"
+      },
+      "first_recorded_utc": null
+    }
+  ],
+  "new_records": [
+    {
+      "id": "A1-TL-20261212-076",
+      "title": "P2首次P1反馈登记与V8证据目录限定审查",
+      "status": "LIMITED_ACCEPTANCE_BLOCKED_INPUT_SECURITY_ADMISSION",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 7,
+        "line_end": 11,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L7-L11"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-077",
+      "title": "P3后续资源终态及释放ACK反馈实收与限定转交",
+      "status": "LIMITED_ACCEPTANCE_TRANSFER_RECOMMENDED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 13,
+        "line_end": 17,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L13-L17"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-078",
+      "title": "P4关键依赖供给兼容性限定复审与索引覆盖缺口",
+      "status": "LIMITED_ACCEPTANCE_OPEN",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 19,
+        "line_end": 23,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L19-L23"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-079",
+      "title": "P2第四项反馈实际到达及安全准入继续阻塞",
+      "status": "TRANSPORT_CONFIRMED_ADMISSION_BLOCKED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 25,
+        "line_end": 29,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L25-L29"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-080",
+      "title": "R03集中解阻与联合合同收敛三窗任务包生成及调度",
+      "status": "PREPARED_THEN_RECEIPT_REPORTED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 31,
+        "line_end": 35,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L31-L35"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-081",
+      "title": "三窗启动预算与权威缺口弹窗裁决",
+      "status": "STATIC_A_ALLOWED_DYNAMIC_BLOCKED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 37,
+        "line_end": 41,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L37-L41"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-082",
+      "title": "远端总账查询分支身份差异纠偏",
+      "status": "SOURCE_REF_CLARIFIED_RECEIVER_RECHECK_REQUIRED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 43,
+        "line_end": 47,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L43-L47"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-083",
+      "title": "V8与D07候选源码身份差异裁决",
+      "status": "STATIC_PROPOSAL_ONLY",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 49,
+        "line_end": 53,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L49-L53"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-084",
+      "title": "V8 schema组装风险、六项验收设计来源及后续纠偏",
+      "status": "BLOCKED_STATIC_RISK_NOT_CONFIRMED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 55,
+        "line_end": 59,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L55-L59"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-085",
+      "title": "P1联合收敛综合V001实收、静态接受及H01/H02供给批准",
+      "status": "LIMITED_ACCEPTANCE_H01_H02_PENDING",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 61,
+        "line_end": 65,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L61-L65"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-086",
+      "title": "P2包外回执错误与G08独立Reviewer缺口",
+      "status": "CORRECTION_REQUIRED_BLOCKED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 67,
+        "line_end": 71,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L67-L71"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-087",
+      "title": "H01/H02原准入失败、两条排查及仅观测修复授权",
+      "status": "BLOCKED_ROOT_CAUSE_UNKNOWN",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 73,
+        "line_end": 77,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L73-L77"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-088",
+      "title": "P4专项综合归档运输弹窗与A2后到接收关联",
+      "status": "A2_RECEIPT_RECORDED_SEPARATELY",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 79,
+        "line_end": 83,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L79-L83"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-089",
+      "title": "PowerShell独立核验长时阻塞及保全终止裁决",
+      "status": "TERMINATION_RECOMMENDED_NOT_OBSERVED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 85,
+        "line_end": 89,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L85-L89"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-090",
+      "title": "OBSERVATION_REPAIR_V001实收限定接受与辅助专项结束",
+      "status": "LIMITED_STATIC_ACCEPTANCE_H01_H02_BLOCKED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 91,
+        "line_end": 95,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L91-L95"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-091",
+      "title": "P2与管理端双向通信阶段建议",
+      "status": "PROPOSAL_NOT_AUTHORIZED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 97,
+        "line_end": 101,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L97-L101"
+      }
+    },
+    {
+      "id": "A1-TL-20261212-092",
+      "title": "总账暂停写入原因、自审及本次完整性恢复授权",
+      "status": "RECONCILIATION_PREPARED",
+      "source": {
+        "path": "docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md",
+        "commit": null,
+        "blob_sha": "190298d95608afd8202ecf044f4a3ffb1b28f8bf",
+        "line_start": 103,
+        "line_end": 107,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L103-L107"
+      }
+    }
+  ],
+  "counts": {
+    "total": 637,
+    "dated": 600,
+    "undated": 37,
+    "legacy_sections": 131,
+    "legacy_change_log_rows": 8,
+    "legacy_explicit_body_events": 15,
+    "a2_existing": 54,
+    "new_management_events": 1,
+    "registration_known": 408,
+    "registration_unknown": 229,
+    "a1_increment": 298,
+    "document_maintenance_commit_records": 96,
+    "legacy_topic_row_references": 24,
+    "legacy_additional_dated_details": 6,
+    "management_coverage_audits": 1,
+    "a2_post_timeline_increment": 38,
+    "recovered_handoff_sections": 75,
+    "recovered_handoff_A1": 32,
+    "recovered_handoff_A2": 43,
+    "a1_recovered_current_management_records": 17
+  },
+  "preflight": {
+    "old_records_unchanged": 545,
+    "old_main_suffix_preserved": true,
+    "global_unique_set_equal": true,
+    "latest_known_plus_recovered_unique_set_equal": true,
+    "source_lines_bound": true,
+    "formal_credit_delta": 0,
+    "prior_recall_scope": "one-time A1 recall; not exhaustive; mixed returned A2 authors corrected from remote",
+    "historical_commit_individual_recheck": "not completed due tool limit; fixed current HEAD source anchors used",
+    "product_execution": false
+  },
+  "gates": {
+    "G0": "HOLD",
+    "H07": "SECURITY_STOP",
+    "BUILD": "STOP",
+    "READY_FOR_P2": false,
+    "formal_global": "0/78",
+    "credential_closed": false
+  }
+}

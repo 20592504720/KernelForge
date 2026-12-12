@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 545 条来源索引记录（508 条有事件日期或原章节日期、37 条日期不确定）。原544条及原字段保留，本次A1增量1条。来源索引可能交叠，不等于独立研发事件数量或验收信用。
+共 637 条来源索引记录（600 条有事件或章节日期、37 条日期不确定）。保留原545条记录字段；补75条已存在主账的历史章节索引（A1 32、A2 43），新增本会话17条管理记录。索引不等于独立工程事件或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -35,6 +35,8 @@ A2本次授权补录 2026-12-07T12:23:45Z：[P1原冻结ZIP再次交付与新汇
 
 A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER_SELF_AUDIT_AND_BACKFILL_ZH.md) · [最新证据状态](../a2/20261207/LATEST_STATE.json)。旧67条仅增补字段及固定来源，原时间精度不变；A1原记录未改。
 
+
+本次A1恢复 2026-12-12T08:37:42Z：[原件来源及补录记录](../a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md)。历史章节日期仅为来源日期；首次登记未知不补造，原作者保留。
 
 ## 2026-11-20
 
@@ -656,6 +658,25 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-10（DATE） | A1 · P3 | [A1-TL-20261210-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P3_STATIC_CONTINUATION_V002_POINTER_REVIEW_ZH.md#L5-L9) P3 FM-15修订及双流容量终态设计恢复入口限定复审 | 2026-12-10T07:55:09.519Z |
 | 2026-12-10（DATE） | A1 · P4 | [A1-TL-20261210-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P4_FIXTURE_SCOPE_CONTINUATION_REVIEW_ZH.md#L5-L9) P4前置结果归属修复及限定变异复验材料实物审查 | 2026-12-10T10:30:14.742Z |
 | 2026-12-10（DATE） | A1 · P2 | [A1-TL-20261210-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261210/P2_REQUIRED_19_ORIGINALS_ARTIFACT_REVIEW_ZH.md#L5-L9) P2十九原件实物复审及03至05限定收件闭环 | 2026-12-10T10:36:28.937Z |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-001](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L299-L301) P1合并交付重传及限定接收 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-002](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L295-L297) P3外部依赖V003合并协调弹窗 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-003](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L291-L293) P4 FIXTURE-01～03合同复核进展报告 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-004](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L287-L289) P3向P4最小设计输入精确范围协调建议 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-005](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L283-L285) P0向P3外部依赖协助准备进展 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-006](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L279-L281) P2外部三项权威原件阻塞裁决收件复核 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-007](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L275-L277) R03外部依赖主动解阻方案与责任分配 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-008](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L271-L273) P4向P3兼容性协助包实物复审与限定交付 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-009](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L267-L269) P4→P3协助交付完成及浏览器入口乱码事件 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-010](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L263-L265) P2六项定向解阻实施方案 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-011](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L259-L261) R03定向解阻项目负责人有限授权及分工 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-012](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L255-L257) P4→P3同名25成员协助包报告及版本差异登记 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-013](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L251-L253) P4→P3后续25成员协助包实物对账及限定复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-014](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L247-L249) P4第三轮下一阶段定向续接及质量复审安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-015](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L243-L245) 云电脑OpenCode扩展配置截图基线 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-016](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L239-L241) OpenCode扩展兼容性筛选及任务技能字段批准 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-017](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L235-L237) P0→P3外部依赖协助包实收及限定静态接收 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-018](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L231-L233) P0第三轮主线续接及定向解阻协助安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-10（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-019](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L227-L229) P1→P3依赖协助包实收及源码整改证据限定复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
 | 2026-12-10（DATE） | A2 · P4 | [A2-TL-20261210-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P4_D07_REJECTION_RECONCILIATION_REPORTED_ZH.md#L5-L9) P4 D07-REJ-P4-01～05对账补证报告及限定接收 | 2026-12-10T01:38:21.410Z |
 | 2026-12-10（DATE） | A2 · P3 | [A2-TL-20261210-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_PROVENANCE_EXTERNAL_RECEIPTS_REPORTED_ZH.md#L5-L9) P3最小请求来源V001包外事件及回执补证报告 | 2026-12-10T01:38:21.410Z |
 | 2026-12-10（DATE） | A2 · P3 | [A2-TL-20261210-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_D07_REJECTION_TRACE_SUPPLEMENT_REPORTED_ZH.md#L5-L9) P3 D07-REJ-P3-01限定追溯补证及路径勘误 | 2026-12-10T01:38:21.410Z |
@@ -665,6 +686,89 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-10（DATE） | A2 · P3 | [A2-TL-20261210-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P3_MINIMUM_REQUEST_FINAL_EVENTS_PARTIAL_INTAKE_REVIEW_ZH.md#L5-L9) P3最小请求V001事件、恢复索引及Owner映射实物复审 | 2026-12-10T07:02:52.610Z |
 | 2026-12-10（DATE） | A2 · P1 | [A2-TL-20261210-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P1_D07_SUPPLEMENT_AND_SOURCE_REMEDIATION_REPORTED_ZH.md#L5-L9) P1 D07四项补证及源码整改增量封包报告 | 2026-12-10T07:07:48.867Z |
 | 2026-12-10（DATE） | A2 · P0 | [A2-TL-20261210-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261210/P0_D07_PROVENANCE_CORRECTION_ARTIFACT_REVIEW_ZH.md#L5-L9) P0 D07增量勘误实物复审及执行偏差处置 | 2026-12-10T07:11:55.771Z |
+
+## 2026-12-11
+
+| 事件时间 | 来源 / 角色 | 记录 | 登记UTC |
+|---|---|---|---|
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-020](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L223-L225) P0→P3实际静态接收回执与P3→P4待转交设计包 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-021](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L219-L221) P2定向解阻只读复核实收与下一步精确绑定 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-022](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L215-L217) P0主线续接只读证据矩阵报告及接收状态对账 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-023](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L211-L213) P1第三轮宿主连续性续接及定向解阻协助安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-024](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L207-L209) P3→P4接收及P4-NEXT-05范围化静态审查阶段报告 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-025](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L203-L205) P3当前资源需求与P1本地接收及四窗静态对账实物复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-026](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L199-L201) P2源码身份补充实收及expected与sink静态问题复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-027](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L195-L197) P1六项源码整改静态复核及14项任务阶段进展 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-028](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L191-L193) P0遗留义务细化及增量读回五实物复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-029](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L187-L189) P3第三轮组件整改及执行准入准备续接安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-030](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L183-L185) 项目负责人重申五窗完整ZIP交付及A端复审闭环制度 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-031](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L179-L181) 授权附件只读解析报告及权威来源待核 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-032](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L175-L177) P4-NEXT05本地提交登记及NEXT06矩阵报告与统一ZIP交付安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-033](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L171-L173) 五窗口交付强制原生问题弹窗或外部浏览器弹窗 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-034](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L167-L169) P0 NEXT01/02两分析原件实收及限定静态复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-035](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L163-L165) P3冻结源码静态差距矩阵V001实收及候选身份协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-036](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L159-L161) P3→P2资源需求协助ZIP实收及限定转交裁决 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-037](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L155-L157) P4完整续接复审ZIP V001实收及范围缺口裁决 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-038](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L151-L153) P2完整续接复审ZIP实收及P3资源协助限定收件闭环 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-039](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L147-L149) P4→P3 NEXT05定向兼容性反馈ZIP实收及限定转交裁决 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-040](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L143-L145) P2→P3资源需求限定复审反馈ZIP实收及转交裁决 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-041](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L139-L141) P1完整续接复审ZIP V001实收及管理端回执闭环 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-042](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L135-L137) P0三项预封包拦截裁决元数据实收及管理协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-043](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L131-L133) P0安全裁决协调职责转交及检查点0004实收 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-044](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L127-L129) P3完整续接复审ZIP V001实收及P4反馈接收对账 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-045](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L123-L125) P4续接整改V002实收及范围控制、历史任务映射复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-046](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L119-L121) P1→P4六项源码整改定向复审协助ZIP实收及限定转交 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-047](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L115-L117) P3 P2/P4静态增量V001实收及九项CONF对账闭环 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-048](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L111-L113) P4→P1 V003-02六项源码专项反馈实收及四项整改安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-049](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L107-L109) P3 NEXT574活动映射及条件性安全等待回执实收 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-050](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L103-L105) P2→P4 NEXT06资源与Fence专项协助ZIP实收及限定转交 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-051](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L99-L101) P4三项预封包拦截专项元数据共享及限定复审委派 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-052](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L95-L97) P4 P0三项预封包安全拦截专项复审ZIP实收及A2限定接受 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-053](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L91-L93) P1 P4发现整改V001实收及V002隔离候选限定复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-054](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L87-L89) P4续接整改V003实收及断言语义独立对账、专项反馈协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-055](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L83-L85) P4→P2 NEXT06专项复审反馈实收及限定整改安排 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-056](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L79-L81) P4 P1隔离整改专项复审反馈实收及八项后续问题协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-057](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L75-L77) P1 P4发现整改V002实收及V003隔离候选限定复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-058](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L71-L73) P2 NEXT06发现整改V001实收及未签发候选限定复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-059](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L67-L69) P4 P1 V003定向复审反馈实收及N01/N02后续整改协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-060](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L63-L65) P4 P2 NEXT06整改候选定向复审实收及N01～04整改协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-061](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L59-L61) P1 V003定向整改V001实收及V004隔离候选限定复审 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-11（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-062](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L55-L57) P2 NEXT06整改V002实收及P1/P2联合候选复审协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+
+## 2026-12-12
+
+| 事件时间 | 来源 / 角色 | 记录 | 登记UTC |
+|---|---|---|---|
+| 2026-12-12（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-063](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L51-L53) P4 P1/P2联合候选定向复审实收及P2结算入口缺陷裁决 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-064](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L47-L49) 五来源Skill生态增量研究及现有扩展替换评估 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-065](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L43-L45) 第二轮扩展体系深度评估：状态验证、事务合同与扩展准入 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-066](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L39-L41) 第三轮扩展体系深度研究：QA、长运行Agent、跨平台与累积选型 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-067](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L35-L37) P2结算合同整改V001实收及关键依赖优先协调 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-068](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L31-L33) 第四轮扩展体系深度研究：底层工程、技术知识审计与Skill Compiler | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-069](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L27-L29) P4关键依赖优先解阻复审实收、V8建表缺陷及交付纠偏 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-070](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L23-L25) 第五轮扩展体系深度研究：技能评估、知识图谱及冲突检测 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-071](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L19-L21) P4关键依赖证据纠偏增量实收及限定接受 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A1 | [A1-TL-20261212-072](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L15-L17) P2三项静态依赖供给及V8整改四包实收 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-073](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L11-L13) 五轮扩展体系最终筛选整合及研究阶段关闭 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-074](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L7-L9) 五轮最终选型后专项冲突审查：历史九项Skill原件回溯及优先候选纠偏 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（来源章节日期，非事件时刻） | A2 | [A1-TL-20261212-075](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L3-L5) P4联合合同收敛综合V001实收及A段限定接受 | 未知（本次补索引 2026-12-12T08:37:42Z） |
+| 2026-12-12（DATE） | A1 · P2 | [A1-TL-20261212-076](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L7-L11) P2首次P1反馈登记与V8证据目录限定审查 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P3/P2 | [A1-TL-20261212-077](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L13-L17) P3后续资源终态及释放ACK反馈实收与限定转交 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P4 | [A1-TL-20261212-078](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L19-L23) P4关键依赖供给兼容性限定复审与索引覆盖缺口 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P2/P3 | [A1-TL-20261212-079](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L25-L29) P2第四项反馈实际到达及安全准入继续阻塞 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P1/P2/P4 | [A1-TL-20261212-080](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L31-L35) R03集中解阻与联合合同收敛三窗任务包生成及调度 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P1/P2/P4 | [A1-TL-20261212-081](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L37-L41) 三窗启动预算与权威缺口弹窗裁决 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P1/P4 | [A1-TL-20261212-082](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L43-L47) 远端总账查询分支身份差异纠偏 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P2 | [A1-TL-20261212-083](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L49-L53) V8与D07候选源码身份差异裁决 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P2/P4 | [A1-TL-20261212-084](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L55-L59) V8 schema组装风险、六项验收设计来源及后续纠偏 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P1 | [A1-TL-20261212-085](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L61-L65) P1联合收敛综合V001实收、静态接受及H01/H02供给批准 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P2 | [A1-TL-20261212-086](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L67-L71) P2包外回执错误与G08独立Reviewer缺口 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P1 | [A1-TL-20261212-087](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L73-L77) H01/H02原准入失败、两条排查及仅观测修复授权 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P4 | [A1-TL-20261212-088](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L79-L83) P4专项综合归档运输弹窗与A2后到接收关联 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P2 | [A1-TL-20261212-089](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L85-L89) PowerShell独立核验长时阻塞及保全终止裁决 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P1 | [A1-TL-20261212-090](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L91-L95) OBSERVATION_REPAIR_V001实收限定接受与辅助专项结束 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · P2/A1/A2 | [A1-TL-20261212-091](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L97-L101) P2与管理端双向通信阶段建议 | 2026-12-12T08:37:42Z |
+| 2026-12-12（DATE） | A1 · A1/A2 | [A1-TL-20261212-092](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L103-L107) 总账暂停写入原因、自审及本次完整性恢复授权 | 2026-12-12T08:37:42Z |
 
 ## 日期未确定的历史索引
 
