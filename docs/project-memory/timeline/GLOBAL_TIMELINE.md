@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 642 条来源索引记录（605 条有事件或章节日期、37 条日期不确定）。本次A2新增2条管理索引（1条报告级后到状态、1条自审与授权），原637条完整保留。保留原545条记录字段；补75条已存在主账的历史章节索引（A1 32、A2 43），新增本会话17条管理记录。索引不等于独立工程事件或验收信用。
+共 643 条来源索引记录（606 条有事件或章节日期、37 条日期不确定）。本次A2新增2条管理索引（1条报告级后到状态、1条自审与授权），原637条完整保留。保留原545条记录字段；补75条已存在主账的历史章节索引（A1 32、A2 43），新增本会话17条管理记录。索引不等于独立工程事件或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -775,6 +775,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-12（DATE） | A2 · ALL | [A2-TL-20261212-003](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_FIVE_WINDOW_WAITING_AND_RESUME_PROPOSAL_ZH.md#L5-L9) 五窗等待状态用户报告及R03定向续接建议 | 2026-12-12T09:34:32.188Z |
 | 2026-12-12（DATE） | A2 · P2/P1 | [A2-TL-20261212-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P2_P1_SCOPED_RESUME_TASKPACK_ISSUANCE_ZH.md#L5-L9) R03 P2/P1定向续接任务包生成与独立发行核验 | 2026-12-12T09:56:32.868Z |
 | 2026-12-12（DATE） | A2 · P1 | [A2-TL-20261212-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_RESUME_INTAKE_FAILURE_ZH.md#L5-L9) P1定向续接新附件准入失败及保持阻塞建议 | 2026-12-12T10:03:43.768Z |
+| 2026-12-12（DATE） | A2 · ALL/P1 | [A2-TL-20261212-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_R09_ACTIVE_UNBLOCK_AND_ZIP_DELIVERY_ZH.md#L5-L9) P1 R09主动解阻及五窗统一完整ZIP交付强制规范 | 2026-12-12T10:09:06.881Z |
 
 ## 日期未确定的历史索引
 
