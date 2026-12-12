@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-12T09:05:41Z",
+  "generated_utc": "2026-12-12T09:34:32.188Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 639,
-    "dated": 602,
+    "total": 640,
+    "dated": 603,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 410,
+    "registration_known": 411,
     "registration_unknown": 229,
     "a1_increment": 298,
     "document_maintenance_commit_records": 96,
@@ -34,7 +34,8 @@
     "recovered_handoff_A1": 32,
     "recovered_handoff_A2": 43,
     "a1_recovered_current_management_records": 17,
-    "a2_recovered_current_management_records": 2
+    "a2_recovered_current_management_records": 2,
+    "a2_current_management_advice": 1
   },
   "source_manifest": [
     {
@@ -627,6 +628,14 @@
       "base_commit": "7ec79e33b3cb562504d1cab40131494e0018b7b7",
       "source": "A2",
       "scope": "本次单次历史回溯、报告级增量与用户授权"
+    },
+    {
+      "path": "docs/project-memory/a2/20261212/R03_FIVE_WINDOW_WAITING_AND_RESUME_PROPOSAL_ZH.md",
+      "commit": null,
+      "blob_sha": "8071c65dff4a393a38e7640054fbe0f94597ab7a",
+      "base_commit": "77d492bda79bb69928d352d37305b410f11d9f37",
+      "source": "A2",
+      "scope": "用户报告与定向续接建议"
     }
   ],
   "dated_records": [
@@ -25171,6 +25180,50 @@
       "supersedes": null,
       "change_reason": "用户单次授权的A2历史回溯及限定对账；保留原记录",
       "duplicate_policy": "仅登记后到报告与管理决定，不增加正式信用"
+    },
+    {
+      "id": "A2-TL-20261212-003",
+      "role": "ALL/A2",
+      "title": "五窗等待状态用户报告及R03定向续接建议",
+      "status": "USER_REPORTED_WAITING_PROPOSAL_NOT_DISPATCHED",
+      "source_kind": "CURRENT_USER_REPORT_AND_REMOTE_LEDGER_REVIEW",
+      "result_summary": "用户报告五个执行窗口目前均等待任务，属用户报告非实时独立遥测。A2仅按远端639条基线研判：优先准备P2定向续接任务包（V8 fresh/upgrade静态风险、6设计原件、缺失索引与义务来源、G08及中断核验的恢复方案，不重启）；P1可并行准备条件式H01/H02最小供给解阻包，但须管理协调安全准入和受控诊断权限，原辅助修复已结束，不重复修工具。P0/P3条件等待；如617既有P2→P0/P3静态合同尚未传送，先由用户按原裁决转现有包，独立安全准入后仅恢复对应Sink/Fence及资源终态/owned-tree/UNKNOWN静态对账；P4条件等待新合法输入，A段6/6限定实收，不启动V004，收到P1/P2合法增量再限定复审。",
+      "remaining_issues": "P2三权威0/3，P0三拦截Owner裁决、P1 H01/H02根因、P3候选及合同权威、P4 B段和G08未闭。不得将准备任务包解释为派发或运行；无新测试、SQLite、迁移、Provider、租约、生产、重扫拒件、重包历史、构建或解除H07；不启动R04，不重置预算/轮次，正式0/78，G0 HOLD、H07 SECURITY_STOP、READY_FOR_P2=false、BUILD STOP、credential_closed=false。用户尚未确认建议；所有新任务包均未生成、未发放。",
+      "record_source": "A2",
+      "record_type": "CURRENT_MANAGEMENT_ADVICE",
+      "event_date_text": "2026-12-12",
+      "event_start_date": "2026-12-12",
+      "event_end_date": "2026-12-12",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REPORT_DATE",
+      "recorded_utc": "2026-12-12T09:34:32.188Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-12T09:34:32.188Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261212/R03_FIVE_WINDOW_WAITING_AND_RESUME_PROPOSAL_ZH.md",
+        "commit": null,
+        "blob_sha": "8071c65dff4a393a38e7640054fbe0f94597ab7a",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_FIVE_WINDOW_WAITING_AND_RESUME_PROPOSAL_ZH.md#L5-L9"
+      },
+      "task_ids": [],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261212-072",
+        "A1-TL-20261212-075",
+        "A1-TL-20261212-080",
+        "A1-TL-20261212-085",
+        "A1-TL-20261212-086",
+        "A1-TL-20261212-090",
+        "A2-TL-20261212-001"
+      ],
+      "supersedes": null,
+      "change_reason": "用户报告五窗口等待并请求后续调度研判；建议非新授权",
+      "duplicate_policy": "仅用户状态报告与本次研判，不增加验收信用"
     }
   ],
   "undated_records": [
@@ -26468,6 +26521,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261212-003",
     "A2-TL-20261212-002",
     "A2-TL-20261212-001",
     "A1-TL-20261212-076",
