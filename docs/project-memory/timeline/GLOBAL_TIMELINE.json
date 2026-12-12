@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-12T08:37:42Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-12T09:05:41Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 637,
-    "dated": 600,
+    "total": 639,
+    "dated": 602,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 408,
+    "registration_known": 410,
     "registration_unknown": 229,
     "a1_increment": 298,
     "document_maintenance_commit_records": 96,
@@ -33,7 +33,8 @@
     "recovered_handoff_sections": 75,
     "recovered_handoff_A1": 32,
     "recovered_handoff_A2": 43,
-    "a1_recovered_current_management_records": 17
+    "a1_recovered_current_management_records": 17,
+    "a2_recovered_current_management_records": 2
   },
   "source_manifest": [
     {
@@ -618,6 +619,14 @@
       "base_commit": "11aec6442f7fe654bbaad00a73ab6105b02778a3",
       "source": "A1",
       "scope": "本会话未同步实质记录及总账自审"
+    },
+    {
+      "path": "docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md",
+      "commit": null,
+      "blob_sha": "b3a674da1749a44ba31d1e42f5d0db1993f40665",
+      "base_commit": "7ec79e33b3cb562504d1cab40131494e0018b7b7",
+      "source": "A2",
+      "scope": "本次单次历史回溯、报告级增量与用户授权"
     }
   ],
   "dated_records": [
@@ -25077,6 +25086,91 @@
       "supersedes": null,
       "change_reason": "本次用户授权补录当前会话未同步管理事实",
       "duplicate_policy": "只记管理事实，不增加正式信用；原件及历史裁决保持。"
+    },
+    {
+      "id": "A2-TL-20261212-001",
+      "role": "P2/A2",
+      "title": "P2独立核验中断后的现场保全及定向终止后到报告",
+      "status": "FAILED_INTERRUPTED_REPORTED_ROOT_CAUSE_UNKNOWN",
+      "source_kind": "HISTORICAL_A2_CONTEXT_EXECUTION_REPORT_EXCERPT",
+      "result_summary": "A2过往会话可见的执行端汇报摘录称已完成现场保全及定向终止、未启动新核验：PID12580、18448、4600及同树1988均退出，无PID复用；父进程14988未终止；连续5秒采样无CPU/I/O/解压进展，部分解压15文件/44752B；冻结ZIP49026B，SHA256 8447a4df3f794cb7b305482953a83c641cd4c70ea90144f3ea593d59d2b，报告称未修改。此为A1第634条终止建议后的作者报告增量，不重复旧建议或将报告升级为独立现场核验。",
+      "remaining_issues": "根因UNKNOWN；原始进程采样、退出回执、冻结ZIP实物及完整核验回执未在本次重取或独立复验；保持FAILED_INTERRUPTED（报告级），不得认PASS、重启、重新解压或执行产品。准确事件时刻未知；按2026-12-12后到对账日登记，不反推执行时间。",
+      "record_source": "A2",
+      "record_type": "RECOVERED_CURRENT_CONVERSATION_MANAGEMENT_RECORD",
+      "event_date_text": "2026-12-12（对账登记日）",
+      "event_start_date": "2026-12-12",
+      "event_end_date": "2026-12-12",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "RECONCILIATION_DATE_NOT_ORIGINAL_EXECUTION_TIME",
+      "recorded_utc": "2026-12-12T09:05:41Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-12T09:05:41Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "b3a674da1749a44ba31d1e42f5d0db1993f40665",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md#L5-L9"
+      },
+      "task_ids": [
+        "R03-P2-Q-P2-12-003"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261212-089"
+      ],
+      "supersedes": null,
+      "change_reason": "用户单次授权的A2历史回溯及限定对账；保留原记录",
+      "duplicate_policy": "仅登记后到报告与管理决定，不增加正式信用"
+    },
+    {
+      "id": "A2-TL-20261212-002",
+      "role": "A2/A1",
+      "title": "A2单次历史回溯、共享总账完整性自审及恢复仅总账规则",
+      "status": "LIMITED_RECONCILIATION_HISTORY_AUTHORIZATION_CONSUMED",
+      "source_kind": "CURRENT_USER_AUTHORIZATION_AND_REMOTE_RECONCILIATION",
+      "result_summary": "用户2026-12-12 17:02北京时间明确授权本次A2总账整理与同步、仅一次历史回溯，现已消费一次。固定远端HEAD 7ec79e33b3cb562504d1cab40131494e0018b7b7已见A1完成75条缺失时间轴索引（A1 32/A2 43）及17条新管理记录：总账637、JSON600+37、全局637唯一ID、最近登记408与补索引75共483唯一ID；43条虽用A1恢复索引ID，record_source仍A2，保留不重编。旧缺口546～620不重复写；共同事实已由A1记录亦不重复认领。新增一条后到作者报告及本管理自审；其余疑似来源仅登记未核线索、无新信用。任务结束后A2只读取共享远端总账恢复上下文，禁止主动调用ChatGPT历史会话，除非用户重新明确授权；持续总账自主同步权限不变，A1写入优先。",
+      "remaining_issues": "检索是有限摘要而非历史全集，返回混合A1/文件摘要已排除作为A2独立事件，不能证明无遗漏。未获得完整历史原件/摘要的线索保留待合法原件核对。无法实时观察A1会话；已见上次A1恢复提交，发布前复核HEAD并使用非强制expected_sha，若并发变更停止。无新增研发、运行、测试、归档采用、资源、预算、轮次或正式信用。",
+      "record_source": "A2",
+      "record_type": "RECOVERED_CURRENT_CONVERSATION_MANAGEMENT_RECORD",
+      "event_date_text": "2026-12-12（对账登记日）",
+      "event_start_date": "2026-12-12",
+      "event_end_date": "2026-12-12",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "RECONCILIATION_DATE_NOT_ORIGINAL_EXECUTION_TIME",
+      "recorded_utc": "2026-12-12T09:05:41Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-12T09:05:41Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md",
+        "commit": null,
+        "blob_sha": "b3a674da1749a44ba31d1e42f5d0db1993f40665",
+        "line_start": 11,
+        "line_end": 15,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md#L11-L15"
+      },
+      "task_ids": [],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261212-092",
+        "A1-TL-20261212-075",
+        "A1-TL-20261212-025",
+        "A1-TL-20261212-032",
+        "A1-TL-20261212-052",
+        "A1-TL-20261212-053",
+        "A1-TL-20261212-085",
+        "A1-TL-20261212-090"
+      ],
+      "supersedes": null,
+      "change_reason": "用户单次授权的A2历史回溯及限定对账；保留原记录",
+      "duplicate_policy": "仅登记后到报告与管理决定，不增加正式信用"
     }
   ],
   "undated_records": [
@@ -26374,6 +26468,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261212-002",
+    "A2-TL-20261212-001",
     "A1-TL-20261212-076",
     "A1-TL-20261212-077",
     "A1-TL-20261212-078",
@@ -26886,5 +26982,16 @@
     "first_registration_unknown_for_historical_indexes": true,
     "source_author_preserved": true,
     "scope": "实际用户授权，仅记忆文档；不增加验收信用"
+  },
+  "a2_reconciliation_20261212": {
+    "base_commit": "7ec79e33b3cb562504d1cab40131494e0018b7b7",
+    "base_total": 637,
+    "added": 2,
+    "prior_records_unchanged": 637,
+    "recovered_existing_a2_indexes": 43,
+    "history_calls": 1,
+    "history_scope": "LIMITED_NON_EXHAUSTIVE",
+    "future_history_access": "DENIED_UNLESS_NEW_EXPLICIT_AUTHORIZATION",
+    "formal_credit_delta": 0
   }
 }

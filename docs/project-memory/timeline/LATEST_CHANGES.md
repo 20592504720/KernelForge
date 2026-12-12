@@ -154,7 +154,7 @@ A1于 2026-12-10T10:36:28.937Z 登记P2十九原件实物复审1条，原544条�
 
 ## 本次新增管理记录与历史索引补录（2026-12-12T08:37:42Z）
 
-已知首次登记时间 408 条；未知 229 条。以下75条为已存在主账的历史索引补录，索引时间不等于历史首次登记；按主账原登记序号逆序展示，原作者保留。
+截至本次A2更新，已知首次登记时间 410 条；未知 229 条。以下75条为已存在主账的历史索引补录，索引时间不等于历史首次登记；按主账原登记序号逆序展示，原作者保留。
 
 | 本次索引UTC | 首次登记UTC | 原作者 | 来源索引 |
 |---|---|---|---|
@@ -234,10 +234,16 @@ A1于 2026-12-10T10:36:28.937Z 登记P2十九原件实物复审1条，原544条�
 | 2026-12-12T08:37:42Z | 未知 | A2 | [A1-TL-20261212-002](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L295-L297) 第547条 P3外部依赖V003合并协调弹窗 |
 | 2026-12-12T08:37:42Z | 未知 | A2 | [A1-TL-20261212-001](https://github.com/20592504720/KernelForge/blob/11aec6442f7fe654bbaad00a73ab6105b02778a3/docs/PROJECT_HANDOFF.md#L299-L301) 第546条 P1合并交付重传及限定接收 |
 
+## A2本次增量（2026-12-12T09:05:41Z）
+
+原637条保留，新增2条；仅一次历史回溯，完成后只调用远端总账。
+
 ## 已知首次登记时间的记录
 
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-12T09:05:41Z | 无单独修订证据 | A2 | [A2-TL-20261212-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md#L11-L15) A2单次历史回溯、共享总账完整性自审及恢复仅总账规则 |
+| 2026-12-12T09:05:41Z | 无单独修订证据 | A2 | [A2-TL-20261212-001](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_A2_LEDGER_RECONCILIATION_ZH.md#L5-L9) P2独立核验中断后的现场保全及定向终止后到报告 |
 | 2026-12-12T08:37:42Z | 无单独修订证据 | A1 | [A1-TL-20261212-076](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L7-L11) P2首次P1反馈登记与V8证据目录限定审查 |
 | 2026-12-12T08:37:42Z | 无单独修订证据 | A1 | [A1-TL-20261212-077](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L13-L17) P3后续资源终态及释放ACK反馈实收与限定转交 |
 | 2026-12-12T08:37:42Z | 无单独修订证据 | A1 | [A1-TL-20261212-078](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261212/R03_LEDGER_RECOVERY_AND_PENDING_A1_DECISIONS_ZH.md#L19-L23) P4关键依赖供给兼容性限定复审与索引覆盖缺口 |
