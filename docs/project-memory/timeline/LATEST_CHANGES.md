@@ -154,7 +154,7 @@ A1于 2026-12-10T10:36:28.937Z 登记P2十九原件实物复审1条，原544条�
 
 ## 本次新增管理记录与历史索引补录（2026-12-12T08:37:42Z）
 
-截至本次A2更新，已知首次登记时间 414 条；未知 229 条。以下75条为已存在主账的历史索引补录，索引时间不等于历史首次登记；按主账原登记序号逆序展示，原作者保留。
+截至本次A2更新，已知首次登记时间 415 条；未知 229 条。以下75条为已存在主账的历史索引补录，索引时间不等于历史首次登记；按主账原登记序号逆序展示，原作者保留。
 
 | 本次索引UTC | 首次登记UTC | 原作者 | 来源索引 |
 |---|---|---|---|
@@ -242,6 +242,7 @@ A1于 2026-12-10T10:36:28.937Z 登记P2十九原件实物复审1条，原544条�
 
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-12T10:16:46.261Z | 无单独修订证据 | A2 | [A2-TL-20261212-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_R09_EVIDENCE_RECEIPT_AND_MANAGEMENT_REVIEW_ZH.md#L5-L9) P1 R09五份诊断JSON实收与主动解阻限定审查 |
 | 2026-12-12T10:09:06.881Z | 无单独修订证据 | A2 | [A2-TL-20261212-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_R09_ACTIVE_UNBLOCK_AND_ZIP_DELIVERY_ZH.md#L5-L9) P1 R09主动解阻及五窗统一完整ZIP交付强制规范 |
 | 2026-12-12T10:03:43.768Z | 无单独修订证据 | A2 | [A2-TL-20261212-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_RESUME_INTAKE_FAILURE_ZH.md#L5-L9) P1定向续接新附件准入失败及保持阻塞建议 |
 | 2026-12-12T09:56:32.868Z | 无单独修订证据 | A2 | [A2-TL-20261212-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P2_P1_SCOPED_RESUME_TASKPACK_ISSUANCE_ZH.md#L5-L9) R03 P2/P1定向续接任务包生成与独立发行核验 |
