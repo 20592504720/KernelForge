@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-12T09:56:32.868Z",
+  "generated_utc": "2026-12-12T10:03:43.768Z",
   "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 641,
-    "dated": 604,
+    "total": 642,
+    "dated": 605,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 412,
+    "registration_known": 413,
     "registration_unknown": 229,
     "a1_increment": 298,
     "document_maintenance_commit_records": 96,
@@ -35,7 +35,7 @@
     "recovered_handoff_A2": 43,
     "a1_recovered_current_management_records": 17,
     "a2_recovered_current_management_records": 2,
-    "a2_current_management_advice": 1,
+    "a2_current_management_advice": 2,
     "a2_current_taskpack_issuance": 1
   },
   "source_manifest": [
@@ -645,6 +645,14 @@
       "base_commit": "115f22c315725c28a99ab3ee9d603cea32c6fa9a",
       "source": "A2",
       "scope": "用户批准及两包发行独立验证"
+    },
+    {
+      "path": "docs/project-memory/a2/20261212/R03_P1_RESUME_INTAKE_FAILURE_ZH.md",
+      "commit": null,
+      "blob_sha": "12038ca01d560cb8073b16f41f641c66c8978324",
+      "base_commit": "104119d66817c1cce379eb94ef6e0c6d8166fa43",
+      "source": "A2",
+      "scope": "P1新附件失败截图与管理建议"
     }
   ],
   "dated_records": [
@@ -25276,6 +25284,49 @@
       "supersedes": null,
       "change_reason": "用户批准两份定向续接任务包及完整交付、人工弹窗要求；记录实际发行与独立校验",
       "duplicate_policy": "仅新增任务包发行及用户决定，原任务不重置，不增加验收信用"
+    },
+    {
+      "id": "A2-TL-20261212-005",
+      "role": "P1/A2",
+      "title": "P1定向续接新附件准入失败及保持阻塞建议",
+      "status": "R09_ADMISSION_FAILED_ROOT_CAUSE_UNKNOWN_OPTION1_RECOMMENDED",
+      "source_kind": "CURRENT_USER_SCREENSHOT_AND_REMOTE_LEDGER_REVIEW",
+      "result_summary": "用户上传P1/W02实际弹窗截图，R03-P1-Q-RESUME-INTAKE-001：KF-R03-A2-TO-W02-P1-SCOPED-RESUME-V001-20261212.zip目录元数据检查通过、报告41文本成员；首次独立准入在R09_UNTRUSTED_PAYLOAD_GUARD阶段返回R09_NEW_ATTACHMENT_ADMISSION_FAILED，根因UNKNOWN，无法区分扫描拒绝、编码或结构校验失败。未获准读取合同正文，未形成ADMISSION回执或解压载荷；原失败START、新固定失败记录保留，截图称已编辑FAILURE.json及NEW.json。与R03-P1-Q-SUPPLY-TECH-001旧阻塞区分，不因A2发行侧CRC/UTF8/JSON/读回通过推定接收侧准入通过。A2建议选1登记阻塞、管理协调，保全现有合法非敏感诊断元数据及已生成且允许交付的原件，暂停当前附件，不重复扫描、解压、重放、修改规则、恢复H01/H02或重启已结束辅助修复。",
+      "remaining_issues": "实际用户选择及执行端回执未见；FAILURE.json、NEW.json、原始诊断、接收侧容器摘要及安全Owner裁决未实收，具体扫描器/规则/错误根因UNKNOWN。仅建议管理协调，不授例外、不另制替代附件规避准入。P1 H01/H02 BLOCKED、G0 HOLD、H07 SECURITY_STOP、READY_FOR_P2=false、BUILD STOP、全局0/78、原预算轮次不变；P2新任务包接收/准入状态本次未证，不扩大影响至P2。",
+      "record_source": "A2",
+      "record_type": "CURRENT_MANAGEMENT_ADVICE",
+      "event_date_text": "2026-12-12",
+      "event_start_date": "2026-12-12",
+      "event_end_date": "2026-12-12",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_SCREENSHOT_DATE",
+      "recorded_utc": "2026-12-12T10:03:43.768Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-12T10:03:43.768Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261212/R03_P1_RESUME_INTAKE_FAILURE_ZH.md",
+        "commit": null,
+        "blob_sha": "12038ca01d560cb8073b16f41f641c66c8978324",
+        "line_start": 5,
+        "line_end": 9,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_RESUME_INTAKE_FAILURE_ZH.md#L5-L9"
+      },
+      "task_ids": [
+        "R03-P1-Q-RESUME-INTAKE-001",
+        "R03-P1-Q-SUPPLY-TECH-001"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A2-TL-20261212-004",
+        "A1-TL-20261212-087",
+        "A1-TL-20261212-090"
+      ],
+      "supersedes": null,
+      "change_reason": "用户提供新附件准入失败截图，记录独立阻塞及建议，非新授权",
+      "duplicate_policy": "不重复登记原H01/H02失败，不增加验收信用"
     }
   ],
   "undated_records": [
@@ -26573,6 +26624,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261212-005",
     "A2-TL-20261212-004",
     "A2-TL-20261212-003",
     "A2-TL-20261212-002",
