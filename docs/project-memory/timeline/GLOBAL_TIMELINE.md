@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 656 条来源索引记录（619 条有事件或章节日期、37 条日期不确定）。原655条来源索引均保留；新增A1-TL-20261213-009联合原件恢复及限定核验，不增加正式信用。
+共 657 条来源索引记录（620 条有事件或章节日期、37 条日期不确定）。原656条来源索引均保留；新增A1-TL-20261213-010用户批准专项分工，不增加正式信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -790,6 +790,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md) R03联合最小证据协调推进与独立诊断续接 | 2026-12-13T07:40:31.588Z |
 | 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_CODEX_MINIMUM_USE_USER_DECISION_ZH.md) 用户要求Codex最小化调用及联合诊断调度调整 | 2026-12-13T07:46:57.887Z |
 | 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_P0_P1_SIX_LEDGER_DELIVERY_PRIORITY_ZH.md) P0/P1六套台账完整性及综合ZIP交付优先安排 | 2026-12-13T07:52:10.853Z |
+| 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-010](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_JOINT_UNBLOCK_A1_A2_ROLE_ASSIGNMENT_USER_DECISION_ZH.md) R03 P0/P1联合解阻A1/A2专项分工用户批准 | 2026-12-13T13:01:33.671Z |
 | 2026-12-13（DATE） | A2 · P0 | [A2-TL-20261213-001](https://github.com/20592504720/KernelForge/blob/4673b93120cb37f35d798bb75f3cb48d80024e43/docs/project-memory/a2/20261213/P0_R03_DELIVERY_READBACK_AND_COORDINATION_0001_ZH.md#L1-L46) P0 R03六账与归档阻塞材料实收核对（既有主账记录补索引） | 2026-12-13T11:16:10Z |
 | 2026-12-13T11:35:09.875301Z（SUBSECOND） | A1 · P1 | [A1-TL-20261213-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/P1_R03_MANAGEMENT_ZIP_INTAKE_REVIEW_0001_ZH.md#L1-L40) P1 R03管理材料合并ZIP实收与A1限定复核 | 2026-12-13T11:50:46Z |
 | 2026-12-13T12:09:50Z（SUBSECOND） | A1 · P0 | [A1-TL-20261213-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/P0_R03_MANAGEMENT_RULING_REQUEST_INTAKE_REVIEW_0001_ZH.md#L1-L47) P0 R03独立管理包归档权限及原六账合同恢复裁决提请实收与A1限定复核 | 2026-12-13T12:09:50Z |
