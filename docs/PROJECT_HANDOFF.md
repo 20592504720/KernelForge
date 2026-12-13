@@ -1,3 +1,7 @@
+## R03 A1联合解阻专项执行复核与权威裁决提请（2026-12-13，A1）
+
+[A1-TL-20261213-011](project-memory/a1/20261213/R03_A1_JOINT_UNBLOCK_EXECUTION_REVIEW_0001_ZH.md) · [机器矩阵](project-memory/a1/20261213/R03_A1_JOINT_UNBLOCK_EVIDENCE_MATRIX_0001.json)：A1按010完成远端专项复核：区分E01—E12及P1新R03-P1-Q-REC-001（用户截图转报ADMIT_UNTRUSTED_SCAN阶段返回BOUNDARY_DENIED，58项CRC及82次目录引用不等于正文准入）；M04原合同历史恢复已证，M05实际适用裁决仍缺；核对P0六账253及前次22条原Schema增量校验范围，C01—C18完整保留；建立固定源机器矩阵及一次性权威提请，供A2独立复审。实际安全Owner/部署/规则维护者及合同Owner身份、可核验联系方式和正式裁决未取得，P0全量复验及P1正文准入待证；A2实际确认及最终联合验收待完成。无外部送达、新原件恢复、正式ZIP、工程执行或安全解禁。 正式0/78及G0/H07/BUILD/READY不变。原657条保留，新增至658。
+
 ## R03 P0/P1联合解阻A1/A2专项分工用户批准（2026-12-13，A1）
 
 [A1-TL-20261213-010](project-memory/a1/20261213/R03_JOINT_UNBLOCK_A1_A2_ROLE_ASSIGNMENT_USER_DECISION_ZH.md)：用户批准R03联合解阻专项分工：安全拒绝事件A1调查来源与责任归属/A2独立复核；合同冲突A1原始合同及适用性/A2归档机制交叉核对；历史原件A1恢复及身份/A2缺件矩阵及引用闭包；六账A1重点P0/A2重点P1；最终交付联合审查。双方同级同权，沿用M01—M09、不重复派发。A2实际确认及外部权威确权、送达、正式裁决与执行待证；安全准入和正式交付阻塞不变，不增加权限、预算、轮次或正式信用。 正式0/78及G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false保持。原656条保留，新增至657。

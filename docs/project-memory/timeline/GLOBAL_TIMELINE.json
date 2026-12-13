@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-13T13:01:33.671Z",
+  "generated_utc": "2026-12-13T13:12:22.156Z",
   "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 657,
-    "dated": 620,
+    "total": 658,
+    "dated": 621,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 4,
-    "registration_known": 428,
+    "registration_known": 429,
     "registration_unknown": 229,
-    "a1_increment": 308,
+    "a1_increment": 309,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -742,6 +742,22 @@
       "base_commit": "3788dabe9e2457b608c229ae747b12a43b74d251",
       "source": "A1",
       "scope": "R03 P0/P1联合解阻A1/A2专项分工用户批准"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_A1_JOINT_UNBLOCK_EXECUTION_REVIEW_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "e5d8d6ad8e9936f357cb4dcac55aec48206ff20b",
+      "base_commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "source": "A1",
+      "scope": "R03 A1联合解阻专项执行复核与权威裁决提请"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_A1_JOINT_UNBLOCK_EVIDENCE_MATRIX_0001.json",
+      "commit": null,
+      "blob_sha": "08f5320627bf334c034cecea9b62c88d25dc0187",
+      "base_commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "source": "A1",
+      "scope": "本次固定源、事件及M01—M09机器可读矩阵"
     }
   ],
   "dated_records": [
@@ -19412,6 +19428,64 @@
       "duplicate_policy": "仅记录本次分工批准，原协调任务及历史记录不重复登记，不增加正式信用。"
     },
     {
+      "id": "A1-TL-20261213-011",
+      "role": "P0/P1/A1/A2",
+      "title": "R03 A1联合解阻专项执行复核与权威裁决提请",
+      "status": "A1_REMOTE_REVIEW_COMPLETE_EXTERNAL_AUTHORITY_BLOCKED",
+      "source_kind": "FIXED_REMOTE_LEDGER_CROSSCHECK_AND_CURRENT_USER_SCREENSHOT",
+      "result_summary": "A1按010完成远端专项复核：区分E01—E12及P1新R03-P1-Q-REC-001（用户截图转报ADMIT_UNTRUSTED_SCAN阶段返回BOUNDARY_DENIED，58项CRC及82次目录引用不等于正文准入）；M04原合同历史恢复已证，M05实际适用裁决仍缺；核对P0六账253及前次22条原Schema增量校验范围，C01—C18完整保留；建立固定源机器矩阵及一次性权威提请，供A2独立复审。",
+      "remaining_issues": "实际安全Owner/部署/规则维护者及合同Owner身份、可核验联系方式和正式裁决未取得，P0全量复验及P1正文准入待证；A2实际确认及最终联合验收待完成。无外部送达、新原件恢复、正式ZIP、工程执行或安全解禁。",
+      "record_source": "A1",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "event_date_text": "2026-12-13",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_MANAGEMENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-13T13:12:22.156Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T13:12:22.156Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/R03_A1_JOINT_UNBLOCK_EXECUTION_REVIEW_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "e5d8d6ad8e9936f357cb4dcac55aec48206ff20b",
+        "line_start": 1,
+        "line_end": 43,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_A1_JOINT_UNBLOCK_EXECUTION_REVIEW_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-JOINT-ADMISSION-DIAGNOSTIC-V001",
+        "R03-P1-Q-REC-001",
+        "R03-MGMT-ZIP-0001",
+        "INV-ARCHIVE-CHECKPOINT-01",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261213-002",
+        "A1-TL-20261213-003",
+        "A1-TL-20261213-004",
+        "A1-TL-20261213-008",
+        "A1-TL-20261213-009",
+        "A1-TL-20261213-010",
+        "A2-TL-20261213-001"
+      ],
+      "supersedes": null,
+      "change_reason": "执行用户批准A1专项分工，新增事件隔离、六账及历史身份对账、权威请求状态和固定源索引。",
+      "duplicate_policy": "历史原件恢复及旧事件仅引用，不重复登记或增加正式信用；新增截图只作转报。"
+    },
+    {
       "id": "A2-TL-20261213-001",
       "role": "P0/A2",
       "title": "P0 R03六账与归档阻塞材料实收核对",
@@ -27363,6 +27437,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261213-011",
     "A1-TL-20261213-010",
     "A1-TL-20261213-009",
     "A1-TL-20261213-008",

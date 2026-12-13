@@ -1,0 +1,542 @@
+{
+  "schema": "kf.memory.a1-joint-unblock-review.v1",
+  "record_id": "A1-TL-20261213-011",
+  "baseline": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+  "recorded_utc": "2026-12-13T13:12:22.156Z",
+  "source_scope": "remote_ledger_and_current_user_provided_screenshot_only",
+  "sources": [
+    {
+      "id": "S01",
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_UNBLOCK_A1_A2_ROLE_ASSIGNMENT_USER_DECISION_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "f0630cb8a87bc68a8cb03bdf5293471c0235e929",
+      "line_count": 19,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/R03_JOINT_UNBLOCK_A1_A2_ROLE_ASSIGNMENT_USER_DECISION_ZH.md"
+    },
+    {
+      "id": "S02",
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "9bba38799609c4b24dbd7893f8b75db1638fc380",
+      "line_count": 91,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md"
+    },
+    {
+      "id": "S03",
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "5a666bf5d6c5631936c0a9e695c8c296f1a36915",
+      "line_count": 128,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md"
+    },
+    {
+      "id": "S04",
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_HISTORICAL_ORIGINALS_RECOVERY_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "c1274ddb62508160cdcf72fe3ab459ee1ae1d20f",
+      "line_count": 14,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/R03_JOINT_HISTORICAL_ORIGINALS_RECOVERY_0001_ZH.md"
+    },
+    {
+      "id": "S05",
+      "path": "docs/project-memory/a1/20261213/P0_R03_MANAGEMENT_RULING_REQUEST_INTAKE_REVIEW_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "3b69271b4ff82e8af6171537116b4fb678c56942",
+      "line_count": 46,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/P0_R03_MANAGEMENT_RULING_REQUEST_INTAKE_REVIEW_0001_ZH.md"
+    },
+    {
+      "id": "S06",
+      "path": "docs/project-memory/a2/20261213/P0_R03_DELIVERY_READBACK_AND_COORDINATION_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "fdb5acd0f16e42e519da68af06337556d18ebfd3",
+      "line_count": 45,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a2/20261213/P0_R03_DELIVERY_READBACK_AND_COORDINATION_0001_ZH.md"
+    },
+    {
+      "id": "S07",
+      "path": "docs/project-memory/a2/20261212/R03_P1_R09_DIAGNOSTIC_ACCEPTANCE_AND_OWNER_PLAN_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "da63ec25a30a27c708b07e98b97976913dd7ae5f",
+      "line_count": 9,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a2/20261212/R03_P1_R09_DIAGNOSTIC_ACCEPTANCE_AND_OWNER_PLAN_ZH.md"
+    },
+    {
+      "id": "S08",
+      "path": "docs/project-memory/a1/20261213/R03_P1_RESUME_ISSUANCE_READ_BLOCKED_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "9d9dd047c859285aa89e97ec42b3b28478b90c55",
+      "line_count": 39,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/R03_P1_RESUME_ISSUANCE_READ_BLOCKED_0001_ZH.md"
+    },
+    {
+      "id": "S09",
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md",
+      "commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
+      "blob_sha": "066889ada6757502b254928b47faee8314b46170",
+      "line_count": 27,
+      "url": "https://github.com/20592504720/KernelForge/blob/e756bcb599c028bbe2ac51ff17e3fd547debc15b/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md"
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "status": "REPORTED_ENTRY_NOT_EMITTER_PROVEN",
+      "source_ids": [
+        "S03",
+        "S06"
+      ],
+      "detail": "P0发行清单：common.scan / AUTHORIZATION；Shell报告1，无PID。",
+      "missing": "实际发出层、规则版本、原生事件ID、实际运行身份",
+      "required_role": "宿主/准入维护者"
+    },
+    {
+      "id": "E02",
+      "status": "REPORTED_ENTRY_NOT_EMITTER_PROVEN",
+      "source_ids": [
+        "S03",
+        "S06"
+      ],
+      "detail": "P0续接包：Guard.scan_zip / ENV_ASSIGNMENT；报告观察到PID，原生退出码未取得。",
+      "missing": "规则ID/版本、实际部署归属、原生事件ID",
+      "required_role": "准入维护者"
+    },
+    {
+      "id": "E03",
+      "status": "STATIC_CONFLICT_PENDING_APPLICABILITY",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "detail": "INV-ARCHIVE-CHECKPOINT-01静态合同与规则冲突；非已发生的最终ZIP扫描拒绝。",
+      "missing": "适用规则身份、生效范围、同对象正式书面裁决",
+      "required_role": "合同Owner与实际安全Owner"
+    },
+    {
+      "id": "E04",
+      "status": "HISTORICAL_CLASSIFICATION_ONLY",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "detail": "P0历史预封拦截记录一；保留原E04—E06编号，不推定逐事件与三对象的精确映射。",
+      "missing": "原始回执、精确事件绑定、发出层、适用规则版本",
+      "required_role": "实际安全Owner"
+    },
+    {
+      "id": "E05",
+      "status": "HISTORICAL_CLASSIFICATION_ONLY",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "detail": "P0历史预封拦截记录二；保留原E04—E06编号，不推定逐事件与三对象的精确映射。",
+      "missing": "原始回执、精确事件绑定、发出层、适用规则版本",
+      "required_role": "实际安全Owner"
+    },
+    {
+      "id": "E06",
+      "status": "HISTORICAL_CLASSIFICATION_ONLY",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "detail": "P0历史预封拦截记录三；保留原E04—E06编号，不推定逐事件与三对象的精确映射。",
+      "missing": "原始回执、精确事件绑定、发出层、适用规则版本",
+      "required_role": "实际安全Owner"
+    },
+    {
+      "id": "E07",
+      "status": "OLD_ISSUANCE_RECONCILED_ONLY",
+      "source_ids": [
+        "S03"
+      ],
+      "detail": "P0旧ARCHIVE-UNBLOCK V001发行对账；不替代新ARCHIVE-RESUME。",
+      "missing": "新发行与阶段授权的权威绑定",
+      "required_role": "原签发方"
+    },
+    {
+      "id": "E08",
+      "status": "ISSUANCE_READ_BLOCKED",
+      "source_ids": [
+        "S03",
+        "S08"
+      ],
+      "detail": "P1旧续接发行清单受限读取；非本次历史恢复包拒绝。",
+      "missing": "原始读取回执、规则版本、发出层",
+      "required_role": "P1保管者/准入维护者"
+    },
+    {
+      "id": "E09",
+      "status": "ROOT_CAUSE_UNKNOWN",
+      "source_ids": [
+        "S03",
+        "S07"
+      ],
+      "detail": "P1 R08两次失败保留，不与新拒绝合并。",
+      "missing": "原异常和调用/提交记录",
+      "required_role": "P1保管者"
+    },
+    {
+      "id": "E10",
+      "status": "ROOT_CAUSE_UNKNOWN",
+      "source_ids": [
+        "S03",
+        "S07"
+      ],
+      "detail": "P1 R09阶段多操作，Shell报告1、声明2、原始OS退出UNKNOWN。",
+      "missing": "原始异常、失败成员、退出证据",
+      "required_role": "P1保管者"
+    },
+    {
+      "id": "E11",
+      "status": "LIMITED_STATIC_ACCEPTANCE",
+      "source_ids": [
+        "S03"
+      ],
+      "detail": "P1观察修复仅静态限定接受。",
+      "missing": "行为等价及原始START证据",
+      "required_role": "P1保管者"
+    },
+    {
+      "id": "E12",
+      "status": "COMMIT_BOUNDARY_UNKNOWN",
+      "source_ids": [
+        "S03"
+      ],
+      "detail": "P1历史第二次生成异常；245文件存在不等于提交。",
+      "missing": "可信提交边界、写入/退出记录",
+      "required_role": "生成器记录保管者"
+    },
+    {
+      "id": "R03-P1-Q-REC-001",
+      "status": "USER_SCREENSHOT_REPORTED_BOUNDARY_DENIED",
+      "source_ids": [
+        "S04"
+      ],
+      "detail": "用户当前对话提供弹窗：新历史恢复ZIP外层身份及58项CRC据报核验；ADMIT_UNTRUSTED_SCAN阶段返回BOUNDARY_DENIED。目录元数据对照82次引用；正文SHA及候选绑定仍待准入。独立事件，不替代E08/E09/E10。",
+      "missing": "原始拒绝回执、实际拒绝发出层、规则ID/版本、签发与正常准入依据",
+      "required_role": "实际安全Owner/准入维护者",
+      "current_evidence": "USER_PROVIDED_SCREENSHOT_IN_CURRENT_CONVERSATION",
+      "event_at_utc": null
+    }
+  ],
+  "minimum_evidence": [
+    {
+      "id": "M01",
+      "status": "PENDING_OWNER_CONFIRMATION",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S09"
+      ],
+      "detail": "总账未证明实际安全Owner任命或可信联系入口。",
+      "missing": "归属/任命/委托、生效范围、合法联系入口",
+      "required_role": "实际安全Owner或授权代理"
+    },
+    {
+      "id": "M02",
+      "status": "PARTIAL_ENTRY_IDENTIFIERS_ONLY",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "detail": "入口标识已区分；生效部署及调用链未证。",
+      "missing": "宿主构建标识、组件版本、入口映射",
+      "required_role": "宿主/部署管理方"
+    },
+    {
+      "id": "M03",
+      "status": "PARTIAL_CLASSIFICATION_AND_NEW_REPORTED_DENIAL",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S07",
+        "S08"
+      ],
+      "detail": "多事件分类、有限退出观测及新增截图拒绝；无证据证明共同根因或误报。",
+      "missing": "现存原生回执、规则身份、发出层、事件绑定",
+      "required_role": "准入维护者"
+    },
+    {
+      "id": "M04",
+      "status": "ORIGINAL_RECOVERED_PREVIOUSLY_APPLICABILITY_PENDING",
+      "source_ids": [
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "detail": "前次管理端已恢复合同与六Schema，必备成员和精确引用条款已有记录；不是本次重新读取原合同。",
+      "missing": "原签发/合同Owner及适用修订、接收端正常准入与全量复验",
+      "required_role": "合同Owner/原签发方"
+    },
+    {
+      "id": "M05",
+      "status": "PENDING_FORMAL_APPLICABILITY_RULING",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "detail": "静态冲突仍未取得同对象正式裁决；64上限适用与精确归档选单未批准。",
+      "missing": "正式适用裁决、批准范围及失败处理",
+      "required_role": "实际安全Owner与合同Owner"
+    },
+    {
+      "id": "M06",
+      "status": "PENDING_ORIGINAL_RECEIPT",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S08"
+      ],
+      "detail": "旧清单读取拒绝未取得原始回执；新弹窗不是该原件。",
+      "missing": "已有回执/合法入口或有权方缺失确认",
+      "required_role": "P1保管者"
+    },
+    {
+      "id": "M07",
+      "status": "PENDING_TRUSTED_COMMIT",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "detail": "最后可信提交检查点未知。",
+      "missing": "既存提交凭证、关联身份",
+      "required_role": "P1保管者"
+    },
+    {
+      "id": "M08",
+      "status": "PARTIAL_LEDGER_AND_HISTORICAL_IDENTITY",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "detail": "既有报告245文件/六账，已恢复若干历史原件，不证明全量文件或提交清单。",
+      "missing": "原245文件/六账身份与提交集合",
+      "required_role": "P1保管者"
+    },
+    {
+      "id": "M09",
+      "status": "PENDING_ORIGINAL_GENERATOR_RECORDS",
+      "source_ids": [
+        "S03",
+        "S07"
+      ],
+      "detail": "历史摘要可定位，生成器原始写入/失败/退出未取得。",
+      "missing": "已有原记录及最后可信检查点",
+      "required_role": "P1生成器记录保管者"
+    }
+  ],
+  "p0": {
+    "baseline": 198,
+    "prior_increment": 33,
+    "first_current_increment": 19,
+    "ruling_increment": 3,
+    "reported_total": 253,
+    "ledgers": [
+      {
+        "id": "L01",
+        "count": 105
+      },
+      {
+        "id": "L02",
+        "count": 41
+      },
+      {
+        "id": "L03",
+        "count": 39
+      },
+      {
+        "id": "L04",
+        "count": 42
+      },
+      {
+        "id": "L05",
+        "count": 20
+      },
+      {
+        "id": "L06",
+        "count": 6
+      }
+    ],
+    "previous_management_schema_validated_records": 22,
+    "previous_management_schema_validated_objects": 7,
+    "not_in_that_validation_scope": 231,
+    "full_local_schema_revalidation": "UNVERIFIED",
+    "tables": 56,
+    "nodes": 1387,
+    "forward_edges": 4875,
+    "reverse_edges": 4875,
+    "increment_edges": 224,
+    "coordination_items": 28,
+    "source_rows": {
+      "matched": 64,
+      "pending_original": 105,
+      "restricted": 32,
+      "identity_incomplete": 2,
+      "total": 203
+    },
+    "files": {
+      "prior_readback": 150,
+      "post_ruling_reported_expected": 151,
+      "dirs": 8
+    },
+    "acceptance": {
+      "existing_scope_checked": [
+        "C01",
+        "C02",
+        "C07",
+        "C12",
+        "C14"
+      ],
+      "partial": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C09",
+        "C10",
+        "C11",
+        "C13",
+        "C15",
+        "C16"
+      ],
+      "blocked": [
+        "C08"
+      ],
+      "not_run": [
+        "C17",
+        "C18"
+      ],
+      "formal_pass": 0
+    },
+    "source_ids": [
+      "S04",
+      "S05",
+      "S06"
+    ]
+  },
+  "historical": {
+    "p0": {
+      "archive": "KF-R03-A2-TO-W01-P0-FOUNDATION-INVENTORY-V001-20261212.zip",
+      "bytes": 47524,
+      "members": 43,
+      "sha256": "9023a2e1378f5379c613833db6d7876e9da9023d00234bdc2c80e0e76f497332",
+      "schemas_previously_matched": 6,
+      "recipient_ack": null
+    },
+    "p1": {
+      "archive": "KF-R03-A1-TO-P1-HISTORICAL-EVIDENCE-RECOVERY-V001.zip",
+      "bytes": 191392,
+      "members": 58,
+      "sha256": "0cd422f4ca4b956bfdab5327dab028a07975b9faf22d4d7eff789368861e9870",
+      "references": {
+        "main_cards": 14,
+        "remediation": 42,
+        "v004": 26,
+        "total_reported_directory": 82,
+        "distinct_recovery_files_previous_report": 51,
+        "source_index_edges_previous_report": 83
+      },
+      "recipient_body_admission": "BLOCKED_USER_REPORTED",
+      "recipient_body_sha_verified": false,
+      "source_ids": [
+        "S04"
+      ]
+    }
+  },
+  "source_reverse_index": {
+    "S03": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09"
+    ],
+    "S06": [
+      "E01",
+      "E02",
+      "E03",
+      "M04",
+      "M05"
+    ],
+    "S04": [
+      "E03",
+      "R03-P1-Q-REC-001",
+      "M04",
+      "M05",
+      "M07",
+      "M08"
+    ],
+    "S05": [
+      "E03",
+      "M04",
+      "M05"
+    ],
+    "S02": [
+      "E04",
+      "E05",
+      "E06",
+      "M01",
+      "M02",
+      "M03",
+      "M06"
+    ],
+    "S08": [
+      "E08",
+      "M03",
+      "M06"
+    ],
+    "S07": [
+      "E09",
+      "E10",
+      "M03",
+      "M09"
+    ],
+    "S01": [
+      "M01"
+    ],
+    "S09": [
+      "M01"
+    ]
+  },
+  "authority_coordination": {
+    "actual_owner_identity": null,
+    "verified_contact": null,
+    "external_delivery": "NOT_PERFORMED",
+    "a2_ack": "PENDING",
+    "request": "existing M01-M09; one consolidated request; no new execution or replay"
+  },
+  "gates": {
+    "formal_credit": "0/78",
+    "P0": "0/14",
+    "P1": "0/14",
+    "G0": "HOLD",
+    "H07": "SECURITY_STOP",
+    "BUILD": "STOP",
+    "READY_FOR_P2": false,
+    "U05_U06_U07": "NOT_STARTED",
+    "P1_B": "NOT_STARTED"
+  },
+  "result": "A1_REMOTE_REVIEW_COMPLETE_EXTERNAL_AUTHORITY_BLOCKED"
+}
