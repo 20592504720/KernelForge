@@ -1,0 +1,314 @@
+{
+  "schema": "kf.r03.p0.a2-followup-evidence/1",
+  "record_id": "A2-TL-20261213-003",
+  "recorded_date": "2026-12-13",
+  "source_event_utc": "2026-12-13T13:28:38.499978Z",
+  "base_commit": "665d83bf54872341691bfab14f525435a7aff7d2",
+  "status": "P0_CONDITIONAL_WAIT_INVENTORY_PREPARED_ARCHIVE_BLOCKED",
+  "scope": "A2对P0新提交的原合同恢复、六账增量、历史引用闭包和裁决增补进行独立静态接收复核；不授予归档、重构或执行权限",
+  "sources": [
+    {
+      "name": "RECOVERY_HOLD_0001.json",
+      "bytes": 9917,
+      "sha256": "67351ec26332269cb001385a16ccd0a835739feaf2ad97d872ffd88799709bf8",
+      "verified_by_A2": true,
+      "role": "恢复检查点；SHA由A2本地重算"
+    },
+    {
+      "name": "STARTUP_RECEIPT.json",
+      "bytes": 15054,
+      "sha256": "0cf241858441436f7b3e3839fbf23c6ef03544c20996364143e0362276de5001",
+      "verified_by_A2": true,
+      "role": "P0实际接收及ALLOW回执"
+    },
+    {
+      "name": "LEDGER_REVALIDATION.json",
+      "bytes": 26618,
+      "sha256": "5d41b2840d40a8ad96934c4e7e743d23fd3a9cb31c40ae2cf341c8404317fcd6",
+      "verified_by_A2": true,
+      "role": "原253行/事件、六账Schema复验"
+    },
+    {
+      "name": "REFERENCE_CLOSURE.json",
+      "bytes": 34360,
+      "sha256": "86be8a1afca9bbcbd5e4b25320a3754d9dc96e7353c616077ddaae2a78c51e8f",
+      "verified_by_A2": true,
+      "role": "203历史行及引用闭包审查"
+    },
+    {
+      "name": "SIX_LEDGER_INCREMENT.json",
+      "bytes": 50250,
+      "sha256": "f8d58d1395af0804a889e472dc64534d822abe7dc95646065b4e2d8e63a305a0",
+      "verified_by_A2": true,
+      "role": "25条增量记录/变更及事件映射"
+    },
+    {
+      "name": "RULING_EVIDENCE_INDEX.json",
+      "bytes": 29754,
+      "sha256": "cbf30f1bc970a39c78ed07d577b5dabdf1d982c5367d9cffb3b2d2f9723fbd9f",
+      "verified_by_A2": true,
+      "role": "八组裁决增补、28项协调及双向索引"
+    }
+  ],
+  "original_package": {
+    "name": "KF-R03-A2-TO-W01-P0-FOUNDATION-INVENTORY-V001-20261212.zip",
+    "p0_received_path": "C:\\Users\\Administrator\\Downloads\\KF-R03-A2-TO-W01-P0-FOUNDATION-INVENTORY-V001-20261212.zip",
+    "bytes": 47524,
+    "sha256": "9023a2e1378f5379c613833db6d7876e9da9023d00234bdc2c80e0e76f497332",
+    "a2_recomputed": true,
+    "members": 43,
+    "crc": "PASS",
+    "manifest_entries": 41,
+    "manifest_match": "41/41",
+    "sha_entries": 42,
+    "sha_match": "42/42",
+    "schemas": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06"
+    ],
+    "schema_files_present_and_json_valid": "6/6",
+    "strict_json_files": "22/22",
+    "utf8_files": "43/43",
+    "safe_unique_paths": true,
+    "receipt": {
+      "admission": "ALLOW",
+      "scanner": "Guard.scan_zip",
+      "exit_code": 0,
+      "pid": 15784,
+      "scope": "仅原合同恢复及静态盘点",
+      "product_adoption": "NOT_RUN",
+      "issuer_signature": "UNKNOWN"
+    },
+    "important_boundary": "ALLOW只适用于该47,524字节原P0任务包，不适用于其他附件、受限材料、最终归档或执行。A2独立复核原包字节/成员/控制文件；Guard事件由P0回执报告。"
+  },
+  "ledger_revalidation": {
+    "historical_records": 253,
+    "historical_change_events": 253,
+    "ledger_objects": 25,
+    "schemas": 6,
+    "structural_errors": 0,
+    "registry_positions": 25,
+    "original_relations": 617,
+    "formal_denominator": {
+      "main": 14,
+      "supplementary": 8,
+      "historical_issues": 55
+    },
+    "cumulative_view_L01": {
+      "characters": 90471,
+      "serialized_bytes": 93709,
+      "limit_characters": 65536,
+      "excess_characters": 24935
+    },
+    "semantic_issues": [
+      "L03前序版本引用需管理端确认",
+      "L05两条history_event_ids存储前版记录ID，保留原字段",
+      "8条历史增量注册项不含本版，后续明确版本/指针",
+      "19条文件预登记已实测，正式ZIP计划仍未执行",
+      "L01单文本容量超限，禁止未经授权拆分或改写"
+    ]
+  },
+  "ledger_increment": {
+    "base_rows": 253,
+    "increment_rows_and_changes": 25,
+    "operations": {
+      "ADD": 23,
+      "UPDATE": 2
+    },
+    "cumulative_rows_and_events": 278,
+    "by_ledger": [
+      {
+        "id": "L01",
+        "prior": 105,
+        "add": 20,
+        "cumulative": 125
+      },
+      {
+        "id": "L02",
+        "prior": 41,
+        "add": 0,
+        "cumulative": 41,
+        "mode": "no_change"
+      },
+      {
+        "id": "L03",
+        "prior": 39,
+        "changes": 2,
+        "cumulative": 41
+      },
+      {
+        "id": "L04",
+        "prior": 42,
+        "add": 1,
+        "cumulative": 43
+      },
+      {
+        "id": "L05",
+        "prior": 20,
+        "add": 1,
+        "cumulative": 21
+      },
+      {
+        "id": "L06",
+        "prior": 6,
+        "changes": 1,
+        "cumulative": 7
+      }
+    ],
+    "record_event_mapping": "25/25",
+    "record_ids_unique": true,
+    "event_ids_unique": true,
+    "structural_errors": 0
+  },
+  "ruling_index": {
+    "decision": "并入原裁决统一协调",
+    "user_confirmed": true,
+    "original_ruling": "R03-MGMT-ZIP-0001",
+    "coordination": "R03-C18-COORD-0001",
+    "new_issue_groups": [
+      "PATH",
+      "COUNT",
+      "TEXT",
+      "CLOSURE",
+      "ACK",
+      "PERMISSION",
+      "ISSUER",
+      "SAFETY"
+    ],
+    "original_coordination_items": 28,
+    "delivery_obligations": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18"
+    ],
+    "nodes": 838,
+    "relation_groups": 48,
+    "forward_edges": 1727,
+    "reverse_edges": 1727,
+    "unassociated_nodes": 0,
+    "independent_A2_expansion": "48/48组正反关系集合完全相等"
+  },
+  "history_closure": {
+    "source_rows": 203,
+    "identity_matched": 64,
+    "physical_verification_pending": 105,
+    "restricted": 32,
+    "identity_incomplete": 2,
+    "closure_complete": false,
+    "archive_authorized": false,
+    "all_reference_scope": 77,
+    "direct_reference_scope": 68,
+    "alias_claims_without_individual_mapping": 42,
+    "specialty_items": 23,
+    "specialty_pending_rows": 18,
+    "failed_reference_total": 13,
+    "management_files_checked": 76,
+    "conflicting_member_identity_or_path": 1
+  },
+  "issues": [
+    {
+      "id": "PATH",
+      "status": "PENDING_AUTHORITY_RULING",
+      "issue": "原合同必需RECORDS/CHECKPOINT.json与当前归档规则存在固定路径冲突",
+      "restore": "明确适用对象、合同/规则版本、时效、撤销条件和合法处置；保留原合同必需成员"
+    },
+    {
+      "id": "COUNT",
+      "status": "PENDING_AUTHORITY_RULING",
+      "issue": "64成员限制与68直接引用/77全量引用范围不匹配",
+      "restore": "有权方批准完整可执行选单与合法精确引用依据；不得删交付义务"
+    },
+    {
+      "id": "TEXT",
+      "status": "PENDING_AUTHORITY_RULING",
+      "issue": "L01内存视图90,471字符高于65,536字符限制",
+      "restore": "有权方确认保留完整历史且符合合同的合法表达/容量方案；不得自行拆分、删改"
+    },
+    {
+      "id": "CLOSURE",
+      "status": "PARTIAL_OPEN",
+      "issue": "203历史来源行64匹配、105待核、32受限、2身份不全；42别名仅声明",
+      "restore": "逐项合法原件身份、适用版本和接收证据；受限内容继续冻结"
+    },
+    {
+      "id": "ACK",
+      "status": "PARTIAL_OPEN",
+      "issue": "本次原P0包已实际ALLOW接收；历史其他文件完整外部可用引用证据仍不足",
+      "restore": "仅认可精确容器/成员/字节/SHA/接收/当前可访问证据闭合的对象"
+    },
+    {
+      "id": "PERMISSION",
+      "status": "PENDING_AUTHORITY_RULING",
+      "issue": "原合同单一综合包约束；独立管理包、名称、下载、归档/核验/交付阶段授权未获",
+      "restore": "签发方/合同责任人明确各阶段范围、接收方及权限"
+    },
+    {
+      "id": "ISSUER",
+      "status": "BLOCKED_IDENTITY_UNKNOWN",
+      "issue": "原包身份匹配，但独立发行摘要原件、签发人验真和授权链未知",
+      "restore": "可核验签发身份、授权/委托范围、版本、有效期、撤销依据"
+    },
+    {
+      "id": "SAFETY",
+      "status": "BLOCKED_SEPARATE_EVENTS",
+      "issue": "原三项安全裁决、两份续接输入、HELPER_STOP分别保留",
+      "restore": "按原编号分别取得适用裁决与正常准入，不重扫、不绕过"
+    }
+  ],
+  "current_state": {
+    "inventory_status": "INVENTORY_PREPARED_ARCHIVE_BLOCKED",
+    "activity": "CONDITIONAL_WAIT",
+    "U05_U07": "BLOCKED_NOT_RUN",
+    "queue_dispatch_count": 0,
+    "archive_created": false,
+    "final_zip": null,
+    "final_external_verification": null,
+    "formal_delivery_pass": false,
+    "rebuild_authorized": false,
+    "rebuild_executed": false,
+    "formal_P0": "0/14",
+    "global_formal": "0/78",
+    "G0": "HOLD",
+    "H07": "SECURITY_STOP",
+    "BUILD": "STOP",
+    "READY_FOR_P2": false,
+    "formal_credit_delta": 0,
+    "budget_reset": false,
+    "round_delta": 0
+  },
+  "A2_decision": {
+    "M04": "P0原始任务包实际接收及特定包ALLOW已证；签发/适用权威仍未知",
+    "M05": "仍阻塞，八组事项并入原裁决等待有权方",
+    "P1_M06_M09": "本次P0更新不改变P1旧回执/生成器缺件状态",
+    "A1_latest": "A1-TL-20261213-012为独立P1管理补证ZIP复核，不与P0原任务包混同",
+    "next_action": "保持条件等待；不重复派发静态调查；收到统一正式裁决和明确阶段授权后再决定下一步"
+  },
+  "prohibitions": [
+    "不得把特定原包ALLOW外推到其他包或阶段",
+    "不创建最终归档ZIP/独立管理ZIP",
+    "不启动U05-U07",
+    "不执行架构重构",
+    "不修改历史快照、V001或原裁决",
+    "不重扫受限正文、不绕过安全拒绝",
+    "不增加正式信用、预算或研发轮次"
+  ]
+}
