@@ -1,3 +1,7 @@
+## OpenCode Desktop本机只读诊断：后台API可响应，桌面端根因未定（2026-12-13，A1）
+
+[A1-TL-20261213-013](project-memory/a1/20261213/OPENCODE_DESKTOP_LOCAL_DIAGNOSTIC_API_RESPONDS_ROOT_CAUSE_UNKNOWN_0001_ZH.md#L1-L30)：用户提供的本机终端输出显示CLI v2.4.6可运行，`service status`返回`http://127.0.0.1:28894`，`api get /api/info`成功返回版本2.4.6、后台PID 11392、本机URL及`persistentPty=true`。这仅证明后台API可响应服务发现及信息请求，不证明全部API、会话/PTY或Desktop通信正常。`/global/health`本次返回前端HTML，不据此判定后台失效。Electron renderer、Desktop主进程、会话加载及后台通信根因仍UNKNOWN；待只读检查debug paths、进程树、资源占用与日志。未重启/结束进程、修改配置、清理缓存/数据库、重装或执行KernelForge工程任务；外部隧道URL未写入公开档案，不增加工程验收信用。
+
 ## A2持续自主同步授权及A1优先让行重申（2026-12-13，用户最新决定）
 
 [A2-TL-20261213-005](project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md#L15-L19)：用户再次明确A2必要时自主增量同步无需逐次授权；A1写入时主动让行，待A1完成后A2写入并读回再结束。纠正误用历史限制，不扩工程授权。 A1/A2同级同权，授权仅文档分支，实时A1状态不可直接观察，已知A1在写则让行，非强制原子提交及核验。以本条及共同规范为现行依据，旧逐次授权仅为历史。
