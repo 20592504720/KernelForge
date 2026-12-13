@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 646 条来源索引记录（609 条有事件或章节日期、37 条日期不确定）。本次A2新增2条管理索引（1条报告级后到状态、1条自审与授权），原637条完整保留。保留原545条记录字段；补75条已存在主账的历史章节索引（A1 32、A2 43），新增本会话17条管理记录。索引不等于独立工程事件或验收信用。
+共 650 条来源索引记录（613 条有事件或章节日期、37 条日期不确定）。本次A2新增2条管理索引（1条报告级后到状态、1条自审与授权），原637条完整保留。保留原545条记录字段；补75条已存在主账的历史章节索引（A1 32、A2 43），新增本会话17条管理记录。索引不等于独立工程事件或验收信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -779,6 +779,15 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-12（DATE） | A2 · P1 | [A2-TL-20261212-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_R09_EVIDENCE_RECEIPT_AND_MANAGEMENT_REVIEW_ZH.md#L5-L9) P1 R09五份诊断JSON实收与主动解阻限定审查 | 2026-12-12T10:16:46.261Z |
 | 2026-12-12（DATE） | A2 · P2 | [A2-TL-20261212-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P2_SCOPED_RESUME_MISSING_INPUT_DECISION_ZH.md#L5-L9) P2定向续接外部依赖缺件弹窗及A段继续建议 | 2026-12-12T10:52:26.136Z |
 | 2026-12-12（DATE） | A2 · P1 | [A2-TL-20261212-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261212/R03_P1_R09_DIAGNOSTIC_ACCEPTANCE_AND_OWNER_PLAN_ZH.md#L5-L9) P1 R09完整诊断ZIP及包外回执实收限定验收与管理接管 | 2026-12-12T11:05:50.740Z |
+
+## 2026-12-13
+
+| 时间与精度 | 来源·角色 | 记录及原证据 | 登记UTC |
+|---|---|---|---|
+| 2026-12-13（DATE） | A1 · P1/A1 | [A1-TL-20261213-001](https://github.com/20592504720/KernelForge/blob/173f9193b105ab85207c32eba1465b11401e1e63/docs/project-memory/a1/20261213/R03_P1_RESUME_ISSUANCE_READ_BLOCKED_0001_ZH.md) P1 R03续接发行清单受限读取及附件准入阻塞 | 2026-12-13T06:25:14Z |
+| 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-002](https://github.com/20592504720/KernelForge/blob/a34cd5af46a491c79e668747398374e91fe21803/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md) P0/P1联合最小证据一次性协调请求发布 | 2026-12-13T07:23:22Z |
+| 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-003](https://github.com/20592504720/KernelForge/blob/12e3d38b4d758cf767fc715e562cd5e8b02afb95/docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md) R03联合安全准入与归档机制只读诊断V001实收及A1限定复审 | 2026-12-13T07:33:26Z |
+| 2026-12-13（DATE） | A1 · P0/P1/A1/A2 | [A1-TL-20261213-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md) R03联合最小证据协调推进与独立诊断续接 | 2026-12-13T07:40:31.588Z |
 
 ## 日期未确定的历史索引
 

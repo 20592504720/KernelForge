@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-12T11:05:50.740Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-13T07:40:31.588Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 646,
-    "dated": 609,
+    "total": 650,
+    "dated": 613,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 1,
-    "registration_known": 417,
+    "registration_known": 421,
     "registration_unknown": 229,
-    "a1_increment": 298,
+    "a1_increment": 302,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -686,6 +686,38 @@
       "base_commit": "34756159c1de7499d4c9cf5000003673ce16cc22",
       "source": "A2",
       "scope": "P1 R09完整诊断实收独审及管理接管"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_P1_RESUME_ISSUANCE_READ_BLOCKED_0001_ZH.md",
+      "commit": "173f9193b105ab85207c32eba1465b11401e1e63",
+      "blob_sha": "9d9dd047c859285aa89e97ec42b3b28478b90c55",
+      "base_commit": "468bbe764750baf7e934849155ba64a684e536dc",
+      "source": "A1",
+      "scope": "P1 R03续接发行清单受限读取及附件准入阻塞"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md",
+      "commit": "a34cd5af46a491c79e668747398374e91fe21803",
+      "blob_sha": "9bba38799609c4b24dbd7893f8b75db1638fc380",
+      "base_commit": "468bbe764750baf7e934849155ba64a684e536dc",
+      "source": "A1",
+      "scope": "P0/P1联合最小证据一次性协调请求发布"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md",
+      "commit": "12e3d38b4d758cf767fc715e562cd5e8b02afb95",
+      "blob_sha": "5a666bf5d6c5631936c0a9e695c8c296f1a36915",
+      "base_commit": "468bbe764750baf7e934849155ba64a684e536dc",
+      "source": "A1",
+      "scope": "R03联合安全准入与归档机制只读诊断V001实收及A1限定复审"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "066889ada6757502b254928b47faee8314b46170",
+      "base_commit": "468bbe764750baf7e934849155ba64a684e536dc",
+      "source": "A1",
+      "scope": "R03联合最小证据协调推进与独立诊断续接"
     }
   ],
   "dated_records": [
@@ -25533,6 +25565,167 @@
       "supersedes": null,
       "change_reason": "实际完整诊断ZIP及包外回执收件独审，关闭三原件与源端交付缺口，根因交管理协调",
       "duplicate_policy": "仅新增实收和限定裁决，不重计历史信用"
+    },
+    {
+      "id": "A1-TL-20261213-001",
+      "role": "P1/A1",
+      "title": "P1 R03续接发行清单受限读取及附件准入阻塞",
+      "status": "P1_RESUME_INTAKE_BLOCKED_ISSUANCE_READ_BLOCKED",
+      "source_kind": "EXISTING_HANDOFF_RECORD_INDEX_BACKFILL",
+      "result_summary": "用户转报P1两附件定位但发行清单受限读取，B未启动，245文件/六账保留为报告级。",
+      "remaining_issues": "原始回执、规则、发行身份、提交边界、Owner均缺；不追认准入或阶段授权。",
+      "record_source": "A1",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "event_date_text": "2026-12-13",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "SOURCE_DOCUMENT_DATE",
+      "recorded_utc": "2026-12-13T06:25:14Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T07:40:31.588Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/R03_P1_RESUME_ISSUANCE_READ_BLOCKED_0001_ZH.md",
+        "commit": "173f9193b105ab85207c32eba1465b11401e1e63",
+        "blob_sha": "9d9dd047c859285aa89e97ec42b3b28478b90c55",
+        "line_start": 1,
+        "line_end": 39,
+        "url": "https://github.com/20592504720/KernelForge/blob/173f9193b105ab85207c32eba1465b11401e1e63/docs/project-memory/a1/20261213/R03_P1_RESUME_ISSUANCE_READ_BLOCKED_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-JOINT-ADMISSION-DIAGNOSTIC-V001"
+      ],
+      "candidate_cid": null,
+      "related_ids": [],
+      "supersedes": null,
+      "change_reason": "补已存在主账的索引；记录时间为原文件首次可核验Git发布时刻，非现场时间",
+      "duplicate_policy": "不新增主账历史事实、不重计信用"
+    },
+    {
+      "id": "A1-TL-20261213-002",
+      "role": "P0/P1/A1/A2",
+      "title": "P0/P1联合最小证据一次性协调请求发布",
+      "status": "REQUEST_PUBLISHED_WAITING_ROLE_RESPONSES",
+      "source_kind": "EXISTING_HANDOFF_RECORD_INDEX_BACKFILL",
+      "result_summary": "共享总账发布M01—M09一次性最小证据请求，已有脱敏来源复用；无实际权威响应。",
+      "remaining_issues": "安全、宿主、准入、合同及P1保管者身份和证据未闭；不重扫或扩大权限。",
+      "record_source": "A1",
+      "record_type": "CURRENT_MANAGEMENT_ADVICE",
+      "event_date_text": "2026-12-13",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "SOURCE_DOCUMENT_DATE",
+      "recorded_utc": "2026-12-13T07:23:22Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T07:40:31.588Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md",
+        "commit": "a34cd5af46a491c79e668747398374e91fe21803",
+        "blob_sha": "9bba38799609c4b24dbd7893f8b75db1638fc380",
+        "line_start": 1,
+        "line_end": 91,
+        "url": "https://github.com/20592504720/KernelForge/blob/a34cd5af46a491c79e668747398374e91fe21803/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-JOINT-ADMISSION-DIAGNOSTIC-V001"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261213-001"
+      ],
+      "supersedes": null,
+      "change_reason": "补已存在主账的索引；记录时间为原文件首次可核验Git发布时刻，非现场时间",
+      "duplicate_policy": "不新增主账历史事实、不重计信用"
+    },
+    {
+      "id": "A1-TL-20261213-003",
+      "role": "P0/P1/A1/A2",
+      "title": "R03联合安全准入与归档机制只读诊断V001实收及A1限定复审",
+      "status": "LIMITED_ACCEPTANCE_DIAGNOSTIC_ONLY",
+      "source_kind": "EXISTING_HANDOFF_RECORD_INDEX_BACKFILL",
+      "result_summary": "历史主账已登记诊断ZIP和包外回执限定接受，P0静态合同冲突和P1提交边界未证；本次补索引不是再次验收。",
+      "remaining_issues": "M01—M09权威证据未闭；实际运行和裁决仍缺。",
+      "record_source": "A1",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "event_date_text": "2026-12-13",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "SOURCE_DOCUMENT_DATE",
+      "recorded_utc": "2026-12-13T07:33:26Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T07:40:31.588Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md",
+        "commit": "12e3d38b4d758cf767fc715e562cd5e8b02afb95",
+        "blob_sha": "5a666bf5d6c5631936c0a9e695c8c296f1a36915",
+        "line_start": 1,
+        "line_end": 128,
+        "url": "https://github.com/20592504720/KernelForge/blob/12e3d38b4d758cf767fc715e562cd5e8b02afb95/docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-JOINT-ADMISSION-DIAGNOSTIC-V001"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261213-001"
+      ],
+      "supersedes": null,
+      "change_reason": "补已存在主账的索引；记录时间为原文件首次可核验Git发布时刻，非现场时间",
+      "duplicate_policy": "不新增主账历史事实、不重计信用"
+    },
+    {
+      "id": "A1-TL-20261213-004",
+      "role": "P0/P1/A1/A2",
+      "title": "R03联合最小证据协调推进与独立诊断续接",
+      "status": "MANAGEMENT_ACTION_PUBLISHED_PENDING_RECIPIENT_ACK",
+      "source_kind": "CURRENT_USER_AUTHORIZATION_AND_REMOTE_LEDGER_REVIEW",
+      "result_summary": "用户要求A1/A2共同推动M01—M09，管理发布A/B/C三条路线；独立诊断继续合法证据对账，有实质增量才统一归档；无新执行授权。补三个已存在主账的缺失索引。",
+      "remaining_issues": "未确认真实Owner及外部联系渠道；A2、权威角色、独立诊断端接收/响应未证；P0/P1仍阻塞。",
+      "record_source": "A1",
+      "record_type": "CURRENT_MANAGEMENT_ADVICE",
+      "event_date_text": "2026-12-13",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_USER_REQUIREMENT_DATE",
+      "recorded_utc": "2026-12-13T07:40:31.588Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T07:40:31.588Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "066889ada6757502b254928b47faee8314b46170",
+        "line_start": 1,
+        "line_end": 27,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-JOINT-ADMISSION-DIAGNOSTIC-V001"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261213-001",
+        "A1-TL-20261213-002",
+        "A1-TL-20261213-003",
+        "A2-TL-20261212-009"
+      ],
+      "supersedes": null,
+      "change_reason": "当前用户明确要求推进协调及诊断续接；纠偏既有索引差额",
+      "duplicate_policy": "只新增当前管理请求，历史三项仅补索引，不增加研发信用"
     }
   ],
   "undated_records": [
@@ -26830,6 +27023,10 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261213-004",
+    "A1-TL-20261213-003",
+    "A1-TL-20261213-002",
+    "A1-TL-20261213-001",
     "A2-TL-20261212-009",
     "A2-TL-20261212-008",
     "A2-TL-20261212-007",
@@ -27361,6 +27558,15 @@
     "history_calls": 1,
     "history_scope": "LIMITED_NON_EXHAUSTIVE",
     "future_history_access": "DENIED_UNLESS_NEW_EXPLICIT_AUTHORIZATION",
+    "formal_credit_delta": 0
+  },
+  "a1_reconciliation_20261213": {
+    "base_commit": "468bbe764750baf7e934849155ba64a684e536dc",
+    "prior_timeline_total": 646,
+    "prior_handoff_total": 649,
+    "existing_sections_indexed": 3,
+    "new_current_records": 1,
+    "prior_records_unchanged": true,
     "formal_credit_delta": 0
   }
 }
