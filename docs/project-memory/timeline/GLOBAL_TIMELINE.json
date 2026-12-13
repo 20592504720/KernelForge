@@ -1,8 +1,8 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-13T15:52:45.433Z",
+  "generated_utc": "2026-12-13T15:57:35.108Z",
   "generated_by": "A1",
-  "source_baseline_commit": "cb9d574e02a0c82eb48e3436bc628a29f4989800",
+  "source_baseline_commit": "3fb81936f32477b164fd55b83cac13519171da79",
   "time_policy": {
     "display_zone": "UTC+08:00",
     "event_date": "原始日期保留；精确时刻转UTC+08:00日分组，未知时区不推断",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 664,
-    "dated": 627,
+    "total": 665,
+    "dated": 628,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
-    "new_management_events": 5,
-    "registration_known": 435,
+    "new_management_events": 6,
+    "registration_known": 436,
     "registration_unknown": 229,
-    "a1_increment": 311,
+    "a1_increment": 312,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -823,6 +823,14 @@
       "base_commit": "cb9d574e02a0c82eb48e3436bc628a29f4989800",
       "source": "A1",
       "scope": "OpenCode Desktop本机只读诊断；后台API响应与桌面端根因未决"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "907a9ac6bbb787c6902d812d81b1b6ebde2414db",
+      "base_commit": "3fb81936f32477b164fd55b83cac13519171da79",
+      "source": "A1",
+      "scope": "OpenCode Desktop本机debug paths定位；日志/数据库待只读检查"
     }
   ],
   "dated_records": [
@@ -26518,6 +26526,44 @@
       "result_summary": "用户提供的终端输出显示：OpenCode CLI v2.4.6可运行；service status返回http://127.0.0.1:28894；CLI api get /api/info成功返回JSON，含版本2.4.6、PID 11392、本机服务URL及persistentPty=true。故后台API至少能响应服务发现与/api/info；不能据此证明全部API、会话、PTY或Desktop通信正常。此前GET /global/health返回前端HTML而非JSON，不作为后台失效证据。Desktop卡死根因仍UNKNOWN。",
       "remaining_issues": "仍需只读检查debug paths、OpenCode进程树/资源占用、Desktop调试日志及适当的会话API。没有检查renderer或读取日志，不能区分Electron渲染、桌面主进程、会话加载和后台通信。外部隧道URL未写入公开档案。",
       "change_reason": "依据用户本轮直接提供的CLI service status、错误路径GET及api get /api/info终端输出，登记当前本机诊断事实与未决范围；与既有云端OpenCode部署历史区分。"
+    },
+    {
+      "record_source": "A1",
+      "event_at_range_utc": null,
+      "event_timezone": "UNKNOWN",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "recorded_utc": "2026-12-13T15:57:35.108Z",
+      "indexed_utc": "2026-12-13T15:57:35.108Z",
+      "last_updated_utc": null,
+      "candidate_cid": null,
+      "supersedes": null,
+      "duplicate_policy": "新增本机OpenCode只读路径定位记录；不覆盖前一条API响应诊断，不代表日志或数据库健康，不增加KernelForge工程验收信用。",
+      "id": "A1-TL-20261213-014",
+      "role": "OpenCode/A1",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "source_kind": "USER_PROVIDED_POWERSHELL_DEBUG_PATHS_OUTPUT",
+      "title": "OpenCode Desktop本机只读路径定位：日志与会话数据库路径已确认",
+      "status": "OPENCODE_LOCAL_PATHS_IDENTIFIED_READONLY_LOG_DB_INSPECTION_PENDING",
+      "event_date_text": "2026-12-13（DATE；终端执行时刻未提供）",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "date_basis": "CURRENT_INTERACTION_TERMINAL_TRANSCRIPT_DATE_ONLY",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "907a9ac6bbb787c6902d812d81b1b6ebde2414db",
+        "line_start": 1,
+        "line_end": 37,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md#L1-L37"
+      },
+      "task_ids": [],
+      "related_ids": [
+        "A1-TL-20261213-013"
+      ],
+      "result_summary": "用户提供的OpenCode CLI debug paths成功输出home/data/cache/config/state/tmp/bin/log/repos/db十类本机路径；其中日志目录为C:\\Users\\Administrator\\.local\\share\\opencode\\log，会话数据库路径为C:\\Users\\Administrator\\.local\\share\\opencode\\opencode.db。仅确认路径输出，不代表目标文件存在、数据库健康或日志已读取。",
+      "remaining_issues": "日志文件存在性/元数据、OpenCode/Electron进程树及CPU/内存、数据库文件存在性/大小/修改时间均未检查；数据库内容及日志正文未打开。Desktop卡死根因仍UNKNOWN。",
+      "change_reason": "依据用户当前交互直接提供的debug paths输出，补充本机只读诊断定位；与云端OpenCode历史部署记录区分。"
     }
   ],
   "undated_records": [
@@ -27815,6 +27861,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261213-014",
     "A1-TL-20261213-013",
     "A2-TL-20261213-005",
     "A2-TL-20261213-004",

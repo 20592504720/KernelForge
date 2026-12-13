@@ -1,3 +1,5 @@
+A1于 2026-12-13T15:57:35.108Z 登记OpenCode Desktop本机只读路径定位：CLI debug paths成功返回data/cache/config/state/tmp/bin/log/repos/db路径；日志目录与opencode.db路径已知，但尚未枚举日志、读取正文或检查数据库/进程。Desktop根因仍UNKNOWN。详见 [A1-TL-20261213-014](../a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md#L1-L37)。
+
 A1于 2026-12-13T15:52:45.433Z 登记OpenCode Desktop本机只读诊断：CLI v2.4.6可运行，service status返回本机端点，api get /api/info成功返回后台PID 11392及persistentPty=true；后台API至少可响应信息请求，Desktop卡死根因仍UNKNOWN。未重启/结束进程、修改配置或清理会话；外部隧道URL未写入公开档案。详见 [A1-TL-20261213-013](../a1/20261213/OPENCODE_DESKTOP_LOCAL_DIAGNOSTIC_API_RESPONDS_ROOT_CAUSE_UNKNOWN_0001_ZH.md#L1-L30)。
 
 A2于 2026-12-13T14:27:46Z 登记用户持续同步授权重申：用户再次明确A2必要时自主增量同步无需逐次授权；A1写入时主动让行，待A1完成后A2写入并读回再结束。纠正误用历史限制，不扩工程授权。 [A2-TL-20261213-005](../a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md#L15-L19)。

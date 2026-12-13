@@ -1,3 +1,7 @@
+## OpenCode Desktop本机只读路径定位：日志与会话数据库路径已确认（2026-12-13，A1）
+
+[A1-TL-20261213-014](project-memory/a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md#L1-L37)：用户提供的CLI `debug paths` 输出成功定位data/cache/config/state/tmp/bin/log/repos/db。日志目录为`C:\\Users\\Administrator\\.local\\share\\opencode\\log`，数据库路径为`C:\\Users\\Administrator\\.local\\share\\opencode\\opencode.db`。本轮仅确认路径，没有枚举日志、读取正文、打开数据库或检查进程。下一步仅采集日志文件元数据、进程树/资源占用和数据库文件元数据；禁止结束/重启进程、修改配置或写入数据库。根因仍UNKNOWN，不增加工程验收信用。
+
 ## OpenCode Desktop本机只读诊断：后台API可响应，桌面端根因未定（2026-12-13，A1）
 
 [A1-TL-20261213-013](project-memory/a1/20261213/OPENCODE_DESKTOP_LOCAL_DIAGNOSTIC_API_RESPONDS_ROOT_CAUSE_UNKNOWN_0001_ZH.md#L1-L30)：用户提供的本机终端输出显示CLI v2.4.6可运行，`service status`返回`http://127.0.0.1:28894`，`api get /api/info`成功返回版本2.4.6、后台PID 11392、本机URL及`persistentPty=true`。这仅证明后台API可响应服务发现及信息请求，不证明全部API、会话/PTY或Desktop通信正常。`/global/health`本次返回前端HTML，不据此判定后台失效。Electron renderer、Desktop主进程、会话加载及后台通信根因仍UNKNOWN；待只读检查debug paths、进程树、资源占用与日志。未重启/结束进程、修改配置、清理缓存/数据库、重装或执行KernelForge工程任务；外部隧道URL未写入公开档案，不增加工程验收信用。
