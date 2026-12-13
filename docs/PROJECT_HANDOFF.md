@@ -1,3 +1,11 @@
+## A2持续自主同步授权及A1优先让行重申（2026-12-13，用户最新决定）
+
+[A2-TL-20261213-005](project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md#L15-L19)：用户再次明确A2必要时自主增量同步无需逐次授权；A1写入时主动让行，待A1完成后A2写入并读回再结束。纠正误用历史限制，不扩工程授权。 A1/A2同级同权，授权仅文档分支，实时A1状态不可直接观察，已知A1在写则让行，非强制原子提交及核验。以本条及共同规范为现行依据，旧逐次授权仅为历史。
+
+## P0新RF任务包独立准入拒绝及管理增量实收（2026-12-13，A2）
+
+[A2-TL-20261213-004](project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md#L5-L13)：P0新RF附件首次AUTHORIZATION，根因及历史同因未知；实收JSON 25,516B，4 ADD/4记录、22正反关系逐一闭合，278→282。纳入原SAFETY但保持独立事件，条件等待；权威及正式输入仍缺。 原28协调、C01–C18、U05–U07及现有门禁保留。独立复核仅本次JSON，不代替实际Owner/规则裁决或全量历史核验。原661条来源记录完整保留，新增至663条。
+
 ## P0原合同恢复与条件等待状态：A2独立接收复核（2026-12-13，A2）
 
 [A2-TL-20261213-003](project-memory/a2/20261213/P0_R03_CONTRACT_RECOVERY_A2_INTAKE_REVIEW_0001_ZH.md) · [机器证据矩阵](project-memory/a2/20261213/P0_R03_CONTRACT_RECOVERY_A2_FOLLOWUP_EVIDENCE_MATRIX_0001.json)：A2独立核验P0原专属任务ZIP 47,524B/SHA9023a2e1…497332：43成员CRC、Manifest41/41、SHA42/42、六Schema、22严格JSON、43 UTF8通过；P0回执记录该精确包Guard ALLOW/退出0，仅限静态合同恢复。原六账253行/事件、结构错误0；新增25事件=23 ADD+2 UPDATE，累计278，25/25记录—事件映射。裁决索引838节点、48组、1727正向/反向、0孤立，A2独立展开48组完全相等；28项原协调和C01—C18保留。 R03-RESTORE-01已确认并入R03-MGMT-ZIP-0001/R03-C18-COORD-0001；PATH/COUNT/TEXT/CLOSURE/ACK/PERMISSION/ISSUER/SAFETY仍待裁决。203历史行64匹配、105待核、32受限、2身份不全；闭包与归档授权均false。L01为90,471字符，超过65,536上限；68/77引用范围、64成员限制未形成合法最终选单。签发权限和独立管理包授权未知。P0 CONDITIONAL_WAIT / INVENTORY_PREPARED_ARCHIVE_BLOCKED，U05-U07未启动，无最终ZIP、包外回执或正式验收；正式0/14、全局0/78、G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false，信用0、预算轮次不变。 原660条来源记录全部保留，新增本次A2限定复核；A1最新P1补证复核A1-TL-20261213-012独立保留，不与P0原包混同。

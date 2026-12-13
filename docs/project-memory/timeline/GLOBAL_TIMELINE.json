@@ -1,8 +1,8 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-13",
+  "generated_utc": "2026-12-13T14:27:46Z",
   "generated_by": "A2",
-  "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
+  "source_baseline_commit": "e6d402f5e734c53ba1dfa342263d13c2f1385084",
   "time_policy": {
     "display_zone": "UTC+08:00",
     "event_date": "原始日期保留；精确时刻转UTC+08:00日分组，未知时区不推断",
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 661,
-    "dated": 624,
+    "total": 663,
+    "dated": 626,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 4,
-    "registration_known": 432,
+    "registration_known": 434,
     "registration_unknown": 229,
     "a1_increment": 310,
     "document_maintenance_commit_records": 96,
@@ -37,7 +37,8 @@
     "a2_recovered_current_management_records": 2,
     "a2_current_management_advice": 4,
     "a2_current_taskpack_issuance": 1,
-    "a2_current_management_review": 5
+    "a2_current_management_review": 6,
+    "a2_current_authorization_reaffirmation": 1
   },
   "source_manifest": [
     {
@@ -806,6 +807,14 @@
       "base_commit": "665d83bf54872341691bfab14f525435a7aff7d2",
       "source": "A2",
       "scope": "P0八组原裁决增补与证据矩阵"
+    },
+    {
+      "path": "docs/project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md",
+      "commit": null,
+      "blob_sha": "f22d99d92d6d9f3e0564f80655d318425986c238",
+      "base_commit": "e6d402f5e734c53ba1dfa342263d13c2f1385084",
+      "source": "A2",
+      "scope": "P0独立拒绝事件与用户持续授权重申"
     }
   ],
   "dated_records": [
@@ -19910,6 +19919,88 @@
       "duplicate_policy": "仅记录本批3,018,531B新管理补证包；不与此前2,800,309B管理包或191,392B被拒历史附件混同，不增加正式信用。"
     },
     {
+      "record_source": "A2",
+      "event_at_range_utc": null,
+      "event_timezone": "UTC",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "recorded_utc": "2026-12-13T14:27:46Z",
+      "indexed_utc": "2026-12-13T14:27:46Z",
+      "last_updated_utc": null,
+      "candidate_cid": null,
+      "supersedes": null,
+      "duplicate_policy": "新增独立记录；保留历史，不增加正式信用。",
+      "id": "A2-TL-20261213-004",
+      "role": "P0/A1/A2",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "source_kind": "A2_INDEPENDENT_REVIEW_OF_UPLOADED_MANAGEMENT_JSON",
+      "title": "P0 R03新架构重构附件准入拒绝及增量管理记录实收复核",
+      "status": "P0_CONDITIONAL_WAIT_NEW_ATTACHMENT_ADMISSION_BLOCKED",
+      "event_date_text": "2026-12-13T14:14:01.957164Z",
+      "event_at_utc": "2026-12-13T14:14:01.957164Z",
+      "time_precision": "SUBSECOND",
+      "date_basis": "P0_REPORTED_FIRST_GATE_OBSERVATION",
+      "source": {
+        "path": "docs/project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md",
+        "commit": null,
+        "blob_sha": "f22d99d92d6d9f3e0564f80655d318425986c238",
+        "line_start": 5,
+        "line_end": 13,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md#L5-L13"
+      },
+      "task_ids": [
+        "R03-RF-INTAKE-0001",
+        "R03-MGMT-ZIP-0001",
+        "R03-C18-COORD-0001",
+        "SAFETY"
+      ],
+      "related_ids": [
+        "A2-TL-20261213-003",
+        "A1-TL-20261213-010"
+      ],
+      "result_summary": "本次用户直接提交R03_RF_INTAKE_0001.json，A2实际读取25,516字节，SHA256 05b5ee26bcc8bd8e8b803baa1b8063548d18c1bd14ec68a1cb24608fd3203f8c；严格UTF-8/JSON、拒绝重复键及非标准常量，4条新增记录与4个ADD事件逐键一致，22个唯一正向关系和22个反向关系交换端点后集合一致。L01/L02/L03/L04/L05/L06累计127/41/42/43/22/7，共282（前278+4）；本批L01+2、L03+1、L05+1，其他不变。为附件实读复核，不是现场复演或六账全量重读。 P0事件R03-RF-INTAKE-0001：首次门禁观察2026-12-13T14:14:01.957164Z，INITIAL_INPUT_ADMISSION，Guard.scan_zip，报告shell exit 1，AUTHORIZATION；记录生成2026-12-13T14:20:06.277321Z。受限ZIP KF-RF-A2-TO-W01-P0-V001-20261213.zip，仅首次元数据19,154B，接收侧实际字节、SHA256、成员、签发人及包内任务均未核。原位保留、拒绝后无正文操作、无自动重试为执行端记录。不得把分类当根因或推断与历史同因。",
+      "remaining_issues": "用户选第1项，事件独立纳入R03-MGMT-ZIP-0001/SAFETY、R03-C18-COORD-0001协调范围，不合并历史事件；A1/A2共同协调实际安全Owner、合同Owner及准入维护者。实际权威身份、规则版本、事件适用结论、正式输入准入与明确执行范围仍缺；外部通知及ACK未证。原28协调及C01–C18保留。P0 CONDITIONAL_WAIT / INVENTORY_PREPARED_ARCHIVE_BLOCKED；U05–U07、重构、归档、外发未启动，P0 0/14、全局0/78、G0 HOLD、H07 SECURITY_STOP、READY_FOR_P2=false、BUILD STOP、预算轮次与信用不变。 审查边界：原六账/原版Schema和引用文件未随本次JSON提供，A2未独立重验本次Schema及外部引用目标、现场门禁或源端独立读回；报告内errors=[]和无后续操作属执行端声明。L01本管理文件自身份及两证据行bytes/SHA为null（计划路径/self-hash边界），A2实收文件摘要已补证但源端实际落盘身份未独立核实。问题A2-RF-P0-REVIEW-01：后续正常合法管理交付附独立读回身份及现存引用定位，勿因本项重扫拒件、重复封包或启动新执行。第736行“原规则缺失已解除”仅作为作者历史范围声明，不能关闭本次规则版本及权威裁决缺口；问题A2-RF-P0-REVIEW-02：后续正常补证明确该表述的适用范围、原规则身份及依据。仅限定接收本次管理记录，不正式验收。",
+      "change_reason": "实收P0独立事件JSON及核对本轮新增台账；未将历史事件合并。"
+    },
+    {
+      "record_source": "A2",
+      "event_at_range_utc": null,
+      "event_timezone": "UTC",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "recorded_utc": "2026-12-13T14:27:46Z",
+      "indexed_utc": "2026-12-13T14:27:46Z",
+      "last_updated_utc": null,
+      "candidate_cid": null,
+      "supersedes": null,
+      "duplicate_policy": "新增独立记录；保留历史，不增加正式信用。",
+      "id": "A2-TL-20261213-005",
+      "role": "A1/A2",
+      "record_type": "CURRENT_USER_AUTHORIZATION_REAFFIRMATION",
+      "source_kind": "CURRENT_USER_EXPLICIT_DECISION",
+      "title": "用户重申A2持续自主总账同步及A1优先等待规则",
+      "status": "STANDING_AUTHORIZATION_REAFFIRMED_A1_PRIORITY",
+      "event_date_text": "2026-12-13（DATE）",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "date_basis": "CURRENT_USER_DECISION_DATE",
+      "source": {
+        "path": "docs/project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md",
+        "commit": null,
+        "blob_sha": "f22d99d92d6d9f3e0564f80655d318425986c238",
+        "line_start": 15,
+        "line_end": 19,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261213/P0_RF_INTAKE_AND_A2_STANDING_AUTHORITY_REAFFIRMATION_ZH.md#L15-L19"
+      },
+      "task_ids": [],
+      "related_ids": [
+        "A2-TL-20261213-004"
+      ],
+      "result_summary": "用户在当前A2交互明确重申：A2认为有必要同步远端总账即可自主同步，无需逐次授权；A1写入期间A2主动等待，不能自行以完成或取消名义结束任务，待A1完成后A2写入、读回完成才结束。此为对2026-12-08已生效持续授权的重申，不是新工程授权。A2此前误用了旧逐次授权条款，现明确纠正；历史条款保留，不再作为现行限制。",
+      "remaining_issues": "范围仅docs/project-memory文档分支及脱敏项目事实；A1/A2同级同权、A1同步优先、非强制原子提交、父HEAD校验、保留历史与读回验证。无可靠共享开始/结束标志时不能观察A1实时工具调用；HEAD稳定不能证明A1空闲。已知A1正在写入或发生并发变化则让行，保持任务待同步；当前交互可执行期间做安全只读核对并复核可信结束证据。平台硬性中止或状态不可取得时不得假装无限等待、后台运行或已完成。不得擅自修改工程源码、扩大资源、放宽安全门禁或调用GPT历史回忆。",
+      "change_reason": "纠正误用历史逐次授权；保留2026-12-08现行规则并重申。"
+    },
+    {
       "id": "A1-TL-20261212-001",
       "record_source": "A2",
       "indexed_by": "A1",
@@ -27680,6 +27771,8 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261213-005",
+    "A2-TL-20261213-004",
     "A2-TL-20261213-003",
     "A1-TL-20261213-012",
     "A2-TL-20261213-002",
