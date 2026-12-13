@@ -240,10 +240,13 @@ A1于 2026-12-10T10:36:28.937Z 登记P2十九原件实物复审1条，原544条�
 
 A1本次补索引3条既存主账及1条当前管理记录，原646条保留，总计650条。
 
+A1新增Codex最小化调用用户决定1条，原650条保留。
+
 ## 已知首次登记时间的记录
 
 | 首次登记UTC | 最后更新时间UTC | 来源 | 记录 |
 |---|---|---|---|
+| 2026-12-13T07:46:57.887Z | 无单独修订证据 | A1 | [A1-TL-20261213-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_CODEX_MINIMUM_USE_USER_DECISION_ZH.md) 用户要求Codex最小化调用及联合诊断调度调整 |
 | 2026-12-13T07:40:31.588Z | 无单独修订证据 | A1 | [A1-TL-20261213-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_ACTION_AND_DIAGNOSTIC_CONTINUATION_0001_ZH.md) R03联合最小证据协调推进与独立诊断续接 |
 | 2026-12-13T07:33:26Z | 无单独修订证据 | A1 | [A1-TL-20261213-003](https://github.com/20592504720/KernelForge/blob/12e3d38b4d758cf767fc715e562cd5e8b02afb95/docs/project-memory/a1/20261213/R03_JOINT_ADMISSION_DIAGNOSTIC_V001_INTAKE_REVIEW_0001_ZH.md) R03联合安全准入与归档机制只读诊断V001实收及A1限定复审 |
 | 2026-12-13T07:23:22Z | 无单独修订证据 | A1 | [A1-TL-20261213-002](https://github.com/20592504720/KernelForge/blob/a34cd5af46a491c79e668747398374e91fe21803/docs/project-memory/a1/20261213/R03_JOINT_MINIMUM_EVIDENCE_COORDINATION_0001_ZH.md) P0/P1联合最小证据一次性协调请求发布 |
