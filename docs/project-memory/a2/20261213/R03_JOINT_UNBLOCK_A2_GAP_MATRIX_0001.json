@@ -1,0 +1,196 @@
+{
+  "schema": "kf.r03.a2.joint-unblock.review.v1",
+  "record_id": "A2-TL-20261213-002",
+  "recorded_utc": "2026-12-13T13:21:06Z",
+  "base_commit": "0358e7570de496bbf3ccad651cc7883deab8648a",
+  "status": "A2_INDEPENDENT_REVIEW_COMPLETE_LIMITED_EXTERNAL_AUTHORITY_BLOCKED",
+  "scope": "合法既有管理材料独立静态复核；不授予安全准入、工程执行或正式信用",
+  "source_records": [
+    "A1-TL-20261213-010",
+    "A1-TL-20261213-011",
+    "A1-TL-20261213-009",
+    "A2-TL-20261213-001"
+  ],
+  "audit_result": {
+    "name": "A2_JOINT_INDEPENDENT_AUDIT_RESULTS.json",
+    "bytes": 18976,
+    "sha256": "418330159d2ca633b6db378f256eef71cd059efa6e94bf41536c9ee15cbb2685",
+    "location": "本轮A2本地独立复核结果，未上传原附件"
+  },
+  "evidence": [
+    {
+      "kind": "diagnostic",
+      "bytes": 18115,
+      "sha256": "d66e58388dac1f7e10043c815f9f5bce55b6f18308d956b705ca913ade3b6f94",
+      "members": 13,
+      "manifest": 11,
+      "sha_entries": 12,
+      "edges": 87,
+      "receipt_sha256": "1b40f523feee0d91e90767fdb2d03283c13c5a8d39775cd410e185f86a81839f"
+    },
+    {
+      "kind": "P1_management",
+      "bytes": 2800309,
+      "sha256": "dcc1aedbc8fbb1550175725d28cb4a28222a3a9ba0f0fa1408fb71ed07e08480",
+      "members": 32,
+      "manifest": 30,
+      "sha_entries": 31,
+      "receipt_sha256": "37867df74047b3a63110d5aabc7a97b18317383521d03c10ed2e6bc58f4a696a",
+      "nodes": 4493,
+      "edges": 57506,
+      "details": 4475
+    },
+    {
+      "kind": "history_recovery_management_copy",
+      "bytes": 191392,
+      "sha256": "0cd422f4ca4b956bfdab5327dab028a07975b9faf22d4d7eff789368861e9870",
+      "members": 58,
+      "manifest": 56,
+      "sha_entries": 57,
+      "receipt_sha256": "1723b6a72d90650fef7b99d4c0f761116c8215844d7bf7794f475dd6c6e2dc73",
+      "edges": 83,
+      "targets": 51,
+      "remediation_refs": 42,
+      "v004_refs": 26,
+      "main_card_refs": 14,
+      "shared_node": 1,
+      "scope": "合法管理侧原件在获知新接收拒绝前完成复核；不代表接收端准入；获知后不再读取、扫描、重封或转交"
+    },
+    {
+      "kind": "P1_frozen_ledgers",
+      "counts": [
+        1301,
+        726,
+        21,
+        14,
+        7,
+        5
+      ],
+      "records": 2074,
+      "change_events": 2074,
+      "schemas_passed": 6,
+      "management_delta": {
+        "counts": [
+          55,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "records": 61,
+        "events": 61,
+        "edges": 129,
+        "not_canonical_full_snapshot": true
+      },
+      "identity_rows": 245,
+      "manifest": 243,
+      "sha_entries": 244,
+      "actual_files": 15,
+      "identity_only": 230,
+      "compound_key_required": true
+    },
+    {
+      "kind": "P0_contract",
+      "bytes": 47524,
+      "sha256": "9023a2e1378f5379c613833db6d7876e9da9023d00234bdc2c80e0e76f497332",
+      "members": 43,
+      "contract_bytes": 2720,
+      "contract_sha256": "c5147eb06453f3acaa88f2a3588c2b049e6cf7df86241e5a5f2f050a2ae6db3e",
+      "schema_count": 6,
+      "validated_objects": 7,
+      "validated_records": 22,
+      "reported_total": 253,
+      "outside_this_validation": 231
+    }
+  ],
+  "gaps": [
+    {
+      "id": "M01",
+      "status": "BLOCKED",
+      "owner": "实际安全Owner/部署方",
+      "evidence": "实际身份、权限链未证",
+      "resume_condition": "正式身份授权范围及联系渠道"
+    },
+    {
+      "id": "M02",
+      "status": "BLOCKED",
+      "owner": "准入及部署维护者",
+      "evidence": "E01/E02分类不构成生效规则/发出层证据",
+      "resume_condition": "既有原生事件元数据、规则ID版本、发出层、适用版本"
+    },
+    {
+      "id": "M03",
+      "status": "BLOCKED",
+      "owner": "安全Owner及部署维护者",
+      "evidence": "旧拒绝、R08/R09及新Q-REC-001分离；无实际归责",
+      "resume_condition": "对应合法原始元数据或缺失证明、权威归责"
+    },
+    {
+      "id": "M04",
+      "status": "PARTIAL_ORIGINAL_RECOVERED",
+      "owner": "合同Owner/签发者",
+      "evidence": "P0原合同、6原Schema实物匹配；P1原合同L01位置明确；仅管理侧找回",
+      "resume_condition": "适用权威确认、执行端正常准入及ACK"
+    },
+    {
+      "id": "M05",
+      "status": "BLOCKED",
+      "owner": "安全Owner+合同Owner",
+      "evidence": "必含CHECKPOINT与记录的Guard禁止冲突；68/77引用范围与64记录限制不同，未试封",
+      "resume_condition": "正式适用裁决、合法选单权限及阶段授权"
+    },
+    {
+      "id": "M06",
+      "status": "BLOCKED",
+      "owner": "P1保管者/准入维护者",
+      "evidence": "旧ISSUANCE_READ_BLOCKED原始回执缺，新Q-REC-001不是旧事件",
+      "resume_condition": "已有合法原始回执或缺失证明"
+    },
+    {
+      "id": "M07",
+      "status": "PARTIAL_CHECKPOINT_ID_ONLY",
+      "owner": "P1保管者/执行端",
+      "evidence": "KF/P1/CHECKPOINT/V001本地候选，最后可信正式提交null",
+      "resume_condition": "正式提交边界与真实回执"
+    },
+    {
+      "id": "M08",
+      "status": "PARTIAL_IDENTITY_RECONCILED",
+      "owner": "P1保管者/接收者",
+      "evidence": "245身份行与243 Manifest/244 SHA匹配，15件实物重算，230仅身份；六账2074记录/2074事件闭合",
+      "resume_condition": "合法原件可用性与接收、正式C17/C18证据"
+    },
+    {
+      "id": "M09",
+      "status": "BLOCKED",
+      "owner": "P1生成器记录保管者",
+      "evidence": "写入/失败/退出原始记录不足；3缺终态2超时未知",
+      "resume_condition": "真实既有记录或缺失证明，不重放生成器"
+    }
+  ],
+  "new_event": {
+    "id": "R03-P1-Q-REC-001",
+    "source": "A1-011截图转报；A2未直接取得原截图或底层事件",
+    "stage": "ADMIT_UNTRUSTED_SCAN",
+    "result": "BOUNDARY_DENIED",
+    "reported_crc": 58,
+    "reported_directory_refs": 82,
+    "emitter": "UNKNOWN",
+    "rule": "UNKNOWN",
+    "recipient_body_admitted": false,
+    "action": "保持拒绝，不重新接触或转交；管理侧独立复核仅限其自身合法来源"
+  },
+  "gates": {
+    "formal": "0/78",
+    "G0": "HOLD",
+    "H07": "SECURITY_STOP",
+    "BUILD": "STOP",
+    "READY_FOR_P2": false,
+    "C17": "NOT_EXECUTED",
+    "C18": "NOT_EXECUTED",
+    "budget": "UNCHANGED",
+    "round": "UNCHANGED"
+  },
+  "decision": "一次协调M01—09，仅待合法既存证据或有权裁决；未完成最终联合验收"
+}

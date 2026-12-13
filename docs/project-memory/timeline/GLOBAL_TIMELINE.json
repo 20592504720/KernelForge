@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-13T13:12:22.156Z",
-  "generated_by": "A1",
+  "generated_utc": "2026-12-13T13:21:06Z",
+  "generated_by": "A2",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 658,
-    "dated": 621,
+    "total": 659,
+    "dated": 622,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 4,
-    "registration_known": 429,
+    "registration_known": 430,
     "registration_unknown": 229,
     "a1_increment": 309,
     "document_maintenance_commit_records": 96,
@@ -37,7 +37,7 @@
     "a2_recovered_current_management_records": 2,
     "a2_current_management_advice": 4,
     "a2_current_taskpack_issuance": 1,
-    "a2_current_management_review": 3
+    "a2_current_management_review": 4
   },
   "source_manifest": [
     {
@@ -758,6 +758,22 @@
       "base_commit": "e756bcb599c028bbe2ac51ff17e3fd547debc15b",
       "source": "A1",
       "scope": "本次固定源、事件及M01—M09机器可读矩阵"
+    },
+    {
+      "path": "docs/project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_INDEPENDENT_REVIEW_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "4ca1082aa5de1b7ca96c48931a68175a0e3c8edd",
+      "base_commit": "0358e7570de496bbf3ccad651cc7883deab8648a",
+      "source": "A2",
+      "scope": "R03 A2联合解阻独立复核与P1六账证据闭包"
+    },
+    {
+      "path": "docs/project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_GAP_MATRIX_0001.json",
+      "commit": null,
+      "blob_sha": "694ad658fa20702708f23d37d6e715fc8814fa95",
+      "base_commit": "0358e7570de496bbf3ccad651cc7883deab8648a",
+      "source": "A2",
+      "scope": "本次M01—M09缺件与恢复条件机器矩阵"
     }
   ],
   "dated_records": [
@@ -19667,6 +19683,64 @@
       "duplicate_policy": "限定恢复原件与管理端核验，不代表接收/采用/正式验收。"
     },
     {
+      "id": "A2-TL-20261213-002",
+      "role": "P0/P1/A1/A2",
+      "title": "R03 A2联合解阻独立复核与P1六账证据闭包",
+      "status": "A2_INDEPENDENT_REVIEW_COMPLETE_LIMITED_EXTERNAL_AUTHORITY_BLOCKED",
+      "source_kind": "INDEPENDENT_MANAGEMENT_ARTIFACT_REVIEW_AND_FIXED_REMOTE_LEDGER",
+      "result_summary": "按010分工完成A2独立静态复核：管理侧3份合法既有ZIP共103成员实解压CRC、97 Manifest、100 SHA记录通过；诊断87边、P1管理图57506有向边和4493节点结构闭合、历史恢复83边51目标及42整改引用/26 V004/14主卡逐项对账；P1原六账2074记录/2074事件及6原Schema全部通过，管理增量61记录/61事件/129边独立保留；M08的245冻结身份行、243 Manifest和244 SHA清单匹配，15件实物重算一致，230仅身份；P0原合同及6 Schema实物复核、7增量对象22记录通过。确认A1最新011，P1接收端新BOUNDARY_DENIED独立保留，不重读或转交。",
+      "remaining_issues": "M01—03实际Owner、部署及规则/发出层未证；M04管理侧原合同找回但适用裁决/接收未证；M05安全裁决未取得；M06旧原始拒绝回执缺失；M07可信正式提交边界未知；M08仅身份子项限定闭合、非实际全量交付；M09生成器原始写入/失败/退出记录不足。P0 CHECKPOINT静态冲突及P1 L01路径不符保持冻结；新接收拒绝不等于旧异常根因，P0/P1 C17/C18未完成。正式0/78、G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false，预算/轮次不变。",
+      "record_source": "A2",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "event_date_text": "2026-12-13",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": null,
+      "event_at_range_utc": null,
+      "time_precision": "DATE",
+      "event_timezone": "UTC+08:00",
+      "date_basis": "CURRENT_MANAGEMENT_REVIEW_DATE",
+      "recorded_utc": "2026-12-13T13:21:06Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T13:21:06Z",
+      "source": {
+        "path": "docs/project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_INDEPENDENT_REVIEW_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "4ca1082aa5de1b7ca96c48931a68175a0e3c8edd",
+        "line_start": 1,
+        "line_end": 38,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_INDEPENDENT_REVIEW_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-JOINT-ADMISSION-DIAGNOSTIC-V001",
+        "R03-P1-Q-REC-001",
+        "R03-MGMT-ZIP-0001",
+        "INV-ARCHIVE-CHECKPOINT-01",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261213-003",
+        "A1-TL-20261213-007",
+        "A1-TL-20261213-008",
+        "A1-TL-20261213-009",
+        "A1-TL-20261213-010",
+        "A1-TL-20261213-011",
+        "A2-TL-20261213-001"
+      ],
+      "supersedes": null,
+      "change_reason": "用户批准分工后，独立实物复验及P1身份闭包；同步前让行并纳入A1新拒绝转报。",
+      "duplicate_policy": "A1历史恢复及旧事件仅引用；不重复登记或增加正式信用。"
+    },
+    {
       "id": "A1-TL-20261212-001",
       "record_source": "A2",
       "indexed_by": "A1",
@@ -27437,6 +27511,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261213-002",
     "A1-TL-20261213-011",
     "A1-TL-20261213-010",
     "A1-TL-20261213-009",

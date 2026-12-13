@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 658 条来源索引记录（621 条有事件或章节日期、37 条日期不确定）。原657条来源索引均保留；新增A1-TL-20261213-011专项复核与权威提请，不增加正式信用。
+共 659 条来源索引记录（622 条有事件或章节日期、37 条日期不确定）。原658条来源索引均保留；新增A2-TL-20261213-002专项独立复核，不增加正式信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -796,6 +796,7 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-13T11:35:09.875301Z（SUBSECOND） | A1 · P1 | [A1-TL-20261213-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/P1_R03_MANAGEMENT_ZIP_INTAKE_REVIEW_0001_ZH.md#L1-L40) P1 R03管理材料合并ZIP实收与A1限定复核 | 2026-12-13T11:50:46Z |
 | 2026-12-13T12:09:50Z（SUBSECOND） | A1 · P0 | [A1-TL-20261213-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/P0_R03_MANAGEMENT_RULING_REQUEST_INTAKE_REVIEW_0001_ZH.md#L1-L47) P0 R03独立管理包归档权限及原六账合同恢复裁决提请实收与A1限定复核 | 2026-12-13T12:09:50Z |
 | 2026-12-13T12:30:48.212Z（SUBSECOND） | A1 · P0/P1 | [A1-TL-20261213-009](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_JOINT_HISTORICAL_ORIGINALS_RECOVERY_0001_ZH.md) R03 P0/P1联合深度解阻真实历史原件恢复 | 2026-12-13T12:30:48.212Z |
+| 2026-12-13（DATE） | A2 · P0/P1/A1/A2 | [A2-TL-20261213-002](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_INDEPENDENT_REVIEW_0001_ZH.md) R03 A2联合解阻独立复核与P1六账证据闭包 | 2026-12-13T13:21:06Z |
 
 ## 日期未确定的历史索引
 
