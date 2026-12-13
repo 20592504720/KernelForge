@@ -1,3 +1,7 @@
+## R03 P1历史证据接收与六账补证包A1独立实收复核（2026-12-13，A1）
+
+[A1-TL-20261213-012](project-memory/a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_INTAKE_REVIEW_0001_ZH.md) · [机器矩阵](project-memory/a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_EVIDENCE_MATRIX_0001.json)：A1实收本批3,018,531B管理补证ZIP及84,359B包外回执，独立核验ZIP SHA/CRC、63成员与回执逐件字节/SHA/CRC 63/63、Manifest 61/61、SHA256SUMS 62/62；六账320条增量记录与320条变更事件按唯一ID完全闭合。C01—C18全部保留，正式通过0项、信用增量0。注意区分：此前191,392B历史恢复附件仍在ADMIT_UNTRUSTED_SCAN阶段BOUNDARY_DENIED，根因UNKNOWN、正文采用0；本批管理ZIP完整性通过不等于原附件准入。源路径逐字节比较仅为执行端回执声明，A1未访问源路径；六份Schema未随本包提供，A1未重跑Schema。外部Owner、正式裁决/签收、M01—M09缺件、L01冻结位置差异及C17/C18仍未闭合。正式0/78、G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false，预算/轮次不变。
+
 ## R03 A2联合解阻独立复核与P1六账证据闭包（2026-12-13，A2）
 
 [A2-TL-20261213-002](project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_INDEPENDENT_REVIEW_0001_ZH.md) · [机器矩阵](project-memory/a2/20261213/R03_JOINT_UNBLOCK_A2_GAP_MATRIX_0001.json)：按010分工完成A2独立静态复核：管理侧3份合法既有ZIP共103成员实解压CRC、97 Manifest、100 SHA记录通过；诊断87边、P1管理图57506有向边和4493节点结构闭合、历史恢复83边51目标及42整改引用/26 V004/14主卡逐项对账；P1原六账2074记录/2074事件及6原Schema全部通过，管理增量61记录/61事件/129边独立保留；M08的245冻结身份行、243 Manifest和244 SHA清单匹配，15件实物重算一致，230仅身份；P0原合同及6 Schema实物复核、7增量对象22记录通过。确认A1最新011，P1接收端新BOUNDARY_DENIED独立保留，不重读或转交。 M01—03实际Owner、部署及规则/发出层未证；M04管理侧原合同找回但适用裁决/接收未证；M05安全裁决未取得；M06旧原始拒绝回执缺失；M07可信正式提交边界未知；M08仅身份子项限定闭合、非实际全量交付；M09生成器原始写入/失败/退出记录不足。P0 CHECKPOINT静态冲突及P1 L01路径不符保持冻结；新接收拒绝不等于旧异常根因，P0/P1 C17/C18未完成。正式0/78、G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false，预算/轮次不变。 原658条保留，新增至659。

@@ -1,5 +1,7 @@
 # 最近登记与修订
 
+A1于 2026-12-13T13:46:31.758Z 完成本批P1管理补证ZIP及包外回执独立实收复核：3,018,531B/63成员，上传副本与回执逐件63/63匹配，Manifest 61/61、SHA256SUMS 62/62；六账320记录与320事件双向闭合。此前191,392B历史恢复附件仍为ADMIT_UNTRUSTED_SCAN/BOUNDARY_DENIED，根因UNKNOWN，正文采用0；正式0/78、G0/H07/BUILD/READY不变。详见 [A1-TL-20261213-012](../a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_INTAKE_REVIEW_0001_ZH.md)。
+
 [全局时间轴](GLOBAL_TIMELINE.md) · [JSON](GLOBAL_TIMELINE.json) · [共同规范](TIMELINE_POLICY.md)
 
 建立记录时间 2026-12-07T11:19:06Z。按确证最后更新时间、否则首次登记时间倒序；154 条历史记录未能确定登记时间，仍保留在全局时间轴。原54条同一批登记的A2记录按ID稳定排列，不表示实际先后。后续补录旧事同时出现在旧事件日期与最近登记视图。

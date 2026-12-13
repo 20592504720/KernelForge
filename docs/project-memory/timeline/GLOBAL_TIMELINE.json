@@ -1,7 +1,7 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-13T13:21:06Z",
-  "generated_by": "A2",
+  "generated_utc": "2026-12-13T13:46:31.758Z",
+  "generated_by": "A1",
   "source_baseline_commit": "24b6a039c48518568af74c702b6cbd144725c48d",
   "time_policy": {
     "display_zone": "UTC+08:00",
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 659,
-    "dated": 622,
+    "total": 660,
+    "dated": 623,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 4,
-    "registration_known": 430,
+    "registration_known": 431,
     "registration_unknown": 229,
-    "a1_increment": 309,
+    "a1_increment": 310,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -774,6 +774,22 @@
       "base_commit": "0358e7570de496bbf3ccad651cc7883deab8648a",
       "source": "A2",
       "scope": "本次M01—M09缺件与恢复条件机器矩阵"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_INTAKE_REVIEW_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "4959b105faee905938ca61ffc7e7c35f9c5c7c31",
+      "base_commit": "483ef97b84106991ef6f457f308ea86e5f8ca826",
+      "source": "A1",
+      "scope": "R03 P1历史证据接收与六账补证包A1独立实收复核"
+    },
+    {
+      "path": "docs/project-memory/a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_EVIDENCE_MATRIX_0001.json",
+      "commit": null,
+      "blob_sha": "5524ee9ec38fbee5b733c5d6f468302ccb5d4642",
+      "base_commit": "483ef97b84106991ef6f457f308ea86e5f8ca826",
+      "source": "A1",
+      "scope": "本批管理ZIP、六账320条增量、原附件拒绝与门禁机器核验矩阵"
     }
   ],
   "dated_records": [
@@ -19741,6 +19757,69 @@
       "duplicate_policy": "A1历史恢复及旧事件仅引用；不重复登记或增加正式信用。"
     },
     {
+      "id": "A1-TL-20261213-012",
+      "role": "P1/A1/A2",
+      "title": "R03 P1历史证据接收与六账补证包A1独立实收复核",
+      "status": "A1_MANAGEMENT_PACKAGE_INTEGRITY_PASS_LIMITED_UNDERLYING_ARCHIVE_ADMISSION_BLOCKED",
+      "source_kind": "INDEPENDENT_REVIEW_OF_USER_UPLOADED_MANAGEMENT_PACKAGE_AND_RECEIPT",
+      "result_summary": "A1独立核验3,018,531B管理补证ZIP及84,359B包外回执：63成员、CRC及回执逐件字节/SHA/CRC对照63/63，Manifest 61/61、SHA256SUMS 62/62；六账320条记录与320条变更事件按唯一记录ID/事件ID完全闭合。C01—C18全部保留但正式通过0项。此前191,392B历史恢复附件仍在ADMIT_UNTRUSTED_SCAN阶段BOUNDARY_DENIED，根因UNKNOWN、正文采用0；本次管理ZIP通过完整性复核不等于原附件准入。",
+      "remaining_issues": "源端原始文件逐字节比较仅由执行端回执声明，A1未访问源路径；六份Schema未随本包提供，A1未重跑Schema。外部安全/合同Owner身份、正式裁决、送达与签收、M01—M09缺件、L01冻结V001位置差异、C17/C18及全部正式信用仍未闭合。",
+      "record_source": "A1",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "event_date_text": "2026-12-13T13:28:54.233036Z",
+      "event_start_date": "2026-12-13",
+      "event_end_date": "2026-12-13",
+      "event_at_utc": "2026-12-13T13:28:54.233036Z",
+      "event_at_range_utc": null,
+      "time_precision": "SUBSECOND",
+      "event_timezone": "UTC",
+      "date_basis": "EXTERNAL_RECEIPT_TIMESTAMP",
+      "recorded_utc": "2026-12-13T13:46:31.758Z",
+      "last_updated_utc": null,
+      "indexed_utc": "2026-12-13T13:46:31.758Z",
+      "source": {
+        "path": "docs/project-memory/a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_INTAKE_REVIEW_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "4959b105faee905938ca61ffc7e7c35f9c5c7c31",
+        "line_start": 1,
+        "line_end": 49,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261213/R03_P1_RECOVERY_STATUS_07A70BAB_A1_INTAKE_REVIEW_0001_ZH.md"
+      },
+      "task_ids": [
+        "KF-R03-P1-REC-07a70bab63234d70b316f7a5a8686035",
+        "R03-P1-Q-REC-001",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "candidate_cid": null,
+      "related_ids": [
+        "A1-TL-20261213-011",
+        "A1-TL-20261213-010",
+        "A1-TL-20261213-009",
+        "A2-TL-20261213-002",
+        "A1-TL-20261213-007"
+      ],
+      "supersedes": null,
+      "change_reason": "收到晚于A2-002登记时点的新P1管理补证包；A1对本次新包独立实收并核验，不覆盖旧记录或重复计A2此前复核。",
+      "duplicate_policy": "仅记录本批3,018,531B新管理补证包；不与此前2,800,309B管理包或191,392B被拒历史附件混同，不增加正式信用。"
+    },
+    {
       "id": "A1-TL-20261212-001",
       "record_source": "A2",
       "indexed_by": "A1",
@@ -27511,6 +27590,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261213-012",
     "A2-TL-20261213-002",
     "A1-TL-20261213-011",
     "A1-TL-20261213-010",
