@@ -1,3 +1,9 @@
+A1于 2026-12-14T01:48:07.644Z 登记A1管理终端身份与远端总账唯一上下文来源确认：A1治理约束：远端唯一上下文来源、A1/A2身份隔离；核心5/5、固定基线666个唯一ID，未扩大授权。 详见 [A1-TL-20261214-001](../a1/20261214/A1_CONTEXT_SOURCE_AND_IDENTITY_POLICY_0001_ZH.md)。
+
+A1于 2026-12-14T01:48:07.644Z 登记P3/W04上下文整改三份JSON实收及A1限定复核：P3三JSON实收重算，AFTER及POST引用匹配；作者七项PASS、手动第28次摘要Max、首恢复40227；自动阈值/切换未验、Token差1315及原件缺口，W04-CTX-01 OPEN，0/14，条件等待。 详见 [A1-TL-20261214-002](../a1/20261214/P3_W04_CONTEXT_REMEDIATION_A1_INTAKE_REVIEW_0001_ZH.md)。
+
+A1于 2026-12-14T01:48:07.644Z 登记P4/W05架构重构静态A段ZIP实收及上下文整改限定复核：P4静态A段ZIP954963B/118成员/CRC、Manifest116/116、SHA117/117、回执118/118匹配；六账538、7046节点/10814正反边；225历史前缀最终null待证、上下文整改为作者报告，管理准入待审，0/16，条件等待。 详见 [A1-TL-20261214-003](../a1/20261214/P4_W05_RF_STATIC_A_ARCHIVE_AND_CONTEXT_A1_INTAKE_REVIEW_0001_ZH.md)。
+
 A2于 2026-12-14T01:41:01.167Z 登记P2/W03架构重构A段预封材料实收、上下文整改及A2限定复核：RAR 164/164 CRC、162/162 Manifest、163/163 SHA、13/13发行原文件、4/4管理blob、6/6所附Schema及167/167正反向关系通过；六账648，420旧行逐行继承待证，25批次事件非逐行闭包。作者12/14静态，2 NOT_RUN；31证据25/5/1。两版V8各7清单/4本体，独审发现未闭。待独立人工Reviewer和正式ZIP/下载/ACK；上下文200000阈值运行态PASS为作者报告，真实摘要及恢复NOT_VERIFIED。P2 0/20、全局0/78，门禁与预算轮次不变。 详见 [A2-TL-20261214-001](../a2/20261214/P2_RF_A_STAGE_PREPACK_AND_CONTEXT_A2_REVIEW_0001_ZH.md)。
 
 A1于 2026-12-13T15:57:35.108Z 登记OpenCode Desktop本机只读路径定位：CLI debug paths成功返回data/cache/config/state/tmp/bin/log/repos/db路径；日志目录与opencode.db路径已知，但尚未枚举日志、读取正文或检查数据库/进程。Desktop根因仍UNKNOWN。详见 [A1-TL-20261213-014](../a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md#L1-L37)。
