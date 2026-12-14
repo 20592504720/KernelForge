@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 674 条来源索引记录（637 条有事件或章节日期、37 条日期不确定）。原673条完整保留，新增A1 R01启动条件纠偏。原672条完整保留，新增A1最终恢复第一轮独立任务包发行。原671条完整保留，新增A1绝对两轮上限裁决。本轮原670条保留，新增A1最终两轮恢复裁决。原669条来源索引全部保留；新增A2-TL-20261214-002，不增加正式信用。
+共 675 条来源索引记录（638 条有事件或章节日期、37 条日期不确定）。原674条完整保留，新增用户终止旧体系并零继承全量重构裁决。原673条完整保留，新增A1 R01启动条件纠偏。原672条完整保留，新增A1最终恢复第一轮独立任务包发行。原671条完整保留，新增A1绝对两轮上限裁决。本轮原670条保留，新增A1最终两轮恢复裁决。原669条来源索引全部保留；新增A2-TL-20261214-002，不增加正式信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -824,6 +824,8 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-14（DATE） | A1 · P0/P1/P2/P3/P4/A1/A2 | [A1-TL-20261214-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_FIVE_INDEPENDENT_TASKPACK_ISSUANCE_0001_ZH.md#L1-L37) 最终解阻第一完整轮次五窗口独立任务包生成及发行核验 | 2026-12-14T02:42:21.515Z |
 
 | 2026-12-14（DATE） | A1 · P0/A1/P0-P4 | [A1-TL-20261214-007](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_ACTIVATION_CONTROL_AND_P0_INTAKE_0001_ZH.md#L1-L16) R01 P0收件准入报告及A1启动条件纠偏：统一管理时限与一次性升级 | 2026-12-14T02:53:12.478Z |
+
+| 2026-12-14（DATE） | A1 · P0/P1/P2/P3/P4/A1/A2 | [A1-TL-20261214-008](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/USER_TERMINATION_OF_LEGACY_RECOVERY_AND_ZERO_INHERITANCE_REBUILD_0001_ZH.md#L1-L20) 用户最终裁决：立即终止旧研发体系及剩余解阻轮次，零继承全量重构 | 2026-12-14T02:57:58.849Z |
 
 ## 日期未确定的历史索引
 
