@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-14T02:42:21.515Z",
+  "generated_utc": "2026-12-14T02:53:12.478Z",
   "generated_by": "A1",
   "source_baseline_commit": "15b9445f6935e0eff859ce5d4cf632d2614ba549",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 673,
-    "dated": 636,
+    "total": 674,
+    "dated": 637,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 6,
-    "registration_known": 444,
+    "registration_known": 445,
     "registration_unknown": 229,
-    "a1_increment": 318,
+    "a1_increment": 319,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -895,6 +895,14 @@
       "base_commit": "b2ed1a7164a7811921cbeee4b068c9ece1455764",
       "source": "A1",
       "scope": "最终解阻第一完整轮次五窗口独立任务包生成及发行核验"
+    },
+    {
+      "path": "docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_ACTIVATION_CONTROL_AND_P0_INTAKE_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "f9d97e84b0f00b392554ff1e5afcffdb0fab07a4",
+      "base_commit": "f07325c2c404c40fc95075dde220f65b0e04ef05",
+      "source": "A1",
+      "scope": "R01 P0收件准入报告及A1启动条件纠偏：统一管理时限与一次性升级"
     }
   ],
   "dated_records": [
@@ -26986,6 +26994,52 @@
       "result_summary": "用户要求开始并按既往要求分别输出五个任务包，不生成母包。A1实际读取最新远端672条、五核心文件及004/005裁决和各窗最新审查原始管理记录，生成KF-FINAL-RECOVERY-R01五份独立ZIP及五份对应包外发行核验JSON，均实际核验通过。5×17成员、30张本轮调度卡、114逐卡证据要求、18条唯一跨窗路线（36两端引用）。独立进程静态核验CRC/UTF8/解压读回85/85、Manifest75/75、SHA清单80/80、严格JSON50/50、114正反向需求关系、18路线双端一致，6路径与2 JSON负例拒绝；5份回执逐件列字节/SHA/CRC。保留原78正式义务，任务卡为调度别名而非新增分母。",
       "remaining_issues": "任务包已生成并向用户提供独立下载入口，执行端实际接收/下载/Guard准入、当前候选、各窗共同起止UTC及剩余可信预算/轮次、实际权威与正式操作许可仍未验证。用户要求开始第一轮，但本记录不能证明五窗已实际启动；统一开始/关闭时间须按现有合法预算最严格边界确认，不得延期。原任务合同完整卡、云机现场及全部底层原件本次发行端未全量取得；执行端须依法绑定实际原合同，不补造原ID。三权威0/3；G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false、B/C/D NOT_AUTHORIZED、全局正式0/78及原预算/轮次不变。第二轮未发行且不得自动启动；绝对2完整轮，零额外轮；未操作云机/产品/源码/真实资源，未上传任务包本体至公开仓库。",
       "change_reason": "用户明确开始并分别发行五窗任务包；记实际生成及独立读回，不冒记实际派发/正式恢复。"
+    },
+    {
+      "record_source": "A1",
+      "event_at_range_utc": null,
+      "event_timezone": "UTC+08:00",
+      "event_start_date": "2026-12-14",
+      "event_end_date": "2026-12-14",
+      "recorded_utc": "2026-12-14T02:53:12.478Z",
+      "indexed_utc": "2026-12-14T02:53:12.478Z",
+      "last_updated_utc": null,
+      "candidate_cid": null,
+      "supersedes": null,
+      "duplicate_policy": "同一R01收件转报及启动管理纠偏，非新增轮次或实际执行授权",
+      "id": "A1-TL-20261214-007",
+      "role": "P0/A1/P0-P4",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "source_kind": "CURRENT_USER_SCREENSHOT_AND_A1_TASKPACK_REREAD_MANAGEMENT_CORRECTION",
+      "title": "R01 P0收件准入报告及A1启动条件纠偏：统一管理时限与一次性升级",
+      "status": "P0_INTAKE_REPORTED_MANAGEMENT_WINDOW_FIXED_FORMAL_AUTHORITY_BLOCKED",
+      "event_date_text": "2026-12-14（DATE）",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "date_basis": "CURRENT_INTERACTION_DATE_SCREENSHOT_REPORT_SEPARATE",
+      "source": {
+        "path": "docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_ACTIVATION_CONTROL_AND_P0_INTAKE_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "f9d97e84b0f00b392554ff1e5afcffdb0fab07a4",
+        "line_start": 1,
+        "line_end": 16,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_ACTIVATION_CONTROL_AND_P0_INTAKE_0001_ZH.md#L1-L16"
+      },
+      "task_ids": [
+        "P0-01",
+        "P0-02",
+        "P0-03",
+        "P0-04",
+        "P0-05"
+      ],
+      "related_ids": [
+        "A1-TL-20261214-004",
+        "A1-TL-20261214-005",
+        "A1-TL-20261214-006"
+      ],
+      "result_summary": "用户当前截图显示P0/W01报告2026-12-14T02:50:21Z核验任务ZIP 26738B/SHA256 2642150f82b05c525ceee83a8731ee1da345f6e6cd9249716265d49228b55dd1，17成员与发行回执一致、两附件准入通过、退出0；与006发行身份一致。为执行端截图报告，未直接访问云机或取得原始准入回执，不冒认独立运行核验。P0弹窗指出13_ROUND_CONTROL.json起止为空、预算/可信轮次、正式CID及执行范围未确认，G0 HOLD/H07 SECURITY_STOP/BUILD STOP；P0-01至05正式执行受阻。A1本次实际重新读取P0原任务ZIP内01_EXECUTION_ZH.md及13_ROUND_CONTROL.json确认起止null，承认发行设计缺陷：完整性通过不等于启动条件闭合。",
+      "remaining_issues": "P0截图报告准入通过尚待真实原始回执；其他四窗实际接收未证。当前候选/原任务ID/预算/可信轮数及外部权威未取得，不得假称解阻。正式信用0/78、三权威0/3、G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false、B/C/D NOT_AUTHORIZED不变。未实际派发本管理通知至执行端，用户需转达；未操作云机、修改旧ZIP、重扫受限材料、增授资源/测试/构建权限或启动第二轮。",
+      "change_reason": "A1管理调度纠偏（非安全或工程授权）：依据用户已明确开始R01及绝对两轮裁决，以首个已报告P0接收核验时刻2026-12-14T02:50:21Z作为共享管理计时锚点，设定本轮管理关闭上限2026-12-14T05:50:21Z（北京时间10:50:21—13:50:21，3小时）；这是本次A1选定的墙钟管理上限，不是五窗实际开始证明、不是新增计算或Provider预算、不是追认过去执行权限。每窗原已授权资源/可信轮数/操作范围更严则以更严限制为准，UNKNOWN不猜填、不启动受限操作；未获有效执行权的分支保持BLOCKED。此时间上限适用于同一R01，不增加子轮、重置或延期。共同缺口由A端统一汇总现有M01—M09、R03-MGMT-ZIP-0001/SAFETY及R03-C18-COORD-0001，重复问题引用本记录、不要求逐窗重报或重复诊断；各窗只新增确切新阻塞或真实权威回执。当前有合法可读原卡、候选身份、预算原始记录者在既有权限内核对一次，已有合法独立任务即按原有效授权推进；无合法工作则停止该分支，不制造静态成果填时。真正的外部安全、合同、资源Owner与独立Reviewer不得由A1/A2冒签，实际适用裁决或权威来源仍缺；T04正式签发与绑定仍待真实P2输入，静态提案不代签。P0建议选2并附管理通知，不能将本管理通知冒作正式准入裁决。轮末按实际执行/验收状态统一裁决，若无可证实实质解阻及可行剩余路径，不使用第二轮。"
     }
   ],
   "undated_records": [
@@ -28283,6 +28337,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261214-007",
     "A1-TL-20261214-006",
     "A1-TL-20261214-005",
     "A1-TL-20261214-004",
