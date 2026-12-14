@@ -1,6 +1,6 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-14T02:31:53.801Z",
+  "generated_utc": "2026-12-14T02:42:21.515Z",
   "generated_by": "A1",
   "source_baseline_commit": "15b9445f6935e0eff859ce5d4cf632d2614ba549",
   "time_policy": {
@@ -14,17 +14,17 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 672,
-    "dated": 635,
+    "total": 673,
+    "dated": 636,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 6,
-    "registration_known": 443,
+    "registration_known": 444,
     "registration_unknown": 229,
-    "a1_increment": 317,
+    "a1_increment": 318,
     "document_maintenance_commit_records": 96,
     "legacy_topic_row_references": 24,
     "legacy_additional_dated_details": 6,
@@ -887,6 +887,14 @@
       "base_commit": "392f48e0bff3b3a3544a9c09fa813159d568e592",
       "source": "A1",
       "scope": "用户补充硬性裁决：仅允许最多两个完整恢复轮次，禁止任何第三轮或小轮次"
+    },
+    {
+      "path": "docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_FIVE_INDEPENDENT_TASKPACK_ISSUANCE_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "1e88fce4d01adba72f5644aaa96b14388b3ae73c",
+      "base_commit": "b2ed1a7164a7811921cbeee4b068c9ece1455764",
+      "source": "A1",
+      "scope": "最终解阻第一完整轮次五窗口独立任务包生成及发行核验"
     }
   ],
   "dated_records": [
@@ -26939,6 +26947,45 @@
       "result_summary": "用户明确：任何形式的第三轮或者小轮次均不允许，最多完整两个轮次就必须回到正轨。此为A1-TL-20261214-004的强化约束，第一轮成功即恢复正式研发，最多第二完整轮结束必须五窗5/5实际恢复正式任务；否则按原决定终止旧研发体系并进入零继承全量重构。",
       "remaining_issues": "本轮仅登记用户硬性裁决及A1解释，未派发或启动两轮。G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false、B/C/D NOT_AUTHORIZED、全局0/78保持。正式执行仍须合法授权及原门禁；失败后的零继承不自动授权物理删除或销毁安全审计记录。",
       "change_reason": "A1执行口径：全局共享轮次计数，五窗口与A1/A2共同受限；禁止子轮、半轮、预备执行轮、追加轮、补证轮、专项续接轮、改名重启、窗口各自计轮、延长轮末再整改等变相增加执行机会。完整轮内必须一次统筹已知整改、协调、验证、交付、独立复审及最终裁决，设定固定边界，不得以无限补件延长轮次。轮末复审是该轮组成部分，不单独发起补救执行；第二轮结束后仅判定通过或失败，不再下发任何旧体系整改。按前项既定标准判定5/5正式执行及各至少一项独立可验收成果；不以静态成果、报告、局部恢复、条件等待或承诺替代。若第一轮确认不可恢复，可提前失败退出。原预算及工程轮次不重置。"
+    },
+    {
+      "record_source": "A1",
+      "event_at_range_utc": null,
+      "event_timezone": "UTC+08:00",
+      "event_start_date": "2026-12-14",
+      "event_end_date": "2026-12-14",
+      "recorded_utc": "2026-12-14T02:42:21.515Z",
+      "indexed_utc": "2026-12-14T02:42:21.515Z",
+      "last_updated_utc": null,
+      "candidate_cid": null,
+      "supersedes": null,
+      "duplicate_policy": "同一全局第一完整轮的独立任务包发行；不新增正式任务、实际执行或子轮次。",
+      "id": "A1-TL-20261214-006",
+      "role": "P0/P1/P2/P3/P4/A1/A2",
+      "record_type": "CURRENT_TASKPACK_ISSUANCE",
+      "source_kind": "USER_EXPLICIT_TASKPACK_REQUEST_AND_A1_LOCAL_INDEPENDENT_VERIFICATION",
+      "title": "最终解阻第一完整轮次五窗口独立任务包生成及发行核验",
+      "status": "PACKS_GENERATED_INDEPENDENT_LOCAL_VERIFICATION_PASS_DELIVERY_UNCONFIRMED",
+      "event_date_text": "2026-12-14（DATE）",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "date_basis": "CURRENT_INTERACTION_ISSUANCE_DATE",
+      "source": {
+        "path": "docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_FIVE_INDEPENDENT_TASKPACK_ISSUANCE_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "1e88fce4d01adba72f5644aaa96b14388b3ae73c",
+        "line_start": 1,
+        "line_end": 37,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_FIVE_INDEPENDENT_TASKPACK_ISSUANCE_0001_ZH.md#L1-L37"
+      },
+      "task_ids": [],
+      "related_ids": [
+        "A1-TL-20261214-004",
+        "A1-TL-20261214-005"
+      ],
+      "result_summary": "用户要求开始并按既往要求分别输出五个任务包，不生成母包。A1实际读取最新远端672条、五核心文件及004/005裁决和各窗最新审查原始管理记录，生成KF-FINAL-RECOVERY-R01五份独立ZIP及五份对应包外发行核验JSON，均实际核验通过。5×17成员、30张本轮调度卡、114逐卡证据要求、18条唯一跨窗路线（36两端引用）。独立进程静态核验CRC/UTF8/解压读回85/85、Manifest75/75、SHA清单80/80、严格JSON50/50、114正反向需求关系、18路线双端一致，6路径与2 JSON负例拒绝；5份回执逐件列字节/SHA/CRC。保留原78正式义务，任务卡为调度别名而非新增分母。",
+      "remaining_issues": "任务包已生成并向用户提供独立下载入口，执行端实际接收/下载/Guard准入、当前候选、各窗共同起止UTC及剩余可信预算/轮次、实际权威与正式操作许可仍未验证。用户要求开始第一轮，但本记录不能证明五窗已实际启动；统一开始/关闭时间须按现有合法预算最严格边界确认，不得延期。原任务合同完整卡、云机现场及全部底层原件本次发行端未全量取得；执行端须依法绑定实际原合同，不补造原ID。三权威0/3；G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false、B/C/D NOT_AUTHORIZED、全局正式0/78及原预算/轮次不变。第二轮未发行且不得自动启动；绝对2完整轮，零额外轮；未操作云机/产品/源码/真实资源，未上传任务包本体至公开仓库。",
+      "change_reason": "用户明确开始并分别发行五窗任务包；记实际生成及独立读回，不冒记实际派发/正式恢复。"
     }
   ],
   "undated_records": [
@@ -28236,6 +28283,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A1-TL-20261214-006",
     "A1-TL-20261214-005",
     "A1-TL-20261214-004",
     "A2-TL-20261214-002",

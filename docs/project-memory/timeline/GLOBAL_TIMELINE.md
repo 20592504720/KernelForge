@@ -4,7 +4,7 @@
 
 [机器索引](GLOBAL_TIMELINE.json) · [最近登记与修订](LATEST_CHANGES.md) · [共同维护规范](TIMELINE_POLICY.md) · [共享总账](../../PROJECT_HANDOFF.md)
 
-共 672 条来源索引记录（635 条有事件或章节日期、37 条日期不确定）。原671条完整保留，新增A1绝对两轮上限裁决。本轮原670条保留，新增A1最终两轮恢复裁决。原669条来源索引全部保留；新增A2-TL-20261214-002，不增加正式信用。
+共 673 条来源索引记录（636 条有事件或章节日期、37 条日期不确定）。原672条完整保留，新增A1最终恢复第一轮独立任务包发行。原671条完整保留，新增A1绝对两轮上限裁决。本轮原670条保留，新增A1最终两轮恢复裁决。原669条来源索引全部保留；新增A2-TL-20261214-002，不增加正式信用。
 
 按事件起始日期或章节来源日期分组。精确时刻使用UTC，日分组用UTC+08:00；仅日期无时区按原文日历日，不补时刻。区间按起始日；同日无时刻的记录不推定发生顺序。未知日期单列，登记时间与历史日期不混淆。
 
@@ -820,6 +820,8 @@ A2专属复核 2026-12-07T14:41:34Z：[自审及纠偏](../a2/20261207/A2_LEDGER
 | 2026-12-14（DATE） | A1 · P0/P1/P2/P3/P4/A1/A2 | [A1-TL-20261214-004](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FIVE_WINDOW_FINAL_TWO_ROUND_RECOVERY_OR_FULL_REBUILD_0001_ZH.md#L1-L16) 用户裁决：五窗口最多两轮最终解阻，失败转全量重构 | 2026-12-14T02:27Z |
 
 | 2026-12-14（DATE） | A1 · P0/P1/P2/P3/P4/A1/A2 | [A1-TL-20261214-005](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FINAL_RECOVERY_ABSOLUTE_TWO_FULL_ROUND_LIMIT_0001_ZH.md#L1-L16) 用户补充硬性裁决：仅允许最多两个完整恢复轮次，禁止任何第三轮或小轮次 | 2026-12-14T02:31:53.801Z |
+
+| 2026-12-14（DATE） | A1 · P0/P1/P2/P3/P4/A1/A2 | [A1-TL-20261214-006](https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a1/20261214/FINAL_RECOVERY_R01_FIVE_INDEPENDENT_TASKPACK_ISSUANCE_0001_ZH.md#L1-L37) 最终解阻第一完整轮次五窗口独立任务包生成及发行核验 | 2026-12-14T02:42:21.515Z |
 
 ## 日期未确定的历史索引
 
