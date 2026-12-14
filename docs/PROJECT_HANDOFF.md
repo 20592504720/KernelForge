@@ -1,3 +1,7 @@
+## P2/W03架构重构A段预封材料实收、上下文整改及A2限定复核（2026-12-14，A2）
+
+[A2-TL-20261214-001](project-memory/a2/20261214/P2_RF_A_STAGE_PREPACK_AND_CONTEXT_A2_REVIEW_0001_ZH.md)：RAR 164/164 CRC、162/162 Manifest、163/163 SHA、13/13发行原文件、4/4管理blob、6/6所附Schema及167/167正反向关系通过；六账648，420旧行逐行继承待证，25批次事件非逐行闭包。作者12/14静态，2 NOT_RUN；31证据25/5/1。两版V8各7清单/4本体，独审发现未闭。待独立人工Reviewer和正式ZIP/下载/ACK；上下文200000阈值运行态PASS为作者报告，真实摘要及恢复NOT_VERIFIED。P2 0/20、全局0/78，门禁与预算轮次不变。 原665条来源索引完整保留，新增至666条。未实际签发独立人工Reviewer或扩大工程授权。
+
 ## OpenCode Desktop本机只读路径定位：日志与会话数据库路径已确认（2026-12-13，A1）
 
 [A1-TL-20261213-014](project-memory/a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md#L1-L37)：用户提供的CLI `debug paths` 输出成功定位data/cache/config/state/tmp/bin/log/repos/db。日志目录为`C:\\Users\\Administrator\\.local\\share\\opencode\\log`，数据库路径为`C:\\Users\\Administrator\\.local\\share\\opencode\\opencode.db`。本轮仅确认路径，没有枚举日志、读取正文、打开数据库或检查进程。下一步仅采集日志文件元数据、进程树/资源占用和数据库文件元数据；禁止结束/重启进程、修改配置或写入数据库。根因仍UNKNOWN，不增加工程验收信用。

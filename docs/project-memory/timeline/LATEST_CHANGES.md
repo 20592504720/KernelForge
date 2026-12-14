@@ -1,3 +1,5 @@
+A2于 2026-12-14T01:41:01.167Z 登记P2/W03架构重构A段预封材料实收、上下文整改及A2限定复核：RAR 164/164 CRC、162/162 Manifest、163/163 SHA、13/13发行原文件、4/4管理blob、6/6所附Schema及167/167正反向关系通过；六账648，420旧行逐行继承待证，25批次事件非逐行闭包。作者12/14静态，2 NOT_RUN；31证据25/5/1。两版V8各7清单/4本体，独审发现未闭。待独立人工Reviewer和正式ZIP/下载/ACK；上下文200000阈值运行态PASS为作者报告，真实摘要及恢复NOT_VERIFIED。P2 0/20、全局0/78，门禁与预算轮次不变。 详见 [A2-TL-20261214-001](../a2/20261214/P2_RF_A_STAGE_PREPACK_AND_CONTEXT_A2_REVIEW_0001_ZH.md)。
+
 A1于 2026-12-13T15:57:35.108Z 登记OpenCode Desktop本机只读路径定位：CLI debug paths成功返回data/cache/config/state/tmp/bin/log/repos/db路径；日志目录与opencode.db路径已知，但尚未枚举日志、读取正文或检查数据库/进程。Desktop根因仍UNKNOWN。详见 [A1-TL-20261213-014](../a1/20261213/OPENCODE_DESKTOP_DEBUG_PATHS_DISCOVERED_DB_AND_LOGS_NOT_OPENED_0001_ZH.md#L1-L37)。
 
 A1于 2026-12-13T15:52:45.433Z 登记OpenCode Desktop本机只读诊断：CLI v2.4.6可运行，service status返回本机端点，api get /api/info成功返回后台PID 11392及persistentPty=true；后台API至少可响应信息请求，Desktop卡死根因仍UNKNOWN。未重启/结束进程、修改配置或清理会话；外部隧道URL未写入公开档案。详见 [A1-TL-20261213-013](../a1/20261213/OPENCODE_DESKTOP_LOCAL_DIAGNOSTIC_API_RESPONDS_ROOT_CAUSE_UNKNOWN_0001_ZH.md#L1-L30)。

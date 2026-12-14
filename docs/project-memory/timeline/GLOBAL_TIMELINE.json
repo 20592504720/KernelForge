@@ -1,8 +1,8 @@
 {
   "schema": "kf.memory.global-timeline.v1",
-  "generated_utc": "2026-12-13T15:57:35.108Z",
-  "generated_by": "A1",
-  "source_baseline_commit": "3fb81936f32477b164fd55b83cac13519171da79",
+  "generated_utc": "2026-12-14T01:41:01.167Z",
+  "generated_by": "A2",
+  "source_baseline_commit": "afef78417af2e2a57216f9683553af34e86cc768",
   "time_policy": {
     "display_zone": "UTC+08:00",
     "event_date": "原始日期保留；精确时刻转UTC+08:00日分组，未知时区不推断",
@@ -14,15 +14,15 @@
     "unknown": "单列"
   },
   "counts": {
-    "total": 665,
-    "dated": 628,
+    "total": 666,
+    "dated": 629,
     "undated": 37,
     "legacy_sections": 131,
     "legacy_change_log_rows": 8,
     "legacy_explicit_body_events": 15,
     "a2_existing": 54,
     "new_management_events": 6,
-    "registration_known": 436,
+    "registration_known": 437,
     "registration_unknown": 229,
     "a1_increment": 312,
     "document_maintenance_commit_records": 96,
@@ -37,7 +37,7 @@
     "a2_recovered_current_management_records": 2,
     "a2_current_management_advice": 4,
     "a2_current_taskpack_issuance": 1,
-    "a2_current_management_review": 6,
+    "a2_current_management_review": 7,
     "a2_current_authorization_reaffirmation": 1
   },
   "source_manifest": [
@@ -831,6 +831,14 @@
       "base_commit": "3fb81936f32477b164fd55b83cac13519171da79",
       "source": "A1",
       "scope": "OpenCode Desktop本机debug paths定位；日志/数据库待只读检查"
+    },
+    {
+      "path": "docs/project-memory/a2/20261214/P2_RF_A_STAGE_PREPACK_AND_CONTEXT_A2_REVIEW_0001_ZH.md",
+      "commit": null,
+      "blob_sha": "bb4bbe8c84099da117408cc4381414e693a1b216",
+      "base_commit": "afef78417af2e2a57216f9683553af34e86cc768",
+      "source": "A2",
+      "scope": "P2预封RAR实收限定复审与上下文整改"
     }
   ],
   "dated_records": [
@@ -26564,6 +26572,60 @@
       "result_summary": "用户提供的OpenCode CLI debug paths成功输出home/data/cache/config/state/tmp/bin/log/repos/db十类本机路径；其中日志目录为C:\\Users\\Administrator\\.local\\share\\opencode\\log，会话数据库路径为C:\\Users\\Administrator\\.local\\share\\opencode\\opencode.db。仅确认路径输出，不代表目标文件存在、数据库健康或日志已读取。",
       "remaining_issues": "日志文件存在性/元数据、OpenCode/Electron进程树及CPU/内存、数据库文件存在性/大小/修改时间均未检查；数据库内容及日志正文未打开。Desktop卡死根因仍UNKNOWN。",
       "change_reason": "依据用户当前交互直接提供的debug paths输出，补充本机只读诊断定位；与云端OpenCode历史部署记录区分。"
+    },
+    {
+      "record_source": "A2",
+      "event_at_range_utc": null,
+      "event_timezone": "UNKNOWN",
+      "event_start_date": "2026-12-14",
+      "event_end_date": "2026-12-14",
+      "recorded_utc": "2026-12-14T01:41:01.167Z",
+      "indexed_utc": "2026-12-14T01:41:01.167Z",
+      "last_updated_utc": null,
+      "candidate_cid": null,
+      "supersedes": null,
+      "duplicate_policy": "本次RAR实收及独立复核，非最终ZIP或正式工程验收；历史不覆盖。",
+      "id": "A2-TL-20261214-001",
+      "role": "P2/A1/A2",
+      "record_type": "CURRENT_MANAGEMENT_REVIEW",
+      "source_kind": "USER_UPLOADED_RAR_A2_INDEPENDENT_STATIC_REVIEW_AND_AUTHOR_RUNTIME_REPORT",
+      "title": "P2/W03架构重构A段预封材料实收、上下文整改及A2限定复核",
+      "status": "A_STAGE_PREPACK_LIMITED_ACCEPTANCE_HUMAN_REVIEW_PENDING",
+      "event_date_text": "2026-12-14（DATE）",
+      "event_at_utc": null,
+      "time_precision": "DATE",
+      "date_basis": "CURRENT_INTERACTION_AND_AUTHOR_REPORT_DATE",
+      "source": {
+        "path": "docs/project-memory/a2/20261214/P2_RF_A_STAGE_PREPACK_AND_CONTEXT_A2_REVIEW_0001_ZH.md",
+        "commit": null,
+        "blob_sha": "bb4bbe8c84099da117408cc4381414e693a1b216",
+        "line_start": 1,
+        "line_end": 17,
+        "url": "https://github.com/20592504720/KernelForge/blob/docs/project-memory/docs/project-memory/a2/20261214/P2_RF_A_STAGE_PREPACK_AND_CONTEXT_A2_REVIEW_0001_ZH.md#L1-L17"
+      },
+      "task_ids": [
+        "RF-P2-01",
+        "RF-P2-02",
+        "RF-P2-03",
+        "RF-P2-04",
+        "RF-P2-05",
+        "RF-P2-06",
+        "RF-P2-07",
+        "RF-P2-08",
+        "RF-P2-09",
+        "RF-P2-10",
+        "RF-P2-11",
+        "RF-P2-12",
+        "RF-P2-13",
+        "RF-P2-14"
+      ],
+      "related_ids": [
+        "A1-TL-20261212-072",
+        "A1-TL-20261213-014"
+      ],
+      "result_summary": "用户本次提交P2作者报告及package-root.rar；RAR实物2,959,171字节，SHA256 66570766a9238e19bf560f76120326423a289a9858117f2614c98f40e9a1c647；193成员含29目录/164文件，展开18,933,375B；独立读取CRC164/164、Manifest162/162、SHA256SUMS163/163、严格JSON128/128、UTF8 164/164通过。PACKAGE_MANIFEST.json SHA256 8a5d5eaf32371ba6ec360d39dedd52412ee81b19a1d422d2ed8b9281a956cb84。对当前会话提供的A2原发行母包内P2子包13/13文件及包内SOURCE/RF逐字节核对一致；SOURCE/MANAGEMENT四文件与固定e6d402f5e734c53ba1dfa342263d13c2f1385084远端Git blob 4/4一致。未执行载荷、产品测试或数据库。 作者登记RF-P2-01至11及14为COMPLETE_SCOPED，12/13 NOT_RUN；A2只接受本批静态材料身份及结构完整性，不认可正式完成12项或签署独立人工Reviewer。31项RF证据25 PRESENT_STATIC、5 NOT_RUN、1 NOT_RECEIVED；56项缺件矩阵继续保留。六账421/100/81/19/16/11=648，独立Draft202012Validator对所附6 Schema校验通过，逐账record_id唯一；原报告420基数254/78/64/8/11/5、增量228，原六账实物未独立取得，不声称420逐行不变。167正向关系与反向集合完全一致，167字节/SHA匹配。六账保持PARTIAL_SNAPSHOT。 上下文整改为执行端报告：OpenCode Desktop/CLI/server 2.4.6；GPT-6.3 Astra max，300000/268000/32000，自动压缩200000、buffer68000、keep24000、自动开/后台关；运行态及理论触发阈值报告PASS，真实摘要模型/推理及压缩后连续性NOT_VERIFIED。最近190232 token，150k/180k/190k检查点已报告，162份材料核验为作者声明；两旧插件版本不配，可信累计轮次UNKNOWN。A2未实际访问本机配置/运行态或触发模型压缩。不得主动耗token验证；自然压缩时保全事件及恢复证据。",
+      "remaining_issues": "审查发现P2-RF-A2-01：两个历史V8 SOURCE_MANIFEST各7个文件，核心JSON SHA256重算匹配；实际RAR仅各4个源码本体且4/4摘要匹配，各缺__init__.py、test_resource_contracts.py、test_v8_schema_contract_design.py，合计6个候选成员位置；作者本地7/7不能作为本次接收端全量7/7。按原件合法精确引用或正常准入补证，勿重扫拒件或采用历史候选。P2-RF-A2-02：LEDGER_CHANGELOG仅25批次/快照级事件（6创建、6文本引用修复、6状态规范化、6追加及1最终对账）；与648行并非逐行事件闭包。先核适用原合同；若要求逐记录事件，应提交真实历史事件或明确缺口及本批真实增量映射，不造历史。P2-RF-A2-03：原420行实物继承、外部原件引用及实际Owner未获独立确认；P2-RF-A2-04：RF-P2-14无最终冻结ZIP、独立最终读回、浏览器下载和外部ACK，保留NOT_FROZEN及NOT_RECEIVED，不以RAR或旧ZIP回执替代。 技术方向：P2按scope单写协调、事务Outbox/Inbox、稳定幂等键、STOP/Fence与UNKNOWN冻结、资源六维预算、双Sink及释放ACK分层、V8严格结构/字面量与迁移回滚、P0/P1/P3三静态投影已具设计材料；不得视作已实现或真实消费者通过。V8引号及动态等价仍待合法验证；原16义务0/16、62场景精确断言0/62、42原向量/六设计身份、三权威0/3、当前候选和Owner、G08 Reviewer、四窗真实READY仍缺。RF-D01至03未发，实际签发/采用/资源授权无。建议A1/A2协调真正独立人工Reviewer，对固定清单确认或退回；仅在正常合同/准入及Reviewer裁决后按原流程冻结ZIP、独立读回、实际下载并接收。缺件限定于受影响任务，禁止重复执行或扩大B/C/D权限。 工程边界：P2 0/20、全局0/78、G0 HOLD、H07 SECURITY_STOP、BUILD STOP、READY_FOR_P2=false、D17 BLOCKED、活动候选UNKNOWN，预算及轮次不重置，新增正式信用0。只登记脱敏管理事实；未向其他窗口派发、未修改源码、未执行产品、SQLite、迁移、Provider、真实资源、未签发人工复审或解除安全门禁。",
+      "change_reason": "本次实际接收P2 RAR预封目录及上下文整改报告，独立核验载荷、原发行身份及六账/索引；分离历史源码本体缺件与未验运行态。"
     }
   ],
   "undated_records": [
@@ -27861,6 +27923,7 @@
     }
   ],
   "latest_registration_ids": [
+    "A2-TL-20261214-001",
     "A1-TL-20261213-014",
     "A1-TL-20261213-013",
     "A2-TL-20261213-005",
